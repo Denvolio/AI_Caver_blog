@@ -1,18 +1,20 @@
 {{- define "title" }}{{ .Params.seoTitle | default .Title }} | AI Caver{{ end -}}
 
 {{- define "content" -}}
+{{- $ui := dict "en" (dict "home" "Home" "updated" "Updated") "uk" (dict "home" "Головна" "updated" "Оновлено") "ru" (dict "home" "Главная" "updated" "Обновлено") -}}
+{{- $t := index $ui .Lang | default (index $ui "en") -}}
     <article class="page single answers-page">
         <nav class="answers-breadcrumbs" aria-label="Breadcrumb">
-            <a href="{{ "" | relURL }}">Home</a>
+            <a href="{{ "" | relLangURL }}">{{ $t.home }}</a>
             <span aria-hidden="true">→</span>
-            <a href="{{ "answers/" | relURL }}">Answers</a>
+            <a href="{{ "answers/" | relLangURL }}">Answers</a>
             <span aria-hidden="true">→</span>
             <span>{{ .Title }}</span>
         </nav>
         <h1 class="single-title">{{ .Title }}</h1>
         <p class="answers-deck">{{ .Description }}</p>
         <div class="answers-meta">
-            <time datetime="{{ .Lastmod.Format "2006-01-02" }}">Updated {{ .Lastmod.Format "January 2, 2006" }}</time>
+            <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ $t.updated }} {{ if eq $.Lang "en" }}{{ .Lastmod.Format "January 2, 2006" }}{{ else }}{{ time.Format ":date_long" .Lastmod }}{{ end }}</time>
         </div>
         <div class="content" id="content">
             {{- $params := .Scratch.Get "params" -}}

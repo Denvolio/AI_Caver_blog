@@ -130,6 +130,8 @@ The hope met reality quickly. [Stanford researchers](https://hai.stanford.edu/ne
 
 This was not a mere technical glitch but a structural unfairness: predictable language became suspect, and international students were placed at disproportionate risk. At the same time the familiar arms race began. Models improved, paraphrasing tools multiplied, and telling human text from machine text with any confidence grew steadily harder.
 
+For a fuller review of what research says about detector accuracy today, see [Are AI Detectors Accurate? What the Science Actually Says](/posts/are-ai-detectors-accurate/).
+
 Some universities drew the practical conclusion. As early as August 2023, [Vanderbilt disabled the Turnitin detector](https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/), citing false positives, opacity, and doubt about whether reliable automatic detection is even possible. Other institutions later dropped the tool as well.
 
 None of this means violations disappeared, or that any use of AI became acceptable. What changed was the object of trust. Instead of asking "can a program guess where the text came from?", schools increasingly have to ask a different question: "what observable act would let a person show the competence we need?"

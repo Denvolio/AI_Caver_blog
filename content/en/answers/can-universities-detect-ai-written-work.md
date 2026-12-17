@@ -24,6 +24,8 @@ Turnitin, the most widely used tool in this area, says its AI Writing Report can
 
 The tool itself reflects that uncertainty: Turnitin does not show precise AI scores between 1% and 19%, because false positives are more likely in that range.
 
+For the research behind these limits, see [how accurate AI detectors actually are](/posts/are-ai-detectors-accurate/).
+
 ## Why a score is not a verdict
 
 A detector may flag writing that is entirely human-written. It may also miss AI use, especially when a student has substantially rewritten a draft, used AI only for planning or editing, or worked in a format the tool does not assess well.

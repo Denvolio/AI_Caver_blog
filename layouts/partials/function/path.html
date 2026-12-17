@@ -1,0 +1,8 @@
+{{- /* Override of LoveIt function/path.html: Hugo stores terms with "&" as e.g. "/categories/education-&-ai", while urlize gives "education-ai", so such terms rendered empty links. */ -}}
+{{- $path := "" -}}
+{{- if in . "&" -}}
+    {{- $path = . | lower | replaceRE `\s+` "-" -}}
+{{- else -}}
+    {{- $path = (. | urlize | urls.Parse).Path -}}
+{{- end -}}
+{{- return $path -}}

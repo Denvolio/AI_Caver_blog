@@ -8,7 +8,7 @@
         {{- if or (eq .Kind "taxonomy") (eq .Kind "term") }}
             <meta name="robots" content="noindex, follow" />
         {{- else }}
-            <meta name="robots" content="index, follow" />
+            <meta name="robots" content="index, follow, max-image-preview:large" />
         {{- end }}
         {{- $seoTitle := .Params.seoTitle | default .Title -}}
         <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $seoTitle }} | AI Caver{{ end }}</title>

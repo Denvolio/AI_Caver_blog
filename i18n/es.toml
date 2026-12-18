@@ -1,0 +1,9 @@
+# AI Caver Answers UI strings (project-level; merged with LoveIt theme translations).
+[answersHome]
+other = "Inicio"
+
+[answersSection]
+other = "Respuestas"
+
+[answersUpdated]
+other = "Actualizado"

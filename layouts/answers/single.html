@@ -1,20 +1,19 @@
 {{- define "title" }}{{ .Params.seoTitle | default .Title }} | AI Caver{{ end -}}
 
 {{- define "content" -}}
-{{- $ui := dict "en" (dict "home" "Home" "updated" "Updated") "uk" (dict "home" "Головна" "updated" "Оновлено") "ru" (dict "home" "Главная" "updated" "Обновлено") -}}
-{{- $t := index $ui .Lang | default (index $ui "en") -}}
+{{- /* UI strings come from i18n/<lang>.toml (answersHome, answersSection, answersUpdated); missing languages fall back to English. */ -}}
     <article class="page single answers-page">
         <nav class="answers-breadcrumbs" aria-label="Breadcrumb">
-            <a href="{{ "" | relLangURL }}">{{ $t.home }}</a>
+            <a href="{{ "" | relLangURL }}">{{ i18n "answersHome" | default "Home" }}</a>
             <span aria-hidden="true">→</span>
-            <a href="{{ "answers/" | relLangURL }}">Answers</a>
+            <a href="{{ "answers/" | relLangURL }}">{{ i18n "answersSection" | default "Answers" }}</a>
             <span aria-hidden="true">→</span>
             <span>{{ .Title }}</span>
         </nav>
         <h1 class="single-title">{{ .Title }}</h1>
         <p class="answers-deck">{{ .Description }}</p>
         <div class="answers-meta">
-            <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ $t.updated }} {{ if eq $.Lang "en" }}{{ .Lastmod.Format "January 2, 2006" }}{{ else }}{{ time.Format ":date_long" .Lastmod }}{{ end }}</time>
+            <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ i18n "answersUpdated" | default "Updated" }} {{ if eq $.Lang "en" }}{{ .Lastmod.Format "January 2, 2006" }}{{ else }}{{ time.Format ":date_long" .Lastmod }}{{ end }}</time>
         </div>
         <div class="content" id="content">
             {{- $params := .Scratch.Get "params" -}}

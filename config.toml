@@ -4,6 +4,7 @@ theme = "LoveIt"
 googleAnalytics = "G-12R63X61XL"
 defaultContentLanguage = "en"
 enableRobotsTXT = true
+capitalizeListTitles = false
 
 [pagination]
   pagerSize = 10

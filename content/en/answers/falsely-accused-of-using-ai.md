@@ -85,13 +85,13 @@ The court ordered the relevant violation and sanction removed from his academic 
 
 If the consequences are serious, consider seeking support from a student organisation or a qualified legal professional.
 
-## AI Caver Take
+## AI Caver take
 
 The problem with false accusations is not simply that technology is imperfect. It arises when a statistical prediction made by an algorithm becomes a presumption of someone's guilt.
 
 AI detectors may improve. But responsibility for fair decisions must remain with the people and institutions that make them.
 
-## Read the Full Research
+## Read the full research
 
 - [Are AI Detectors Accurate? What the Science Actually Says](/posts/are-ai-detectors-accurate/)
 - [Can Universities Detect AI-Written Work?](/answers/can-universities-detect-ai-written-work/)

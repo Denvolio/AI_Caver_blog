@@ -79,12 +79,12 @@ Keep the original document, drafts, research notes and revision history. These m
 
 If a detector's result has led to an accusation, see [what to do if you are falsely accused of using AI](/answers/falsely-accused-of-using-ai/). To understand the score itself, read [what percentage of AI detection is acceptable](/answers/what-percentage-of-ai-detection-is-acceptable/).
 
-## AI Caver Take
+## AI Caver take
 
 Good writing should not become suspicious simply because it is well structured, grammatically correct and uses precise terminology.
 
 An AI detector assesses properties of a document, but it does not have a complete record of how that document was created. This is a fundamental limitation to consider before drawing conclusions about its author.
 
-## Read the Full Research
+## Read the full research
 
 [Are AI Detectors Accurate? What the Science Actually Says](/posts/are-ai-detectors-accurate/)

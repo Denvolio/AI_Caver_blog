@@ -85,7 +85,7 @@ One instructor may permit AI for grammar checks and brainstorming, while another
 
 Students should follow the applicable rules rather than trying to remain below a particular AI detection score. If a score has already led to an accusation, see [what to do if you are falsely accused of using AI](/answers/falsely-accused-of-using-ai/).
 
-## AI Caver Take
+## AI Caver take
 
 Trying to achieve a 0% AI detection score is turning into a kind of digital superstition.
 
@@ -93,6 +93,6 @@ We are beginning to treat a number produced by an algorithm as an objective meas
 
 The question should not be what percentage a detector reported, but who was responsible for the content, how the work was produced and whether the applicable rules were followed.
 
-## Read the Full Research
+## Read the full research
 
 [Are AI Detectors Accurate? What the Science Actually Says](/posts/are-ai-detectors-accurate/)

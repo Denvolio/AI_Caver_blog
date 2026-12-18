@@ -241,3 +241,9 @@ Artificial intelligence is becoming an ordinary tool of intellectual work. Incre
 It is whether we can establish who takes responsibility for the ideas, conclusions and consequences of the published work. And that is a much more complex problem than a modern AI detector can solve.
 
 **Related reading:** what student work still proves when AI can help produce it, in [The Breaking Point for Higher Education: Student Work Is Getting Better. The Learning Is Not.](/posts/higher-education-ai-breaking-point/)
+
+## Practical answers about AI detection
+
+- [Why does my writing get flagged as AI even when I wrote it myself?](/answers/why-does-my-writing-get-flagged-as-ai/)
+- [What percentage of AI detection is acceptable?](/answers/what-percentage-of-ai-detection-is-acceptable/)
+- [Falsely accused of using AI? What to do.](/answers/falsely-accused-of-using-ai/)

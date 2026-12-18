@@ -56,6 +56,8 @@ The practical rule is simple: follow the policy for that specific course, disclo
 
 That is not just defensive record-keeping. If AI helped with an outline, feedback, coding, or language editing, understanding the final argument still matters more than producing a polished document.
 
+If you are already facing an accusation, read our practical guide on [what to do if you are falsely accused of using AI](/answers/falsely-accused-of-using-ai/).
+
 ## AI Caver take
 
 Universities can sometimes detect suspicious patterns. They cannot reliably turn those patterns into proof that a student cheated.

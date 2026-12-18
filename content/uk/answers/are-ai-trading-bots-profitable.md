@@ -5,6 +5,7 @@ description: "Торгові боти на ШІ іноді виграють у �
 date: 2026-10-01
 lastmod: 2026-10-14
 slug: "are-ai-trading-bots-profitable"
+translationKey: "are-ai-trading-bots-profitable"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

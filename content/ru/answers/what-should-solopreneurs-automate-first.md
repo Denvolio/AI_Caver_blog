@@ -5,6 +5,7 @@ description: "Начните автоматизацию с ИИ с частог�
 date: 2026-10-15
 lastmod: 2026-10-15
 slug: "what-should-solopreneurs-automate-first"
+translationKey: "what-should-solopreneurs-automate-first"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

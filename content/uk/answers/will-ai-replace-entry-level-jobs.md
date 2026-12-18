@@ -5,6 +5,7 @@ description: "Чи забере штучний інтелект роботу в 
 date: 2026-09-29
 lastmod: 2026-09-29
 slug: "will-ai-replace-entry-level-jobs"
+translationKey: "will-ai-replace-entry-level-jobs"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

@@ -5,6 +5,7 @@ description: "ChatGPT може покращити студентські роб�
 date: 2026-09-26
 lastmod: 2026-09-26
 slug: "does-chatgpt-help-students-learn"
+translationKey: "does-chatgpt-help-students-learn"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

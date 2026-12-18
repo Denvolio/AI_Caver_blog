@@ -1,0 +1,13 @@
+{{- /* Single source of truth for "keep this page out of the index":
+       taxonomy lists and terms, pages with `noindex: true` in front matter
+       (e.g. PL/ES homes until five full publications), and sections with no pages yet.
+       Used by baseof (robots), head/hreflang and sitemap.xml. */ -}}
+{{- $noindex := false -}}
+{{- if or (eq .Kind "taxonomy") (eq .Kind "term") -}}
+    {{- $noindex = true -}}
+{{- else if .Params.noindex -}}
+    {{- $noindex = true -}}
+{{- else if and (eq .Kind "section") (eq (len .RegularPages) 0) -}}
+    {{- $noindex = true -}}
+{{- end -}}
+{{- return $noindex -}}

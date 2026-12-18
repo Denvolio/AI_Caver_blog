@@ -5,6 +5,7 @@ description: "AI trading bots can sometimes win in short tests, but evidence of 
 date: 2026-10-01
 lastmod: 2026-10-14
 slug: "are-ai-trading-bots-profitable"
+translationKey: "are-ai-trading-bots-profitable"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

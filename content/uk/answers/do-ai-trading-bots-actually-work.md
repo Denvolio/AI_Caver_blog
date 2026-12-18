@@ -5,6 +5,7 @@ description: "Торгові боти на ШІ вміють аналізува�
 date: 2026-09-26
 lastmod: 2026-09-26
 slug: "do-ai-trading-bots-actually-work"
+translationKey: "do-ai-trading-bots-actually-work"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

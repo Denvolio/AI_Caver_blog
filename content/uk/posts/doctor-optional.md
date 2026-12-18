@@ -2,6 +2,7 @@
 title: "Лікар? Не обов’язково. Як ШІ змінює медицину…"
 date: 2025-09-13
 slug: "doctor-optional"
+translationKey: "doctor-optional"
 featuredImage: "/uploads/ai-doctor.png"
 images: ["/uploads/ai-doctor.png"]
 tags: ["ai","healthcare"]

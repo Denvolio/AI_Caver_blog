@@ -5,6 +5,7 @@ description: "AI trading bots can analyze markets and place trades, but evidence
 date: 2026-09-26
 lastmod: 2026-09-26
 slug: "do-ai-trading-bots-actually-work"
+translationKey: "do-ai-trading-bots-actually-work"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

@@ -5,6 +5,7 @@ description: "ШІ-агенти можуть заощаджувати гроші
 date: 2026-09-30
 lastmod: 2026-09-30
 slug: "do-ai-agents-actually-save-money"
+translationKey: "do-ai-agents-actually-save-money"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

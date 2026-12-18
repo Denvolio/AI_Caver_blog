@@ -5,6 +5,7 @@ description: "Start AI automation with a frequent, low-risk workflow that is eas
 date: 2026-10-15
 lastmod: 2026-10-15
 slug: "what-should-solopreneurs-automate-first"
+translationKey: "what-should-solopreneurs-automate-first"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

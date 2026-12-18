@@ -5,6 +5,7 @@ description: "Will AI replace entry-level jobs? Current evidence suggests the ea
 date: 2026-09-29
 lastmod: 2026-09-29
 slug: "will-ai-replace-entry-level-jobs"
+translationKey: "will-ai-replace-entry-level-jobs"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

@@ -5,7 +5,8 @@
 {{- $isRussian := eq .Lang "ru" -}}
 {{- $heroText := cond $isUkrainian "Глибше досліджуємо, як ШІ змінює роботу, гроші, здоров’я та повсякденне життя." (cond $isRussian "Глубже исследуем, как ИИ меняет работу, деньги, здоровье и повседневную жизнь." "Going deeper into how AI is changing work, money, health and everyday life.") -}}
 {{- $subscribeTitle := cond $isUkrainian "Отримуйте AI Caver на пошту" (cond $isRussian "Получайте AI Caver на почту" "Get AI Caver in your inbox") -}}
-{{- $subscribeURL := "/subscribe/" | relLangURL -}}
+{{- /* Languages without their own subscribe page (PL, ES) fall back to the English one. */ -}}
+{{- $subscribeURL := "/subscribe/" | relURL -}}
 {{- with site.GetPage "/subscribe" }}{{ $subscribeURL = .RelPermalink }}{{ end -}}
 <section class="home-profile--mobile aicaver-mobile-hero">
     <h1 class="aicaver-mobile-hero__sr">{{ $profile.title | default "AI Caver" }}</h1>

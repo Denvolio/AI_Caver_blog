@@ -36,6 +36,23 @@ capitalizeListTitles = false
       description = "AI Caver — исследовательский блог о том, как искусственный интеллект меняет работу, медицину, трейдинг и повседневные решения. Автор — Денис Ворошилов."
       keywords = ["ИИ", "искусственный интеллект", "AI трейдинг", "автоматизация", "нейросети", "LLM", "AI и работа"]
 
+  [languages.pl]
+    languageName = "Polski"
+    weight = 4
+    contentDir = "content/pl"
+    title = "AI Caver — Jak AI zmienia pracę, zdrowie, finanse i codzienne życie"
+    [languages.pl.params]
+      description = "AI Caver to blog badawczy o tym, jak sztuczna inteligencja zmienia pracę, medycynę, trading i codzienne decyzje. Autor: Denys Voroshylov."
+      keywords = ["AI", "sztuczna inteligencja", "AI w pracy", "automatyzacja", "LLM", "detektory AI"]
+  [languages.es]
+    languageName = "Español"
+    weight = 5
+    contentDir = "content/es"
+    title = "AI Caver — Cómo la IA cambia el trabajo, la salud, las finanzas y la vida cotidiana"
+    [languages.es.params]
+      description = "AI Caver es un blog de investigación sobre cómo la inteligencia artificial está cambiando el trabajo, la medicina, el trading y las decisiones cotidianas. Autor: Denys Voroshylov."
+      keywords = ["IA", "inteligencia artificial", "IA y trabajo", "automatización", "LLM", "detectores de IA"]
+
 [params]
   images = ["/uploads/ai-caver-avatar.png"]
   description = "AI Caver is a research blog exploring how artificial intelligence is changing jobs, healthcare, trading, and everyday decisions."
@@ -78,6 +95,19 @@ title     = "AI Caver"
 subtitle  = "Чем глубже мы погружаемся в недра ИИ, тем темнее вокруг и круче склон."
 
 # --- Шапка LoveIt: мини-лого + бренд ---
+
+[languages.pl.params.home.profile]
+enable    = true
+avatarURL = "/uploads/ai-caver-avatar.png"
+title     = "AI Caver"
+subtitle  = "Im głębiej schodzimy w świat AI, tym ciemniej wokół i tym bardziej stromo."
+
+[languages.es.params.home.profile]
+enable    = true
+avatarURL = "/uploads/ai-caver-avatar.png"
+title     = "AI Caver"
+subtitle  = "Cuanto más nos adentramos en la IA, más oscuro se vuelve y más empinada es la pendiente."
+
 [params.header]
   [params.header.title]
     logo   = "/uploads/ai-caver-mini.svg"
@@ -142,6 +172,27 @@ subtitle  = "Чем глубже мы погружаемся в недра ИИ,
     weight = 4
 
 # --- Таксономии (явно) ---
+
+[languages.pl.menu]
+  [[languages.pl.menu.main]]
+    name = "Strona główna"
+    url = "/pl/"
+    weight = 1
+  [[languages.pl.menu.main]]
+    name = "Odpowiedzi"
+    url = "/pl/answers/"
+    weight = 2
+
+[languages.es.menu]
+  [[languages.es.menu.main]]
+    name = "Inicio"
+    url = "/es/"
+    weight = 1
+  [[languages.es.menu.main]]
+    name = "Respuestas"
+    url = "/es/answers/"
+    weight = 2
+
 [taxonomies]
   tag = "tags"
   category = "categories"

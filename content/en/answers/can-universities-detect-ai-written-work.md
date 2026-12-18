@@ -5,6 +5,7 @@ description: "AI detectors can flag suspicious patterns, but they cannot prove a
 date: 2026-10-14
 lastmod: 2026-10-14
 slug: "can-universities-detect-ai-written-work"
+translationKey: "can-universities-detect-ai-written-work"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

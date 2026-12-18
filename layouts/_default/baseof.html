@@ -5,7 +5,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        {{- if or (eq .Kind "taxonomy") (eq .Kind "term") }}
+        {{- if partial "function/noindex.html" . }}
             <meta name="robots" content="noindex, follow" />
         {{- else }}
             <meta name="robots" content="index, follow, max-image-preview:large" />

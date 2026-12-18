@@ -5,6 +5,7 @@ description: "ШІ дає змогу одному засновнику роби�
 date: 2026-09-26
 lastmod: 2026-09-26
 slug: "can-one-person-run-a-company-with-ai"
+translationKey: "can-one-person-run-a-company-with-ai"
 author: "Denys Voroshylov"
 draft: false
 type: "answers"

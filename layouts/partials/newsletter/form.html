@@ -3,9 +3,10 @@
 {{- $isUkrainian := eq $context.Lang "uk" -}}
 {{- $isRussian := eq $context.Lang "ru" -}}
 {{- $formID := cond $isUkrainian "x9iEO0" (cond $isRussian "704xqP" "w3V58o") -}}
-{{- $subscribeLabel := cond $isUkrainian "Підписатися" (cond $isRussian "Подписаться" "Subscribe") -}}
-{{- $emailPlaceholder := cond $isUkrainian "Ваш email" (cond $isRussian "Ваш email" "Your email") -}}
-{{- $subscribeTitle := cond $isUkrainian "Підписатися на розсилку AI Caver" (cond $isRussian "Подписаться на рассылку AI Caver" "Subscribe to the AI Caver newsletter") -}}
+{{- /* Visible strings live in i18n/<lang>.toml (newsletter*); the MailerLite form IDs above stay per language. */ -}}
+{{- $subscribeLabel := i18n "newsletterSubscribe" -}}
+{{- $emailPlaceholder := i18n "newsletterEmail" -}}
+{{- $subscribeTitle := i18n "newsletterTitle" -}}
 {{- /* Languages without their own subscribe page (PL, ES) fall back to the English one. */ -}}
 {{- $subscribePage := "/subscribe/" | relURL -}}
 {{- with $context.Site.GetPage "/subscribe" }}{{ $subscribePage = .RelPermalink }}{{ end -}}
@@ -21,4 +22,5 @@
         <div class="ml-embedded" data-form="{{ $formID }}"></div>
     {{- end -}}
     <noscript><a href="{{ $subscribePage }}">{{ $subscribeLabel }}</a></noscript>
+    {{- if eq $variant "article" }}{{ with i18n "newsletterLanguageNote" }}<p class="newsletter-slot__note" style="font-size:.8rem;opacity:.75;margin:.5rem 0 0">{{ . }}</p>{{ end }}{{ end }}
 </div>

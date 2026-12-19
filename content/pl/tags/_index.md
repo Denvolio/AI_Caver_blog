@@ -1,5 +1,5 @@
 ---
-# Explicit taxonomy list title (capitalizeListTitles = false). title feeds the theme heading and og:title; seoTitle keeps the existing <title>.
-title: "Tagi"
-seoTitle: "Tags"
+# Explicit taxonomy list title (capitalizeListTitles = false). Lowercase title gives the theme heading "Wszystkie tagi" / "Todas las etiquetas"; seoTitle is the <title>.
+title: "tagi"
+seoTitle: "Tagi"
 ---

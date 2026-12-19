@@ -7,3 +7,27 @@ other = "Відповіді"
 
 [answersUpdated]
 other = "Оновлено"
+
+[heroText]
+other = "Глибше досліджуємо, як ШІ змінює роботу, гроші, здоров’я та повсякденне життя."
+
+[heroSubscribeTitle]
+other = "Отримуйте AI Caver на пошту"
+
+[heroSocialLabel]
+other = "Стежте за AI Caver"
+
+[heroFineprint]
+other = "Без спаму. Відписатися можна будь-коли."
+
+[newsletterSubscribe]
+other = "Підписатися"
+
+[newsletterEmail]
+other = "Ваш email"
+
+[newsletterTitle]
+other = "Підписатися на розсилку AI Caver"
+
+[newsletterLanguageNote]
+other = ""

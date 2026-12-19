@@ -42,7 +42,7 @@ capitalizeListTitles = false
     contentDir = "content/pl"
     title = "AI Caver — Jak AI zmienia pracę, zdrowie, finanse i codzienne życie"
     [languages.pl.params]
-      description = "AI Caver to blog badawczy o tym, jak sztuczna inteligencja zmienia pracę, medycynę, trading i codzienne decyzje. Autor: Denys Voroshylov."
+      description = "AI Caver to niezależny blog, na którym analizujemy, jak sztuczna inteligencja zmienia pracę, medycynę, handel na rynkach finansowych i codzienne decyzje."
       keywords = ["AI", "sztuczna inteligencja", "AI w pracy", "automatyzacja", "LLM", "detektory AI"]
   [languages.es]
     languageName = "Español"
@@ -50,7 +50,7 @@ capitalizeListTitles = false
     contentDir = "content/es"
     title = "AI Caver — Cómo la IA cambia el trabajo, la salud, las finanzas y la vida cotidiana"
     [languages.es.params]
-      description = "AI Caver es un blog de investigación sobre cómo la inteligencia artificial está cambiando el trabajo, la medicina, el trading y las decisiones cotidianas. Autor: Denys Voroshylov."
+      description = "AI Caver es un blog independiente que analiza cómo la inteligencia artificial está cambiando el trabajo, la medicina, la operativa en los mercados financieros y las decisiones cotidianas."
       keywords = ["IA", "inteligencia artificial", "IA y trabajo", "automatización", "LLM", "detectores de IA"]
 
 [params]

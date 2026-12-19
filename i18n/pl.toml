@@ -7,3 +7,48 @@ other = "Odpowiedzi"
 
 [answersUpdated]
 other = "Zaktualizowano"
+
+[heroText]
+other = "Przyglądamy się z bliska, jak AI zmienia pracę, finanse, zdrowie i codzienne życie."
+
+[heroSubscribeTitle]
+other = "Otrzymuj newsletter AI Caver"
+
+[heroSocialLabel]
+other = "Obserwuj AI Caver"
+
+[heroFineprint]
+other = "Bez spamu. Z subskrypcji możesz zrezygnować w każdej chwili."
+
+[socialNavLabel]
+other = "AI Caver w mediach społecznościowych"
+
+[socialInstagram]
+other = "AI Caver na Instagramie"
+
+[socialYouTube]
+other = "AI Caver na YouTube"
+
+[socialTikTok]
+other = "AI Caver na TikToku"
+
+[newsletterSubscribe]
+other = "Zapisz się"
+
+[newsletterEmail]
+other = "Twój adres e-mail"
+
+[newsletterTitle]
+other = "Zapisz się do newslettera AI Caver"
+
+[newsletterLanguageNote]
+other = "Strona zapisu w języku angielskim."
+
+[selectLanguage]
+other = "Wybierz język"
+
+[switchTheme]
+other = "Zmień motyw"
+
+[poweredBySome]
+other = "Strona działa na {{ .Hugo }} | Motyw: {{ .Theme }}"

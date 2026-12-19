@@ -8,7 +8,12 @@
     ? { formId: "x9iEO0", placeholder: "Ваш email", submitLabel: "Підписатися", subscribeLabel: "Підписатися", subscribeTitle: "Підписатися на розсилку AI Caver", subscribeUrl: "/uk/subscribe/" }
     : isRussian
       ? { formId: "704xqP", placeholder: "Ваш email", submitLabel: "Подписаться", subscribeLabel: "Подписаться", subscribeTitle: "Подписаться на рассылку AI Caver", subscribeUrl: "/ru/subscribe/" }
-      : { formId: "w3V58o", placeholder: "Your email", submitLabel: "Subscribe", subscribeLabel: "Subscribe", subscribeTitle: "Subscribe to the AI Caver newsletter", subscribeUrl: "/subscribe/" };
+      : language.startsWith("pl")
+        // PL and ES have no newsletter of their own yet: localized labels, English form and subscribe page.
+        ? { formId: "w3V58o", placeholder: "Twój adres e-mail", submitLabel: "Zapisz się", subscribeLabel: "Zapisz się", subscribeTitle: "Zapisz się do newslettera AI Caver", subscribeUrl: "/subscribe/" }
+        : language.startsWith("es")
+          ? { formId: "w3V58o", placeholder: "Tu correo electrónico", submitLabel: "Suscríbete", subscribeLabel: "Suscríbete", subscribeTitle: "Suscríbete al boletín de AI Caver", subscribeUrl: "/subscribe/" }
+          : { formId: "w3V58o", placeholder: "Your email", submitLabel: "Subscribe", subscribeLabel: "Subscribe", subscribeTitle: "Subscribe to the AI Caver newsletter", subscribeUrl: "/subscribe/" };
 
   function createSlot(variant) {
     const slot = document.createElement("div");

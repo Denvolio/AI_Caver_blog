@@ -7,3 +7,39 @@ other = "Answers"
 
 [answersUpdated]
 other = "Updated"
+
+[heroText]
+other = "Going deeper into how AI is changing work, money, health and everyday life."
+
+[heroSubscribeTitle]
+other = "Get AI Caver in your inbox"
+
+[heroSocialLabel]
+other = "Follow AI Caver"
+
+[heroFineprint]
+other = "No spam. Unsubscribe anytime."
+
+[socialNavLabel]
+other = "AI Caver on social media"
+
+[socialInstagram]
+other = "AI Caver on Instagram"
+
+[socialYouTube]
+other = "AI Caver on YouTube"
+
+[socialTikTok]
+other = "AI Caver on TikTok"
+
+[newsletterSubscribe]
+other = "Subscribe"
+
+[newsletterEmail]
+other = "Your email"
+
+[newsletterTitle]
+other = "Subscribe to the AI Caver newsletter"
+
+[newsletterLanguageNote]
+other = ""

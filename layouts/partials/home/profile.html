@@ -1,10 +1,10 @@
 {{- $profile := .Site.Params.home.profile -}}
 
 {{/* Mobile hero: dark cave cover. Hidden on desktop (>=801px) by _custom.scss. */}}
-{{- $isUkrainian := eq .Lang "uk" -}}
-{{- $isRussian := eq .Lang "ru" -}}
-{{- $heroText := cond $isUkrainian "Глибше досліджуємо, як ШІ змінює роботу, гроші, здоров’я та повсякденне життя." (cond $isRussian "Глубже исследуем, как ИИ меняет работу, деньги, здоровье и повседневную жизнь." "Going deeper into how AI is changing work, money, health and everyday life.") -}}
-{{- $subscribeTitle := cond $isUkrainian "Отримуйте AI Caver на пошту" (cond $isRussian "Получайте AI Caver на почту" "Get AI Caver in your inbox") -}}
+{{- /* Hero strings live in i18n/<lang>.toml; a language without a string falls back to English. */ -}}
+{{- $heroText := i18n "heroText" -}}
+{{- $subscribeTitle := i18n "heroSubscribeTitle" -}}
+{{- $languageNote := i18n "newsletterLanguageNote" -}}
 {{- /* Languages without their own subscribe page (PL, ES) fall back to the English one. */ -}}
 {{- $subscribeURL := "/subscribe/" | relURL -}}
 {{- with site.GetPage "/subscribe" }}{{ $subscribeURL = .RelPermalink }}{{ end -}}
@@ -17,33 +17,34 @@
     </div>
     <div class="aicaver-mobile-hero__body">
         <p class="aicaver-mobile-hero__text">{{ $heroText }}</p>
-        <nav class="aicaver-mobile-hero__socials" aria-label="AI Caver on social media">
-            <a href="https://www.instagram.com/aicavercom/" target="_blank" rel="noopener noreferrer" aria-label="AI Caver on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-            <a href="https://www.youtube.com/@aicaver-blog" target="_blank" rel="noopener noreferrer" aria-label="AI Caver on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
-            <a href="https://www.tiktok.com/@aicaver" target="_blank" rel="noopener noreferrer" aria-label="AI Caver on TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+        <nav class="aicaver-mobile-hero__socials" aria-label="{{ i18n "socialNavLabel" }}">
+            <a href="https://www.instagram.com/aicavercom/" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialInstagram" }}"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@aicaver-blog" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialYouTube" }}"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@aicaver" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialTikTok" }}"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
         </nav>
         <a class="aicaver-mobile-hero__cta" href="{{ $subscribeURL }}">{{ $subscribeTitle }}</a>
+        {{- with $languageNote }}<p class="aicaver-mobile-hero__note" style="font-size:.8rem;opacity:.75;margin:.5rem 0 0;text-align:center">{{ . }}</p>{{ end }}
     </div>
 </section>
 
 {{/* Desktop-only hero. */}}
-{{- $socialLabel := cond $isUkrainian "Стежте за AI Caver" (cond $isRussian "Следите за AI Caver" "Follow AI Caver") -}}
-{{- $fineprint := cond $isUkrainian "Без спаму. Відписатися можна будь-коли." (cond $isRussian "Без спама. Отписаться можно в любое время." "No spam. Unsubscribe anytime.") -}}
+{{- $socialLabel := i18n "heroSocialLabel" -}}
+{{- $fineprint := i18n "heroFineprint" -}}
 <section class="aicaver-desktop-hero" aria-labelledby="aicaver-desktop-title">
     <div class="aicaver-desktop-hero__copy">
         <p id="aicaver-desktop-title" class="aicaver-desktop-hero__subtitle">{{ $heroText }}</p>
 
         <p class="aicaver-desktop-hero__social-label">{{ $socialLabel }}</p>
-        <nav class="aicaver-desktop-hero__socials" aria-label="AI Caver on social media">
-            <a href="https://www.instagram.com/aicavercom/" target="_blank" rel="noopener noreferrer" aria-label="AI Caver on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-            <a href="https://www.youtube.com/@aicaver-blog" target="_blank" rel="noopener noreferrer" aria-label="AI Caver on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
-            <a href="https://www.tiktok.com/@aicaver" target="_blank" rel="noopener noreferrer" aria-label="AI Caver on TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+        <nav class="aicaver-desktop-hero__socials" aria-label="{{ i18n "socialNavLabel" }}">
+            <a href="https://www.instagram.com/aicavercom/" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialInstagram" }}"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@aicaver-blog" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialYouTube" }}"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@aicaver" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialTikTok" }}"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
         </nav>
 
         <div class="aicaver-desktop-hero__subscribe">
             <p class="aicaver-desktop-hero__subscribe-title">{{ $subscribeTitle }}</p>
             {{ partial "newsletter/form.html" (dict "context" . "variant" "desktop" "id" "aicaver-desktop-newsletter") }}
-            <p class="aicaver-desktop-hero__fineprint">{{ $fineprint }}</p>
+            <p class="aicaver-desktop-hero__fineprint">{{ $fineprint }}{{ with $languageNote }} {{ . }}{{ end }}</p>
         </div>
     </div>
 

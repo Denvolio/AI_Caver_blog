@@ -7,3 +7,27 @@ other = "Ответы"
 
 [answersUpdated]
 other = "Обновлено"
+
+[heroText]
+other = "Глубже исследуем, как ИИ меняет работу, деньги, здоровье и повседневную жизнь."
+
+[heroSubscribeTitle]
+other = "Получайте AI Caver на почту"
+
+[heroSocialLabel]
+other = "Следите за AI Caver"
+
+[heroFineprint]
+other = "Без спама. Отписаться можно в любое время."
+
+[newsletterSubscribe]
+other = "Подписаться"
+
+[newsletterEmail]
+other = "Ваш email"
+
+[newsletterTitle]
+other = "Подписаться на рассылку AI Caver"
+
+[newsletterLanguageNote]
+other = ""

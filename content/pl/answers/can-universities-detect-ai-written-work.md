@@ -25,7 +25,7 @@ Turnitin, najczęściej używane narzędzie w tej dziedzinie, informuje, że jeg
 
 Sposób prezentacji wyniku odzwierciedla tę niepewność: Turnitin nie podaje dokładnych wartości od 1% do 19%, bo w tym przedziale częściej zdarzają się wyniki fałszywie dodatnie.
 
-Więcej o badaniach nad tymi ograniczeniami: [Jak dokładne są detektory AI?](https://www.aicaver.com/posts/are-ai-detectors-accurate/).
+Więcej o badaniach nad tymi ograniczeniami: [Jak dokładne są detektory AI?](/pl/posts/are-ai-detectors-accurate/).
 
 ## Dlaczego wynik detektora to nie wyrok?
 

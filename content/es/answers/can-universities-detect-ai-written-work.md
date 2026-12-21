@@ -25,7 +25,7 @@ Turnitin, la herramienta más utilizada en este ámbito, señala que su informe 
 
 La propia herramienta refleja esa incertidumbre: Turnitin no muestra puntuaciones exactas entre el 1% y el 19%, porque en ese intervalo son más probables los falsos positivos.
 
-Para conocer la investigación detrás de estos límites, lee [qué tan precisos son los detectores de IA](https://www.aicaver.com/posts/are-ai-detectors-accurate/).
+Para conocer la investigación detrás de estos límites, lee [qué tan precisos son los detectores de IA](/es/posts/are-ai-detectors-accurate/).
 
 ## Por qué una puntuación no es un veredicto
 

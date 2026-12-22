@@ -57,7 +57,7 @@ Najpraktyczniejsza rada: trzymaj się zasad obowiązujących na danych zajęciac
 
 Nie chodzi tylko o zabezpieczenie się na wypadek zarzutu. Jeśli AI pomogła ci ułożyć konspekt, przekazała uwagi lub wsparła programowanie, zrozumienie własnej argumentacji nadal jest ważniejsze niż dopracowany dokument.
 
-Jeśli postawiono ci już zarzut, zobacz nasz poradnik: [Co zrobić, jeśli niesłusznie zarzucono ci użycie AI?](https://www.aicaver.com/answers/falsely-accused-of-using-ai/).
+Jeśli postawiono ci już zarzut, zobacz nasz poradnik: [Co zrobić, jeśli niesłusznie zarzucono ci użycie AI?](/pl/answers/falsely-accused-of-using-ai/).
 
 ## Wniosek AI Caver
 

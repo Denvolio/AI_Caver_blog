@@ -244,6 +244,6 @@ Es si podemos determinar quién asume la responsabilidad de las ideas, las concl
 
 ## Respuestas prácticas sobre la detección de IA
 
-- [¿Por qué mi texto se marca como IA aunque lo haya escrito yo?](/answers/why-does-my-writing-get-flagged-as-ai/)
-- [¿Qué porcentaje de detección de IA es aceptable?](/answers/what-percentage-of-ai-detection-is-acceptable/)
-- [¿Te acusan falsamente de usar IA? Qué hacer.](/answers/falsely-accused-of-using-ai/)
+- [¿Por qué mi texto se marca como IA aunque lo haya escrito yo?](/es/answers/why-does-my-writing-get-flagged-as-ai/)
+- [¿Qué porcentaje de detección de IA es aceptable?](/es/answers/what-percentage-of-ai-detection-is-acceptable/)
+- [¿Te acusan falsamente de usar IA? Qué hacer.](/es/answers/falsely-accused-of-using-ai/)

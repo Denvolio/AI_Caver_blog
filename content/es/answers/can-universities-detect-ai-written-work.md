@@ -57,7 +57,7 @@ La recomendación práctica es sencilla: sigue las reglas de ese curso en partic
 
 No es solo una forma de protegerte ante una posible acusación. Si la IA te ayudó con un esquema, con comentarios sobre un borrador o con el código, entender el argumento final sigue siendo más importante que entregar un documento impecable.
 
-Si ya te han acusado, consulta nuestra guía sobre [qué hacer si te acusan falsamente de usar IA](https://www.aicaver.com/answers/falsely-accused-of-using-ai/).
+Si ya te han acusado, consulta nuestra guía sobre [qué hacer si te acusan falsamente de usar IA](/es/answers/falsely-accused-of-using-ai/).
 
 ## La perspectiva de AI Caver
 

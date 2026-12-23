@@ -67,4 +67,4 @@ Głębszy problem polega na tym, że dopracowany esej, raport czy fragment kodu 
 
 ## Przeczytaj pełną analizę
 
-Więcej o tym, co prace studentów nadal mogą udowodnić, gdy AI pomaga je tworzyć: [Punkt zwrotny w szkolnictwie wyższym: prace studentów są coraz lepsze. Nauka niekoniecznie.](https://www.aicaver.com/posts/higher-education-ai-breaking-point/)
+Więcej o tym, co prace studentów nadal mogą udowodnić, gdy AI pomaga je tworzyć: [Punkt zwrotny w szkolnictwie wyższym: prace studentów są coraz lepsze. Nauka niekoniecznie.](/pl/posts/higher-education-ai-breaking-point/)

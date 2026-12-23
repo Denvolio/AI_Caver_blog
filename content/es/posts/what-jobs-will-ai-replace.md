@@ -178,7 +178,7 @@ Pero la jornada también incluye impartir clases, detectar que un alumno no enti
 
 Un tutor de IA puede ofrecer explicaciones o ejercicios adicionales. Al evaluarlo hay que mirar el resultado del alumno: completar una tarea con ayuda y comprender el tema cuando se apaga la herramienta son cosas distintas.
 
-No hay datos suficientes para deducir cuántos docentes necesitarán los centros a partir del ahorro de tiempo al preparar clases. Escuelas y universidades ya deciden, sin embargo, qué tareas asignar al profesorado y cuáles a programas. Explicamos por qué un mejor trabajo del estudiante no siempre significa más aprendizaje en [nuestro artículo sobre educación superior](/posts/higher-education-ai-breaking-point/).
+No hay datos suficientes para deducir cuántos docentes necesitarán los centros a partir del ahorro de tiempo al preparar clases. Escuelas y universidades ya deciden, sin embargo, qué tareas asignar al profesorado y cuáles a programas. Explicamos por qué un mejor trabajo del estudiante no siempre significa más aprendizaje en [nuestro artículo sobre educación superior](/es/posts/higher-education-ai-breaking-point/).
 
 ## ¿Sustituirá la IA a los gestores de proyectos?
 

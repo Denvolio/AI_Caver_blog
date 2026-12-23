@@ -240,7 +240,7 @@ La inteligencia artificial se está convirtiendo en una herramienta corriente de
 
 Es si podemos determinar quién asume la responsabilidad de las ideas, las conclusiones y las consecuencias del trabajo publicado. Y ese es un problema mucho más complejo de lo que puede resolver un detector de IA moderno.
 
-**Lecturas relacionadas:** qué sigue demostrando el trabajo de un estudiante cuando la IA puede ayudar a producirlo, en [El punto de inflexión de la educación superior: los trabajos de los estudiantes mejoran, pero el aprendizaje no](/posts/higher-education-ai-breaking-point/)
+**Lecturas relacionadas:** qué sigue demostrando el trabajo de un estudiante cuando la IA puede ayudar a producirlo, en [El punto de inflexión de la educación superior: los trabajos de los estudiantes mejoran, pero el aprendizaje no](/es/posts/higher-education-ai-breaking-point/)
 
 ## Respuestas prácticas sobre la detección de IA
 

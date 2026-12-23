@@ -240,7 +240,7 @@ Sztuczna inteligencja staje się zwykłym narzędziem pracy intelektualnej. Cora
 
 Dotyczy tego, czy potrafimy ustalić, kto bierze odpowiedzialność za idee, wnioski i konsekwencje opublikowanej pracy. A to problem znacznie bardziej złożony niż ten, który potrafi rozwiązać współczesny detektor AI.
 
-**Warto przeczytać:** czego prace studentów nadal dowodzą, gdy AI może pomóc je tworzyć — w tekście [Punkt zwrotny w szkolnictwie wyższym: prace studentów są coraz lepsze. Nauka niekoniecznie.](/posts/higher-education-ai-breaking-point/)
+**Warto przeczytać:** czego prace studentów nadal dowodzą, gdy AI może pomóc je tworzyć — w tekście [Punkt zwrotny w szkolnictwie wyższym: prace studentów są coraz lepsze. Nauka niekoniecznie.](/pl/posts/higher-education-ai-breaking-point/)
 
 ## Praktyczne odpowiedzi o wykrywaniu AI
 

@@ -67,4 +67,4 @@ El problema de fondo es que un ensayo bien escrito, un buen informe o un fragmen
 
 ## Lee la investigación completa
 
-Para explorar qué sigue demostrando un trabajo académico cuando la IA contribuye a producirlo, lee [El punto de inflexión de la educación superior: los trabajos de los estudiantes mejoran, pero el aprendizaje no](https://www.aicaver.com/posts/higher-education-ai-breaking-point/).
+Para explorar qué sigue demostrando un trabajo académico cuando la IA contribuye a producirlo, lee [El punto de inflexión de la educación superior: los trabajos de los estudiantes mejoran, pero el aprendizaje no](/es/posts/higher-education-ai-breaking-point/).

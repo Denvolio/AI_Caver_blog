@@ -178,7 +178,7 @@ Dzień nauczyciela obejmuje też prowadzenie lekcji, zauważanie, że uczeń nie
 
 Tutor AI może zaproponować dodatkowe wyjaśnienie lub ćwiczenia. Liczy się jednak wynik ucznia: wykonanie zadania z narzędziem i zrozumienie tematu po jego wyłączeniu to różne rzeczy.
 
-Na podstawie oszczędności czasu przy planowaniu nie można wyliczyć przyszłej liczby nauczycieli. Szkoły i uczelnie już jednak decydują, które zadania przekazać nauczycielowi, a które programowi. O różnicy między lepszą pracą studenta a lepszą nauką pisaliśmy w [artykule o szkolnictwie wyższym](/posts/higher-education-ai-breaking-point/).
+Na podstawie oszczędności czasu przy planowaniu nie można wyliczyć przyszłej liczby nauczycieli. Szkoły i uczelnie już jednak decydują, które zadania przekazać nauczycielowi, a które programowi. O różnicy między lepszą pracą studenta a lepszą nauką pisaliśmy w [artykule o szkolnictwie wyższym](/pl/posts/higher-education-ai-breaking-point/).
 
 ## Czy AI zastąpi kierowników projektów?
 

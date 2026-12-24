@@ -32,7 +32,7 @@ Dania nie przyjęła jednak jednej spójnej filozofii. W tym samym pakiecie znal
 
 Wynik jest wymowną hybrydą: jedna ręka sięga po to, by wyraźniej zobaczyć kompetencje, druga — by ściślej kontrolować produkcję tekstu. Międzynarodowy zwrot od polowania na AI do weryfikowania człowieka naprawdę się zaczął — ale nie jest ani jednolity, ani zakończony.
 
-Zwięzłą odpowiedź na pytanie o naukę znajdziesz tutaj: [Does ChatGPT help students learn?](/answers/does-chatgpt-help-students-learn/) (po angielsku)
+Zwięzłą odpowiedź na pytanie o naukę znajdziesz tutaj: [Czy ChatGPT pomaga studentom się uczyć?](/pl/answers/does-chatgpt-help-students-learn/)
 
 ## Gdy praca się poprawia, a student nie
 

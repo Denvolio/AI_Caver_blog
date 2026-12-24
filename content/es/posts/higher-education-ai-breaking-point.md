@@ -32,7 +32,7 @@ Sin embargo, Dinamarca no se comprometió con una única filosofía coherente. E
 
 El resultado es un híbrido revelador: una mano se estira para ver con más claridad la competencia; la otra, para controlar más estrictamente la producción del texto. El giro internacional de cazar a la IA a verificar al ser humano ha comenzado de verdad, pero no es ni uniforme ni definitivo.
 
-Para una respuesta breve a la pregunta sobre el aprendizaje, consulta: [Does ChatGPT help students learn?](/answers/does-chatgpt-help-students-learn/) (en inglés)
+Para una respuesta breve a la pregunta sobre el aprendizaje, consulta: [¿ChatGPT ayuda a los estudiantes a aprender?](/es/answers/does-chatgpt-help-students-learn/)
 
 ## Cuando el trabajo mejora, pero el estudiante no
 

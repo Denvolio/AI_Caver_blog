@@ -40,6 +40,10 @@ capitalizeListTitles = false
     link = "/uk/about/"
   [languages.ru.params.author]
     link = "/ru/about/"
+  [languages.pl.params.author]
+    link = "/pl/about/"
+  [languages.es.params.author]
+    link = "/es/about/"
   [languages.pl]
     languageName = "Polski"
     weight = 4
@@ -64,7 +68,7 @@ capitalizeListTitles = false
   [params.author]
     name  = "Denys Voroshylov"
     email = "author@aicaver.com"
-    # Byline links to the author profile; UK/RU override below, PL/ES fall back to the English About.
+    # Byline links to the author profile; UK/RU/PL/ES override per language.
     link  = "/about/"
 
   # SEO settings for LoveIt

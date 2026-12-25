@@ -3,8 +3,8 @@ title: "Building an AI Newsroom: One Human Editor, a Team of AI Collaborators"
 seoTitle: "Building an AI Newsroom — An Ongoing Experiment"
 description: "Can one human editor run a serious publication with AI researchers, writers, editors, and illustrators? Inside the ongoing AI Caver experiment."
 slug: "building-an-ai-newsroom"
-date: 2026-10-21
-lastmod: 2026-10-21
+date: 2026-12-25
+lastmod: 2026-12-25
 layout: "project"
 heroStyle: "dark"
 modelStyle: "pipeline"

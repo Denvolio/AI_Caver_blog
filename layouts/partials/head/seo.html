@@ -62,6 +62,10 @@
 {{- else if .IsPage -}}
     {{- $authorName := .Params.author | default .Site.Params.Author.name | default "Denys Voroshylov" -}}
     {{- $author := dict "@type" "Person" "name" $authorName -}}
+    {{- if eq $authorName "Denys Voroshylov" -}}
+        {{- /* Same Person entity as the About page (ProfilePage mainEntity). */ -}}
+        {{- $author = merge $author (dict "@id" "https://www.aicaver.com/about/#person" "url" "https://www.aicaver.com/about/") -}}
+    {{- end -}}
     {{- $logo := .Site.Params.seo.image | default "/uploads/ai-caver-avatar.png" | absURL -}}
     {{- $publisher := dict
         "@type" "Organization"

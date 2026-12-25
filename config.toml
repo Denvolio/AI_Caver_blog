@@ -28,7 +28,7 @@ capitalizeListTitles = false
       keywords = ["ШІ", "штучний інтелект", "AI трейдинг", "автоматизація", "нейромережі", "LLM", "AI та робота"]
   [languages.ru]
     languageName = "Русский"
-    languageCode = "ru-RU"
+    languageCode = "ru"
     weight = 3
     contentDir = "content/ru"
     title = "AI Caver — Как ИИ меняет работу, здоровье, финансы и повседневную жизнь"
@@ -36,6 +36,10 @@ capitalizeListTitles = false
       description = "AI Caver — исследовательский блог о том, как искусственный интеллект меняет работу, медицину, трейдинг и повседневные решения. Автор — Денис Ворошилов."
       keywords = ["ИИ", "искусственный интеллект", "AI трейдинг", "автоматизация", "нейросети", "LLM", "AI и работа"]
 
+  [languages.uk.params.author]
+    link = "/uk/about/"
+  [languages.ru.params.author]
+    link = "/ru/about/"
   [languages.pl]
     languageName = "Polski"
     weight = 4
@@ -60,7 +64,8 @@ capitalizeListTitles = false
   [params.author]
     name  = "Denys Voroshylov"
     email = "author@aicaver.com"
-    link  = "https://aicaver.com"
+    # Byline links to the author profile; UK/RU override below, PL/ES fall back to the English About.
+    link  = "/about/"
 
   # SEO settings for LoveIt
   [params.seo]

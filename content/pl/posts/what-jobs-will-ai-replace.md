@@ -101,7 +101,7 @@ Kancelarie, działy księgowości i administracja wykorzystują AI do wyszukiwan
 
 Dokument może wyglądać przekonująco, a mimo to zawierać błąd. Wnioski trzeba sprawdzać, szczególnie przy podatkach, materiałach sądowych czy informacjach poufnych. Pracodawca musi ustalić, ile trwa kontrola i jak zmieni pracę zespołu.
 
-Szerszą kwestię liczby miejsc pracy, które mogły zniknąć lub nie powstać, omawiamy w [badaniu AI Caver o rynku pracy w 2026 i 2027 roku](/posts/ai-jobs-2026-2027/). Tutaj pytamy, jaka praca zmienia się najpierw i kto ją wykonywał.
+Szerszą kwestię liczby miejsc pracy, które mogły zniknąć lub nie powstać, omawiamy w [badaniu AI Caver o rynku pracy w 2026 i 2027 roku](/pl/posts/ai-jobs-2026-2027/). Tutaj pytamy, jaka praca zmienia się najpierw i kto ją wykonywał.
 
 ## Dlaczego AI może wykonać zadanie, ale człowiek nadal pracuje?
 

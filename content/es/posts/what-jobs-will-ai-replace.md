@@ -101,7 +101,7 @@ Despachos jurídicos, departamentos contables y oficinas administrativas utiliza
 
 Un documento puede parecer convincente y contener errores. Alguien debe comprobar las conclusiones, sobre todo con impuestos, escritos judiciales o información confidencial. La empresa tiene que calcular cuánto tarda esa revisión y cómo cambia el trabajo del equipo.
 
-En [nuestro estudio sobre empleo en 2026 y 2027](/posts/ai-jobs-2026-2027/) analizamos cuántos puestos podrían haber desaparecido o no haberse creado. Aquí preguntamos qué trabajo cambia primero y quién lo hacía.
+En [nuestro estudio sobre empleo en 2026 y 2027](/es/posts/ai-jobs-2026-2027/) analizamos cuántos puestos podrían haber desaparecido o no haberse creado. Aquí preguntamos qué trabajo cambia primero y quién lo hacía.
 
 ## ¿Por qué la IA puede hacer una tarea y la persona seguir en su puesto?
 

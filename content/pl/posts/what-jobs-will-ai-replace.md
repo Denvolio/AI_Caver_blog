@@ -136,7 +136,7 @@ Stanford Digital Economy Lab przeanalizowało amerykańskie dane administracyjne
 
 Nie oznacza to, że AI zwolniła 19% młodych pracowników. Badanie mierzy względną różnicę, a udział AI i innych czynników nadal jest badany.
 
-Pozostaje praktyczne pytanie: **gdzie początkujący zdobędzie doświadczenie, jeśli część zadań na poziomie wejściowym zmieni się lub zniknie?** Więcej w artykule [o pierwszej pracy i AI](/answers/will-ai-replace-entry-level-jobs/).
+Pozostaje praktyczne pytanie: **gdzie początkujący zdobędzie doświadczenie, jeśli część zadań na poziomie wejściowym zmieni się lub zniknie?** Więcej w artykule [o pierwszej pracy i AI](/pl/answers/will-ai-replace-entry-level-jobs/).
 
 > Gdzie początkujący zdobędzie doświadczenie, jeśli część zadań na poziomie wejściowym zmieni się lub zniknie?
 

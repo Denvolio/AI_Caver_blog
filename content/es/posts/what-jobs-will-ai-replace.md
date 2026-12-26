@@ -136,7 +136,7 @@ Stanford Digital Economy Lab examinó datos administrativos de empleo en EE. UU.
 
 Esto no significa que la IA despidiera al 19% de los jóvenes. El estudio mide una diferencia relativa; la contribución de la IA y otros factores sigue investigándose.
 
-La pregunta práctica ya existe: **¿dónde obtendrá experiencia un principiante si parte de las tareas de entrada cambia o desaparece?** Lo analizamos con más detalle en [Will AI Replace Entry-Level Jobs?](/answers/will-ai-replace-entry-level-jobs/).
+La pregunta práctica ya existe: **¿dónde obtendrá experiencia un principiante si parte de las tareas de entrada cambia o desaparece?** Lo analizamos con más detalle en [Will AI Replace Entry-Level Jobs?](/es/answers/will-ai-replace-entry-level-jobs/).
 
 > ¿dónde obtendrá experiencia un principiante si parte de las tareas de entrada cambia o desaparece?
 

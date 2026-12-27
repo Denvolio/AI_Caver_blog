@@ -31,3 +31,33 @@ other = "Подписаться на рассылку AI Caver"
 
 [newsletterLanguageNote]
 other = ""
+
+# --- Redesign v1 (home strip, feed, footer, related) ---
+[heroTitle]
+other = "Глубже в ИИ."
+[heroLead]
+other = "Как искусственный интеллект меняет работу, деньги, здоровье и повседневную жизнь."
+[followUs]
+other = "Мы в соцсетях:"
+[latestResearch]
+other = "Новые исследования"
+[exploreAnswers]
+other = "Все Answers"
+[relatedTitle]
+other = "Похожие исследования и ответы"
+[footerTagline]
+other = "Независимые исследования о том, как ИИ меняет работу и повседневную жизнь."
+[footerTags]
+other = "Теги"
+[footerContact]
+other = "Контакт"
+[minRead]
+other = "{{ .Count }} мин чтения"
+[newsletterFormNote]
+other = ""
+[typeArticle]
+other = "Статья"
+[typeAnswer]
+other = "Ответ"
+[readingProgress]
+other = "Прогресс чтения"

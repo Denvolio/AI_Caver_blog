@@ -52,3 +52,38 @@ other = "Zmień motyw"
 
 [poweredBySome]
 other = "Strona działa na {{ .Hugo }} | Motyw: {{ .Theme }}"
+
+# --- Redesign v1 (home strip, feed, footer, related) ---
+[heroTitle]
+other = "Głębiej w AI."
+[heroLead]
+other = "Jak sztuczna inteligencja zmienia pracę, finanse, zdrowie i codzienne życie."
+[followUs]
+other = "Obserwuj nas:"
+[latestResearch]
+other = "Najnowsze analizy"
+[exploreAnswers]
+other = "Wszystkie odpowiedzi"
+[relatedTitle]
+other = "Powiązane analizy i odpowiedzi"
+[footerTagline]
+other = "Niezależne analizy tego, jak AI zmienia pracę i codzienne życie."
+[footerTags]
+other = "Tagi"
+[footerContact]
+other = "Kontakt"
+[minRead]
+other = "{{ .Count }} min czytania"
+[newsletterFormNote]
+other = "Formularz zapisu jest w języku angielskim."
+[typeArticle]
+other = "Artykuł"
+[typeAnswer]
+other = "Odpowiedź"
+[readingProgress]
+other = "Postęp czytania"
+# Keeps Polish letters with diacritics searchable (assets/lib/lunr/lunr.pl.js).
+[lunrLanguageCode]
+other = "pl"
+[lunrLanguageLib]
+other = "lib/lunr/lunr.pl.js"

@@ -52,3 +52,33 @@ other = "Cambiar tema"
 
 [poweredBySome]
 other = "Con la tecnología de {{ .Hugo }} | Tema: {{ .Theme }}"
+
+# --- Redesign v1 (home strip, feed, footer, related) ---
+[heroTitle]
+other = "Más a fondo en la IA."
+[heroLead]
+other = "Cómo la inteligencia artificial está cambiando el trabajo, el dinero, la salud y la vida cotidiana."
+[followUs]
+other = "Síguenos:"
+[latestResearch]
+other = "Últimos análisis"
+[exploreAnswers]
+other = "Todas las respuestas"
+[relatedTitle]
+other = "Análisis y respuestas relacionados"
+[footerTagline]
+other = "Análisis independientes sobre cómo la IA cambia el trabajo y la vida cotidiana."
+[footerTags]
+other = "Etiquetas"
+[footerContact]
+other = "Contacto"
+[minRead]
+other = "{{ .Count }} min de lectura"
+[newsletterFormNote]
+other = "El formulario de suscripción está en inglés."
+[typeArticle]
+other = "Artículo"
+[typeAnswer]
+other = "Respuesta"
+[readingProgress]
+other = "Progreso de lectura"

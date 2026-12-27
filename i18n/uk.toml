@@ -31,3 +31,38 @@ other = "Підписатися на розсилку AI Caver"
 
 [newsletterLanguageNote]
 other = ""
+
+# --- Redesign v1 (home strip, feed, footer, related) ---
+[heroTitle]
+other = "Глибше в ШІ."
+[heroLead]
+other = "Як штучний інтелект змінює роботу, гроші, здоров’я та повсякденне життя."
+[followUs]
+other = "Ми в соцмережах:"
+[latestResearch]
+other = "Нові дослідження"
+[exploreAnswers]
+other = "Усі Answers"
+[relatedTitle]
+other = "Схожі дослідження та відповіді"
+[footerTagline]
+other = "Незалежні дослідження про те, як ШІ змінює роботу й повсякденне життя."
+[footerTags]
+other = "Теги"
+[footerContact]
+other = "Контакт"
+[minRead]
+other = "{{ .Count }} хв читання"
+[newsletterFormNote]
+other = ""
+[typeArticle]
+other = "Стаття"
+[typeAnswer]
+other = "Відповідь"
+[readingProgress]
+other = "Прогрес читання"
+# LoveIt ships no Ukrainian lunr stemmer; the Russian one keeps Cyrillic words searchable.
+[lunrLanguageCode]
+other = "ru"
+[lunrLanguageLib]
+other = "lib/lunr/lunr.ru.js"

@@ -46,35 +46,6 @@ header .logo--dark { display: none; }
   .ml-error { margin: .5rem 0 0 !important; }
 }
 
-.newsletter-slot__quick-form {
-  display: grid;
-  gap: .75rem;
-  margin: 0;
-  width: 100%;
-
-  input,
-  button {
-    border-radius: .35rem;
-    box-sizing: border-box;
-    font: inherit;
-    min-height: 2.8rem;
-    width: 100%;
-  }
-
-  input { border: 1px solid $global-border-color; padding: .65rem .8rem; }
-  button {
-    background: #000;
-    border: 0;
-    color: #fff;
-    cursor: pointer;
-    font-weight: 700;
-    padding: .65rem .8rem;
-  }
-  button:hover { opacity: .85; }
-}
-
-.newsletter-menu-link i { margin-right: .25rem; }
-
 // Compact evidence-answer section.
 .answers-index,
 .answers-page { max-width: 52rem; margin-left: auto; margin-right: auto; }
@@ -94,140 +65,6 @@ header .logo--dark { display: none; }
 [theme=dark] .answers-card time,
 [theme=dark] .answers-meta,
 [theme=dark] .answers-breadcrumbs { color: $global-font-secondary-color-dark; }
-
-.newsletter-slot--article,
-.newsletter-slot--standalone {
-  background: #f4f9fc;
-  border: 1px solid rgba(22, 119, 190, .22);
-  border-radius: .55rem;
-  margin: 2.25rem 0 1.5rem;
-  overflow: hidden;
-  padding: 1.25rem 1.4rem;
-
-  [theme=dark] & { background: #232d33; border-color: rgba(85, 189, 226, .28); }
-  .ml-form-embedWrapper { padding: 0 !important; }
-  .ml-form-embedContent h4 { font-size: 1.2rem !important; margin: 0 0 .3rem !important; }
-  .ml-form-embedContent p { font-size: .9rem !important; line-height: 1.35rem !important; margin: 0 0 .8rem !important; }
-  .ml-form-embedContent input,
-  .ml-form-embedContent button { border-radius: .35rem !important; }
-  .ml-form-embedContent button { background: #1677be !important; }
-  .ml-form-embedContent button:hover { background: #0f5f9a !important; }
-  .ml-form-embedContent .ml-form-embedSubmit { margin: 0 !important; }
-  .ml-form-embedContent .ml-form-embedSubmit button { height: 47px !important; }
-  .ml-form-embedContent .ml-form-checkboxRow,
-  .ml-form-embedContent .ml-form-checkboxRow p { font-size: .75rem !important; line-height: 1.1rem !important; }
-}
-
-@media only screen and (max-width: 480px) {
-  .newsletter-slot--article,
-  .newsletter-slot--standalone {
-    padding: 1rem;
-    [data-element="fields"] { display: block !important; }
-    .ml-form-embedSubmit button { margin-top: .45rem !important; width: 100% !important; }
-  }
-}
-
-// Desktop hero is a separate layer so the existing LoveIt mobile profile stays unchanged.
-.aicaver-desktop-hero { display: none; }
-
-@media only screen and (min-width: 801px) {
-  .home .home-profile--mobile { display: none; }
-
-  .home .aicaver-desktop-hero {
-    align-items: center;
-    display: grid;
-    gap: 2rem;
-    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
-    min-height: 0;
-    padding: .8rem 0 .5rem;
-    text-align: left;
-  }
-
-  .aicaver-desktop-hero__copy { max-width: 39rem; }
-  .aicaver-desktop-hero__subtitle {
-    color: $global-font-color;
-    font-size: clamp(1.05rem, 1.35vw, 1.3rem);
-    font-weight: 500;
-    line-height: 1.55;
-    margin: 0;
-    max-width: 34rem;
-  }
-  .aicaver-desktop-hero__social-label {
-    color: $global-font-secondary-color;
-    font-size: .78rem;
-    margin: 1.25rem 0 .35rem;
-  }
-  .aicaver-desktop-hero__socials {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .8rem;
-    margin: 0 0 1.75rem;
-  }
-  .aicaver-desktop-hero__socials a {
-    align-items: center;
-    border: 1px solid $global-border-color;
-    border-radius: .55rem;
-    display: inline-flex;
-    height: 3.5rem;
-    justify-content: center;
-    padding: .7rem;
-    width: 3.5rem;
-    transition: background .2s ease, border-color .2s ease, transform .2s ease;
-  }
-  .aicaver-desktop-hero__socials a:hover { transform: translateY(-2px); }
-  .aicaver-desktop-hero__socials i { font-size: .9rem; }
-  .aicaver-desktop-hero__socials i { font-size: 1.35rem; }
-  .aicaver-desktop-hero__subscribe {
-    max-width: 20rem;
-    padding-top: 0;
-  }
-  .aicaver-desktop-hero__subscribe-title { font-weight: 700; margin: 0 0 .35rem; }
-  .aicaver-desktop-hero__fineprint {
-    color: $global-font-secondary-color;
-    font-size: .72rem;
-    margin: .2rem 0 0;
-  }
-  .aicaver-desktop-hero .newsletter-slot {
-    margin: 0;
-    padding: 0;
-  }
-  .aicaver-desktop-hero .ml-form-embedContent h4,
-  .aicaver-desktop-hero .ml-form-embedContent > p { display: none !important; }
-  .aicaver-desktop-hero .ml-form-embedContent .ml-form-checkboxRow,
-  .aicaver-desktop-hero .ml-form-embedContent .ml-form-checkboxRow p { display: block !important; }
-  .aicaver-desktop-hero .ml-form-embedContent input { min-height: 2.8rem !important; }
-  .aicaver-desktop-hero .ml-form-embedContent .ml-form-embedSubmit button { min-height: 2.8rem !important; }
-  .aicaver-desktop-hero__art {
-    align-items: center;
-    aspect-ratio: .88 / 1;
-    display: flex;
-    justify-content: center;
-    min-height: 28rem;
-    position: relative;
-    width: 100%;
-  }
-  .aicaver-desktop-hero__art-frame {
-    align-items: center;
-    display: flex;
-    height: 100%;
-    max-width: 100%;
-    overflow: visible;
-    position: relative;
-    width: 100%;
-    z-index: 1;
-  }
-  .aicaver-desktop-hero__art img {
-    display: block;
-    height: 100%;
-    max-width: 100%;
-    object-fit: contain;
-    position: relative;
-    width: 100%;
-  }
-  [theme=dark] .aicaver-desktop-hero__socials a { border-color: $global-border-color-dark; }
-  [theme=dark] .aicaver-desktop-hero__subtitle,
-  [theme=dark] .aicaver-desktop-hero__fineprint { color: $global-font-secondary-color-dark; }
-}
 
 // AI Caver Answers block: English homepage, between pagination and footer.
 .page.aicaver-answers-cta-wrap,
@@ -327,91 +164,6 @@ header .logo--dark { display: none; }
   .aicaver-answers-cta__copy { order: 1; padding: .4rem 1.2rem 1.3rem; }
   .aicaver-answers-cta__title { font-size: 1.2rem; }
   .aicaver-answers-cta__text { font-size: .9rem; margin-bottom: .9rem; }
-}
-
-// Mobile hero: dark cave cover (desktop hides .home-profile--mobile at >=801px).
-.aicaver-mobile-hero {
-  background: linear-gradient(180deg, #121a30 0%, #1a2440 60%, #1f2b4a 100%);
-  border-radius: 1rem;
-  color: #fff;
-  margin: 1rem 0 2rem;
-  overflow: hidden;
-  text-align: left;
-}
-
-.aicaver-mobile-hero__sr {
-  border: 0;
-  clip: rect(0 0 0 0);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  white-space: nowrap;
-  width: 1px;
-}
-
-.aicaver-mobile-hero__art {
-  aspect-ratio: 1.12 / 1;
-  overflow: hidden;
-  position: relative;
-  width: 100%;
-
-  img {
-    display: block;
-    height: 100% !important;
-    inset: 0;
-    max-width: none;
-    object-fit: cover;
-    object-position: 50% 30%;
-    position: absolute;
-    width: 100% !important;
-    -webkit-mask-image: linear-gradient(#000 72%, transparent);
-            mask-image: linear-gradient(#000 72%, transparent);
-  }
-}
-
-.aicaver-mobile-hero__body {
-  margin-top: -2.2rem;
-  padding: 0 1.25rem 1.4rem;
-  position: relative;
-}
-
-.aicaver-mobile-hero__text {
-  color: #fff;
-  font-size: 1.25rem;
-  font-weight: 700;
-  line-height: 1.35;
-  margin: 0 0 1rem;
-}
-
-.aicaver-mobile-hero__socials {
-  display: flex;
-  gap: .6rem;
-  margin: 0 0 1rem;
-
-  a {
-    align-items: center;
-    border: 1px solid rgba(255, 255, 255, .25);
-    border-radius: .6rem;
-    color: #fff !important;
-    display: inline-flex;
-    font-size: 1.15rem;
-    height: 2.8rem;
-    justify-content: center;
-    width: 2.8rem;
-  }
-}
-
-.aicaver-mobile-hero__cta {
-  background: #55bde2;
-  border-radius: .55rem;
-  color: #10182b !important;
-  display: block;
-  font-size: .95rem;
-  font-weight: 700;
-  padding: .8rem 1rem;
-  text-align: center;
 }
 
 // Wide Markdown tables in articles scroll horizontally on narrow screens instead of widening the page.
@@ -598,4 +350,234 @@ a.ac-card:hover, a.ac-card:focus-visible { border-color: var(--ac-accent2); tran
   .ac-pipe { grid-template-columns: 1fr 1fr; }
   .ac-role { gap: .3rem; grid-template-columns: 1fr; }
   .ac-log li { grid-template-columns: 1fr; gap: .2rem; }
+}
+
+// ===========================================================================
+// Redesign v1 (Dec 2026): brand header, home subscription strip, compact feed,
+// article reading aids, related block, footer. Palette lives in _override.scss.
+// ===========================================================================
+:root {
+  --ac-navy: #06234b;
+  --ac-soft-bg: #f4f6f9;
+  --ac-line-c: #e4e9ef;
+  --ac-ink-c: #17202b;
+  --ac-muted-c: #586472;
+  --ac-btn: #06234b;
+  --ac-btn-text: #fff;
+  --ac-accent-c: #06234b;
+}
+[theme=dark] {
+  --ac-soft-bg: #25282c;
+  --ac-line-c: #3a4047;
+  --ac-ink-c: #e7ebee;
+  --ac-muted-c: #b3b9c3;
+  --ac-btn: #dbe9fc;
+  --ac-btn-text: #06234b;
+  --ac-accent-c: #9dc8ff;
+}
+
+// --- Header: horizontal brand logo, navy on light, white on dark ----------
+header .logo--dark, .ac-footer .logo--dark { display: none; }
+[theme=dark] header .logo--light, [theme=dark] .ac-footer .logo--light { display: none; }
+[theme=dark] header .logo--dark, [theme=dark] .ac-footer .logo--dark { display: inline-block; }
+#header-desktop .header-title a, #header-mobile .header-title a { align-items: center; display: inline-flex; }
+#header-desktop .header-title .logo { height: 34px; margin: 0; max-height: none; width: auto; }
+#header-mobile .header-title .logo { height: 30px; margin: 0; max-height: none; width: auto; }
+#header-desktop, #header-mobile { border-bottom: 1px solid var(--ac-line-c); box-shadow: none !important; }
+#header-desktop .menu-item { font-weight: 600; }
+#header-desktop .menu-item.active { color: var(--ac-accent-c); }
+
+// --- Reading progress (articles) -------------------------------------------
+.ac-progress { height: 3px; left: 0; pointer-events: none; position: fixed; right: 0; top: 0; z-index: 200; }
+.ac-progress span { background: var(--ac-accent-c); display: block; height: 100%; transform: scaleX(0); transform-origin: 0 50%; width: 100%; }
+
+// --- Home: subscription strip ----------------------------------------------
+.ac-home-hero { margin: 1.6rem 0 1.4rem; }
+.ac-home-hero__top { align-items: center; display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr) auto auto; margin-bottom: 1rem; }
+.ac-home-hero__title { color: var(--ac-ink-c); font-size: 2.1rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: 0 0 .35rem; }
+.ac-home-hero__lead { color: var(--ac-muted-c); font-size: 1.02rem; line-height: 1.45; margin: 0; }
+.ac-home-hero__art img { display: block; height: 120px; width: 96px; }
+.ac-social { align-items: center; display: flex; flex-wrap: wrap; font-size: .88rem; gap: .35rem .9rem; }
+.ac-social__label { color: var(--ac-muted-c); }
+.ac-social a { color: var(--ac-ink-c) !important; font-weight: 700; }
+.ac-social a i { display: none; }
+.ac-social a:hover { color: var(--ac-accent-c) !important; }
+
+.ac-feed-head { align-items: baseline; border-top: 1px solid var(--ac-line-c); display: flex; justify-content: space-between; margin: 0 0 1rem; padding-top: 1.2rem; }
+.ac-feed-head__title { font-size: 1.35rem; font-weight: 800; margin: 0; }
+.ac-feed-head__link { color: var(--ac-accent-c) !important; font-size: .9rem; font-weight: 700; white-space: nowrap; }
+
+@media only screen and (max-width: 800px) {
+  .ac-home-hero { margin: .9rem 0 1rem; }
+  .ac-home-hero__top { display: block; margin-bottom: .8rem; }
+  .ac-home-hero__art { display: none !important; }
+  .ac-home-hero__title { font-size: 1.65rem; }
+  .ac-home-hero__lead { font-size: 1rem; }
+  // On phones the social links sit under the form as icons.
+  .ac-home-hero__social { display: none; }
+  .ac-feed-head__title { font-size: 1.15rem; }
+}
+
+// --- Unified MailerLite form (home strip, end of article, subscribe page) --
+.newsletter-slot--home,
+.newsletter-slot--article {
+  background: var(--ac-soft-bg);
+  border: 1px solid var(--ac-line-c);
+  border-radius: .7rem;
+  padding: .9rem 1rem;
+}
+.newsletter-slot--article { margin: 2rem 0 1.5rem; }
+.newsletter-slot--standalone { margin: 1rem 0 1.5rem; }
+.newsletter-slot__title { color: var(--ac-ink-c); font-size: 1.02rem; font-weight: 800; margin: 0 0 .6rem !important; }
+.newsletter-slot__note { color: var(--ac-muted-c); font-size: .8rem; margin: .5rem 0 0 !important; }
+
+.newsletter-slot--home,
+.newsletter-slot--article {
+  // MailerLite's own heading/intro duplicates our title in the compact slots.
+  .ml-form-embedContent { display: none !important; }
+  form.ml-block-form { column-gap: .6rem; display: grid !important; grid-template-columns: minmax(0, 1fr) auto; }
+  form.ml-block-form > * { grid-column: 1 / -1; }
+  form.ml-block-form > .ml-form-formContent { grid-column: 1; grid-row: 1; margin: 0 !important; }
+  form.ml-block-form > .ml-form-embedSubmit { grid-column: 2; grid-row: 1; margin: 0 !important; width: auto !important; }
+  .ml-form-fieldRow { margin: 0 !important; }
+  .ml-form-embedPermissions { margin: .35rem 0 0 !important; }
+}
+
+.newsletter-slot {
+  .ml-form-embedWrapper .ml-form-embedBody input.form-control,
+  input[type="email"] {
+    background: #fff !important;
+    border: 1px solid var(--ac-line-c) !important;
+    border-radius: .45rem !important;
+    color: #17202b !important;
+    font-size: 1rem !important;
+    height: 46px !important;
+    padding: .6rem .8rem !important;
+  }
+  .ml-form-embedSubmit button.primary,
+  .ml-form-embedSubmit button {
+    background: var(--ac-btn) !important;
+    border: 0 !important;
+    border-radius: .45rem !important;
+    color: var(--ac-btn-text) !important;
+    font-size: .95rem !important;
+    font-weight: 700 !important;
+    height: 46px !important;
+    min-width: 7.5rem;
+    padding: 0 1.1rem !important;
+  }
+  .ml-form-embedSubmit button:hover { filter: brightness(1.15); }
+  .ml-form-embedPermissionsContent p,
+  .ml-form-embedPermissionsContent h4,
+  .ml-form-embedMailerLite-GDPR p,
+  .label-description,
+  .description {
+    color: var(--ac-muted-c) !important;
+    font-size: .78rem !important;
+    line-height: 1.35 !important;
+  }
+  .ml-form-embedPermissionsContent h4,
+  .label-description { color: var(--ac-ink-c) !important; font-weight: 700 !important; }
+  .ml-form-embedPermissionsOptionsCheckbox { margin: .2rem 0 !important; }
+  .ml-form-embedPermissionsOptionsCheckbox label { align-items: center; display: flex !important; gap: .45rem; }
+  .ml-form-embedPermissionsOptionsCheckbox input[type="checkbox"] { height: 18px; width: 18px; }
+  .ml-form-recaptcha { margin: .5rem 0 0 !important; }
+}
+
+// Compact until the reader starts filling in the form: the email field, button,
+// both consent checkboxes and the privacy line are always visible; the long
+// permission texts and reCAPTCHA open as soon as the form gets focus.
+.newsletter-slot--home:not(.is-open),
+.newsletter-slot--article:not(.is-open) {
+  .ml-form-embedPermissionsContent > h4,
+  .ml-form-embedPermissionsContent > p,
+  .description,
+  .ml-form-embedMailerLite-GDPR,
+  .ml-form-recaptcha { display: none !important; }
+  .ml-form-embedPermissionsContent.privacy-policy > p { display: block !important; }
+  .ml-form-embedPermissionsOptions { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+}
+
+@media only screen and (max-width: 480px) {
+  .newsletter-slot--home .ml-form-embedSubmit button,
+  .newsletter-slot--article .ml-form-embedSubmit button { min-width: 0; padding: 0 .9rem !important; }
+}
+
+// --- Feed: compact meta, no tag lists ---------------------------------------
+.single.summary .post-meta.ac-meta { color: var(--ac-muted-c); display: flex; flex-wrap: wrap; font-size: .86rem; gap: .15rem .45rem; }
+.single.summary .ac-meta a { color: var(--ac-muted-c) !important; }
+.single.summary .ac-meta .ac-meta__cat { color: var(--ac-accent-c) !important; font-weight: 700; }
+.single.summary .ac-meta__sep { opacity: .6; }
+.single.summary .post-footer { border-bottom: 1px dashed var(--ac-line-c); }
+
+// --- Article: compact collapsible table of contents on phones --------------
+#toc-static { border: 1px solid var(--ac-line-c); border-radius: .6rem; margin: .8rem 0 1.2rem; overflow: hidden; }
+#toc-static .toc-title { background: var(--ac-soft-bg) !important; font-size: .9rem !important; font-weight: 700; letter-spacing: .02em; padding: .55rem .9rem !important; }
+#toc-static .toc-content { font-size: .9rem; padding: 0 .9rem; }
+#toc-static .toc-content ul { margin: .4rem 0; }
+
+// Zoomable figures: show that images open larger.
+.page.single .content a.lightgallery { cursor: zoom-in; }
+
+// --- Related research and Answers ------------------------------------------
+.ac-related { border-top: 1px solid var(--ac-line-c); margin: 2.2rem 0 0; padding-top: 1.4rem; }
+.ac-related__title { font-size: 1.2rem !important; font-weight: 800; margin: 0 0 .8rem !important; }
+.ac-related__list { display: grid; gap: .7rem; grid-template-columns: 1fr 1fr; list-style: none; margin: 0; padding: 0 !important; }
+.ac-related__item { background: var(--ac-soft-bg); border: 1px solid var(--ac-line-c); border-radius: .6rem; list-style: none; padding: .75rem .9rem; }
+.ac-related__item::before { display: none; }
+.ac-related__type { color: var(--ac-muted-c); display: block; font-size: .72rem; font-weight: 700; letter-spacing: .06em; margin-bottom: .2rem; text-transform: uppercase; }
+.ac-related__link { color: var(--ac-ink-c) !important; font-weight: 700; line-height: 1.35; }
+.ac-related__link:hover { color: var(--ac-accent-c) !important; }
+@media only screen and (max-width: 680px) { .ac-related__list { grid-template-columns: 1fr; } }
+
+// --- Footer ----------------------------------------------------------------
+.footer.ac-footer { border-top: 1px solid var(--ac-line-c); font-size: .86rem; height: auto; line-height: 1.5; margin-top: 2.5rem; padding: 1.6rem 1rem 1.2rem; }
+.ac-footer__inner { align-items: center; display: grid; gap: .7rem 1.5rem; grid-template-columns: minmax(0, 1fr) auto; margin: 0 auto; max-width: 1000px; text-align: left; }
+.ac-footer__logo img { display: block; height: 28px; width: auto; }
+.ac-footer__tagline { color: var(--ac-muted-c); margin: .35rem 0 0; }
+.ac-footer__links { align-items: center; display: flex; flex-wrap: wrap; gap: .4rem 1rem; justify-content: flex-end; }
+.ac-footer__links a { color: var(--ac-ink-c) !important; font-weight: 600; }
+.ac-footer__links a:hover { color: var(--ac-accent-c) !important; }
+.ac-footer__sep { background: var(--ac-line-c); height: 1rem; width: 1px; }
+.ac-footer__legal { border-top: 1px solid var(--ac-line-c); color: var(--ac-muted-c); font-size: .78rem; grid-column: 1 / -1; margin: .4rem 0 0; padding-top: .8rem; }
+.ac-footer__legal a { color: var(--ac-muted-c) !important; }
+@media only screen and (max-width: 680px) {
+  .ac-footer__inner { grid-template-columns: 1fr; }
+  .ac-footer__links { justify-content: flex-start; }
+}
+.ac-home-hero__mobile-row { display: none; }
+@media only screen and (max-width: 800px) {
+  .ac-home-hero__mobile-row { align-items: center; color: var(--ac-muted-c); display: flex; font-size: .8rem; justify-content: space-between; margin-top: .7rem; }
+  .ac-icons { display: flex; gap: .2rem; }
+  .ac-icons a { align-items: center; color: var(--ac-ink-c) !important; display: inline-flex; font-size: 1.15rem; height: 44px; justify-content: center; width: 44px; }
+}
+// Fine-tuning after first preview.
+#header-desktop .header-wrapper, #header-mobile .header-wrapper { align-items: center; }
+#header-desktop .header-title, #header-mobile .header-title { align-items: center; display: flex; height: 3.5rem; line-height: 1; }
+@media only screen and (min-width: 801px) {
+  .ac-home-hero__top { gap: 1.2rem; grid-template-columns: minmax(0, 1fr) 96px 11.5rem; }
+  .ac-home-hero__social { justify-content: flex-end; text-align: right; }
+  .ac-home-hero__social .ac-social__label { flex-basis: 100%; }
+  .ac-home-hero__title { font-size: 2rem; white-space: nowrap; }
+}
+.home .ac-feed-head + .single.summary, .home .ac-feed-head ~ .single.summary:first-of-type { margin-top: 0; padding-top: .2rem; }
+.ac-home-hero__social { row-gap: .15rem; }
+// MailerLite scopes its styles to #mlb2-<id>; the slot ids (#subscribe, #newsletter)
+// give our brand button and field the higher specificity they need.
+#subscribe, #newsletter {
+  .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary,
+  .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button {
+    background: var(--ac-btn) !important;
+    border-color: var(--ac-btn) !important;
+    color: var(--ac-btn-text) !important;
+  }
+  .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input {
+    background: #fff !important;
+    border-color: var(--ac-line-c) !important;
+    border-radius: .45rem !important;
+    color: #17202b !important;
+    font-size: 1rem !important;
+    height: 46px !important;
+  }
+  .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary:hover { filter: brightness(1.12); }
 }

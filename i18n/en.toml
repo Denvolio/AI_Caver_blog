@@ -43,3 +43,33 @@ other = "Subscribe to the AI Caver newsletter"
 
 [newsletterLanguageNote]
 other = ""
+
+# --- Redesign v1 (home strip, feed, footer, related) ---
+[heroTitle]
+other = "Going deeper into AI."
+[heroLead]
+other = "How artificial intelligence is changing work, money, health and everyday life."
+[followUs]
+other = "Follow us:"
+[latestResearch]
+other = "Latest research"
+[exploreAnswers]
+other = "Explore Answers"
+[relatedTitle]
+other = "Related research and answers"
+[footerTagline]
+other = "Independent research on how AI changes work and everyday life."
+[footerTags]
+other = "Tags"
+[footerContact]
+other = "Contact"
+[minRead]
+other = "{{ .Count }} min read"
+[newsletterFormNote]
+other = ""
+[typeArticle]
+other = "Article"
+[typeAnswer]
+other = "Answer"
+[readingProgress]
+other = "Reading progress"

@@ -117,6 +117,22 @@ avatarURL = "/uploads/ai-caver-avatar.png"
 title     = "AI Caver"
 subtitle  = "Cuanto más nos adentramos en la IA, más oscuro se vuelve y más empinada es la pendiente."
 
+[params.search]
+  enable = true
+  type = "lunr"
+  contentLength = 3000
+  maxResultLength = 10
+  snippetLength = 30
+  highlightTag = "em"
+  absoluteURL = false
+
+[params.page]
+  lightgallery = true
+  [params.page.toc]
+    enable = true
+    keepStatic = false
+    auto = true
+
 [params.header]
   [params.header.title]
     logo   = "/uploads/ai-caver-mini.svg"
@@ -128,79 +144,151 @@ subtitle  = "Cuanto más nos adentramos en la IA, más oscuro se vuelve y más e
 # --- Меню (локализовано) ---
 [languages.en.menu]
   [[languages.en.menu.main]]
+    identifier = "home"
     name = "Home"
     url = "/"
     weight = 1
   [[languages.en.menu.main]]
-    name = "Posts"
+    identifier = "articles"
+    name = "Articles"
     url = "/posts/"
     weight = 2
   [[languages.en.menu.main]]
-    name = "About"
-    url = "/about/"
+    identifier = "answers"
+    name = "Answers"
+    url = "/answers/"
     weight = 3
   [[languages.en.menu.main]]
-    name = "Tags"
-    url = "/tags/"
+    identifier = "about"
+    name = "About"
+    url = "/about/"
     weight = 4
+  [[languages.en.menu.main]]
+    identifier = "subscribe"
+    name = "Subscribe"
+    url = "/subscribe/"
+    weight = 5
 
 [languages.uk.menu]
   [[languages.uk.menu.main]]
+    identifier = "home"
     name = "Головна"
     url = "/uk/"
     weight = 1
   [[languages.uk.menu.main]]
-    name = "Публікації"
+    identifier = "articles"
+    name = "Статті"
     url = "/uk/posts/"
     weight = 2
   [[languages.uk.menu.main]]
-    name = "Про сайт"
-    url = "/uk/about/"
+    identifier = "answers"
+    name = "Відповіді"
+    url = "/uk/answers/"
     weight = 3
   [[languages.uk.menu.main]]
-    name = "Теги"
-    url = "/uk/tags/"
+    identifier = "about"
+    name = "Про автора"
+    url = "/uk/about/"
     weight = 4
+  [[languages.uk.menu.main]]
+    identifier = "subscribe"
+    name = "Підписка"
+    url = "/uk/subscribe/"
+    weight = 5
 
 [languages.ru.menu]
   [[languages.ru.menu.main]]
+    identifier = "home"
     name = "Главная"
     url = "/ru/"
     weight = 1
   [[languages.ru.menu.main]]
-    name = "Публикации"
+    identifier = "articles"
+    name = "Статьи"
     url = "/ru/posts/"
     weight = 2
   [[languages.ru.menu.main]]
-    name = "О сайте"
-    url = "/ru/about/"
+    identifier = "answers"
+    name = "Ответы"
+    url = "/ru/answers/"
     weight = 3
   [[languages.ru.menu.main]]
-    name = "Теги"
-    url = "/ru/tags/"
+    identifier = "about"
+    name = "Об авторе"
+    url = "/ru/about/"
     weight = 4
+  [[languages.ru.menu.main]]
+    identifier = "subscribe"
+    name = "Подписка"
+    url = "/ru/subscribe/"
+    weight = 5
 
 # --- Таксономии (явно) ---
 
 [languages.pl.menu]
   [[languages.pl.menu.main]]
+    identifier = "home"
     name = "Strona główna"
     url = "/pl/"
     weight = 1
   [[languages.pl.menu.main]]
+    identifier = "articles"
+    name = "Artykuły"
+    url = "/pl/posts/"
+    weight = 2
+  [[languages.pl.menu.main]]
+    identifier = "answers"
     name = "Odpowiedzi"
     url = "/pl/answers/"
-    weight = 2
+    weight = 3
+  [[languages.pl.menu.main]]
+    identifier = "about"
+    name = "O autorze"
+    url = "/pl/about/"
+    weight = 4
+  [[languages.pl.menu.main]]
+    identifier = "subscribe"
+    name = "Subskrypcja"
+    url = "/pl/#subscribe"
+    weight = 5
 
 [languages.es.menu]
   [[languages.es.menu.main]]
+    identifier = "home"
     name = "Inicio"
     url = "/es/"
     weight = 1
   [[languages.es.menu.main]]
+    identifier = "articles"
+    name = "Artículos"
+    url = "/es/posts/"
+    weight = 2
+  [[languages.es.menu.main]]
+    identifier = "answers"
     name = "Respuestas"
     url = "/es/answers/"
-    weight = 2
+    weight = 3
+  [[languages.es.menu.main]]
+    identifier = "about"
+    name = "Sobre el autor"
+    url = "/es/about/"
+    weight = 4
+  [[languages.es.menu.main]]
+    identifier = "subscribe"
+    name = "Suscripción"
+    url = "/es/#subscribe"
+    weight = 5
+
+[related]
+  includeNewer = true
+  threshold = 60
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 40
 
 [taxonomies]
   tag = "tags"
@@ -214,7 +302,7 @@ subtitle  = "Cuanto más nos adentramos en la IA, más oscuro se vuelve y más e
 
 # --- HTML+RSS для разных типов страниц ---
 [outputs]
-home    = ["HTML", "RSS"]
+home    = ["HTML", "RSS", "JSON"]
 section = ["HTML", "RSS"]
 taxonomy= ["HTML", "RSS"]
 term    = ["HTML", "RSS"]

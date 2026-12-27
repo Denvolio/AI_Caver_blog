@@ -1,6 +1,7 @@
 {{- $params := .Scratch.Get "params" -}}
 
 <div class="post-footer" id="post-footer">
+    {{- partial "single/related.html" . -}}
     {{- partial "newsletter/form.html" (dict "context" . "variant" "article" "id" "newsletter") -}}
 
     <div class="post-info">

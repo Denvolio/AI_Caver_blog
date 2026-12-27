@@ -1,0 +1,20 @@
+{{- /*
+  Related research and Answers after an article or answer.
+  Hugo "related" search scored on shared tags and categories (see [related] in config.toml);
+  only articles and Answers of the same language, never the page itself, never random filler.
+*/ -}}
+{{- $pool := where .Site.RegularPages "Type" "in" (slice "posts" "answers") -}}
+{{- $related := $pool.Related . | first 4 -}}
+{{- with $related }}
+<section class="ac-related" aria-labelledby="ac-related-title">
+    <h2 id="ac-related-title" class="ac-related__title">{{ i18n "relatedTitle" }}</h2>
+    <ul class="ac-related__list">
+        {{- range . }}
+        <li class="ac-related__item">
+            <span class="ac-related__type">{{ if eq .Type "answers" }}{{ i18n "typeAnswer" }}{{ else }}{{ i18n "typeArticle" }}{{ end }}</span>
+            <a class="ac-related__link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+        {{- end }}
+    </ul>
+</section>
+{{- end }}

@@ -1,0 +1,11 @@
+{{- /* AI Caver: every article image opens in the LoveIt lightgallery viewer (zoom), not only titled ones. */ -}}
+{{- if .Title -}}
+    <figure>
+        {{- dict "Src" .Destination "Title" .Text "Caption" .Title "Linked" true "Resources" .Page.Resources | partial "plugin/img.html" -}}
+        <figcaption class="image-caption">
+            {{- .Title | safeHTML -}}
+        </figcaption>
+    </figure>
+{{- else -}}
+    {{- dict "Src" .Destination "Title" .Text "Alt" .Text "Linked" true "Resources" .Page.Resources | partial "plugin/img.html" -}}
+{{- end -}}

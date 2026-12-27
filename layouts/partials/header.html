@@ -3,27 +3,8 @@
     <div class="header-wrapper">
         <div class="header-title">
             <a href="{{ .Site.Home.RelPermalink }}" title="{{ .Site.Title }}">
-                {{- with .Site.Params.header.title -}}
-                    {{- with .logo -}}
-                        <img class="logo logo--light" src="{{ "/uploads/ai-caver-mini-light.png" | relURL }}" alt="" aria-hidden="true">
-                        <img class="logo logo--dark" src="{{ "/uploads/ai-caver-mini-dark.png" | relURL }}" alt="" aria-hidden="true">
-                    {{- end -}}
-                    {{- with .pre -}}
-                        <span class="header-title-pre">{{ . | safeHTML }}</span>
-                    {{- end -}}
-                    {{- if .typeit -}}
-                        {{- $id := dict "Content" .name "Scratch" $.Scratch | partial "function/id.html" -}}
-                        <span id="{{ $id }}" class="typeit"></span>
-                        {{- dict $id (slice $id) | dict "typeitMap" | merge ($.Scratch.Get "this") | $.Scratch.Set "this" -}}
-                    {{- else -}}
-                        {{- .name -}}
-                    {{- end -}}
-                    {{- with .post -}}
-                        <span class="header-title-post">{{ . | safeHTML }}</span>
-                    {{- end -}}
-                {{- else -}}
-                    {{- .Site.Title -}}
-                {{- end -}}
+                <img class="logo logo--light" src="{{ "/uploads/brand/ai-caver-logo-navy.webp" | relURL }}" width="386" height="96" alt="AI Caver">
+                    <img class="logo logo--dark" src="{{ "/uploads/brand/ai-caver-logo-white.webp" | relURL }}" width="386" height="96" alt="AI Caver">
             </a>
         </div>
         <div class="menu">
@@ -91,27 +72,8 @@
         <div class="header-wrapper">
             <div class="header-title">
                 <a href="{{ .Site.Home.RelPermalink }}" title="{{ .Site.Title }}">
-                    {{- with .Site.Params.header.title -}}
-                        {{- with .logo -}}
-                            <img class="logo logo--light" src="{{ "/uploads/ai-caver-mini-light.png" | relURL }}" alt="" aria-hidden="true">
-                            <img class="logo logo--dark" src="{{ "/uploads/ai-caver-mini-dark.png" | relURL }}" alt="" aria-hidden="true">
-                        {{- end -}}
-                        {{- with .pre -}}
-                            <span class="header-title-pre">{{ . | safeHTML }}</span>
-                        {{- end -}}
-                        {{- if .typeit -}}
-                            {{- $id := dict "Content" .name "Scratch" $.Scratch | partial "function/id.html" -}}
-                            <span id="{{ $id }}" class="typeit"></span>
-                            {{- dict $id (slice $id) | dict "typeitMap" | merge ($.Scratch.Get "this") | $.Scratch.Set "this" -}}
-                        {{- else -}}
-                            {{- .name -}}
-                        {{- end -}}
-                        {{- with .post -}}
-                            <span class="header-title-post">{{ . | safeHTML }}</span>
-                        {{- end -}}
-                    {{- else -}}
-                        {{- .Site.Title -}}
-                    {{- end -}}
+                    <img class="logo logo--light" src="{{ "/uploads/brand/ai-caver-logo-navy.webp" | relURL }}" width="386" height="96" alt="AI Caver">
+                    <img class="logo logo--dark" src="{{ "/uploads/brand/ai-caver-logo-white.webp" | relURL }}" width="386" height="96" alt="AI Caver">
                 </a>
             </div>
             <div class="menu-toggle" id="menu-toggle-mobile">

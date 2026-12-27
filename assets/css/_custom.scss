@@ -562,3 +562,22 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
 }
 .home .ac-feed-head + .single.summary, .home .ac-feed-head ~ .single.summary:first-of-type { margin-top: 0; padding-top: .2rem; }
 .ac-home-hero__social { row-gap: .15rem; }
+// MailerLite scopes its styles to #mlb2-<id>; the slot ids (#subscribe, #newsletter)
+// give our brand button and field the higher specificity they need.
+#subscribe, #newsletter {
+  .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary,
+  .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button {
+    background: var(--ac-btn) !important;
+    border-color: var(--ac-btn) !important;
+    color: var(--ac-btn-text) !important;
+  }
+  .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input {
+    background: #fff !important;
+    border-color: var(--ac-line-c) !important;
+    border-radius: .45rem !important;
+    color: #17202b !important;
+    font-size: 1rem !important;
+    height: 46px !important;
+  }
+  .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary:hover { filter: brightness(1.12); }
+}

@@ -82,3 +82,31 @@ other = "Artículo"
 other = "Respuesta"
 [readingProgress]
 other = "Progreso de lectura"
+
+# --- Legal & consent (draft v1) ---
+[cmpNotice]
+other = "AI Caver utiliza tecnologías necesarias. Con tu permiso, la analítica nos ayuda a mejorar el sitio."
+[cmpAllow]
+other = "Permitir analítica"
+[cmpReject]
+other = "Rechazar opcionales"
+[cmpManage]
+other = "Configuración de cookies"
+[cmpPolicy]
+other = "Política de cookies"
+[legalPrivacy]
+other = "Política de privacidad"
+[legalTerms]
+other = "Condiciones"
+[legalCookies]
+other = "Política de cookies"
+[legalDraft]
+other = "Borrador para revisión: todavía no está en vigor. Los elementos resaltados deben confirmarse."
+[nlNotice]
+other = "Date de baja cuando quieras."
+[nlEmailLabel]
+other = "Tu correo electrónico"
+[nlSubmit]
+other = "Suscribirme"
+[nlConsent]
+other = "Acepto recibir por correo electrónico avisos sobre nuevos artículos de AI Caver en inglés."

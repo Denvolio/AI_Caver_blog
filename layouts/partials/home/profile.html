@@ -28,7 +28,7 @@
     </div>
     {{ partial "newsletter/form.html" (dict "context" . "variant" "home" "id" "subscribe") }}
     <div class="ac-home-hero__mobile-row">
-        <span>{{ i18n "heroFineprint" }}</span>
+        <span></span>
         <nav class="ac-icons" aria-label="{{ i18n "socialNavLabel" }}">
             {{- range $socials }}
             <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .label }}"><i class="{{ .icon }} fa-fw" aria-hidden="true"></i></a>

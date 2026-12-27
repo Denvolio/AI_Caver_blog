@@ -61,3 +61,31 @@ other = "Статья"
 other = "Ответ"
 [readingProgress]
 other = "Прогресс чтения"
+
+# --- Legal & consent (draft v1) ---
+[cmpNotice]
+other = "Для работы AI Caver используются необходимые технологии. С вашего согласия аналитика помогает улучшать сайт."
+[cmpAllow]
+other = "Разрешить аналитику"
+[cmpReject]
+other = "Отклонить необязательные"
+[cmpManage]
+other = "Настройки cookies"
+[cmpPolicy]
+other = "Политика использования cookies"
+[legalPrivacy]
+other = "Политика конфиденциальности"
+[legalTerms]
+other = "Условия"
+[legalCookies]
+other = "Политика использования cookies"
+[legalDraft]
+other = "Черновик для проверки — ещё не действует. Выделенные пункты требуют подтверждения."
+[nlNotice]
+other = "Отписаться можно в любое время."
+[nlEmailLabel]
+other = "Ваш email"
+[nlSubmit]
+other = "Подписаться"
+[nlConsent]
+other = "Даю согласие на получение по email уведомлений о новых статьях AI Caver."

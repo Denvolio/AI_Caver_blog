@@ -1,0 +1,10 @@
+{{- /* Consent banner (CMP). Hidden until static/js/consent.js decides it is needed. Non-blocking. */ -}}
+{{- $cookiePolicy := "" -}}
+{{- with site.GetPage "/cookie-policy" }}{{ $cookiePolicy = .RelPermalink }}{{ end -}}
+<div class="ac-consent" id="ac-consent" role="region" aria-label="{{ i18n "cmpManage" }}" hidden>
+    <p class="ac-consent__text" id="ac-consent-text">{{ i18n "cmpNotice" }}{{ with $cookiePolicy }} <a href="{{ . }}">{{ i18n "cmpPolicy" }}</a>{{ end }}</p>
+    <div class="ac-consent__actions">
+        <button type="button" class="ac-consent__btn" data-consent="reject" aria-describedby="ac-consent-text">{{ i18n "cmpReject" }}</button>
+        <button type="button" class="ac-consent__btn" data-consent="allow" aria-describedby="ac-consent-text">{{ i18n "cmpAllow" }}</button>
+    </div>
+</div>

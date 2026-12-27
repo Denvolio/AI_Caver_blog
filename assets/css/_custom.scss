@@ -581,3 +581,76 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
   }
   .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary:hover { filter: brightness(1.12); }
 }
+
+// ===========================================================================
+// Legal & consent (draft v1)
+// ===========================================================================
+.ac-consent {
+  background: var(--ac-soft-bg);
+  border: 1px solid var(--ac-line-c);
+  border-radius: .8rem;
+  bottom: 1rem;
+  box-shadow: 0 8px 28px rgba(6, 35, 75, .16);
+  color: var(--ac-ink-c);
+  font-size: .88rem;
+  left: 50%;
+  max-width: 44rem;
+  padding: .85rem 1rem;
+  position: fixed;
+  transform: translateX(-50%);
+  width: calc(100% - 2rem);
+  z-index: 300;
+}
+.ac-consent[hidden] { display: none; }
+.ac-consent__text { line-height: 1.45; margin: 0 0 .7rem; }
+.ac-consent__text a { color: var(--ac-accent-c) !important; text-decoration: underline; }
+.ac-consent__actions { display: flex; gap: .6rem; justify-content: flex-end; }
+// Both choices look exactly the same: neither is pre-selected or visually favoured.
+.ac-consent__btn {
+  background: var(--ac-btn);
+  border: 0;
+  border-radius: .45rem;
+  color: var(--ac-btn-text);
+  cursor: pointer;
+  flex: 0 1 12rem;
+  font: inherit;
+  font-weight: 700;
+  min-height: 44px;
+  padding: .5rem 1rem;
+}
+.ac-consent__btn:hover { filter: brightness(1.12); }
+.ac-consent__btn:focus-visible, .ac-footer__cookie-btn:focus-visible { outline: 3px solid var(--ac-accent-c); outline-offset: 2px; }
+@media only screen and (max-width: 520px) {
+  .ac-consent { bottom: .5rem; padding: .75rem; width: calc(100% - 1rem); }
+  .ac-consent__btn { flex: 1 1 0; }
+}
+
+.ac-footer__legal-links { align-items: center; display: flex; flex-wrap: wrap; gap: .3rem 1rem; grid-column: 1 / -1; }
+.ac-footer__legal-links a, .ac-footer__cookie-btn { color: var(--ac-muted-c) !important; font-size: .82rem; }
+.ac-footer__cookie-btn { background: none; border: 0; cursor: pointer; font: inherit; padding: 0; text-decoration: underline; }
+.ac-footer__legal-links a:hover, .ac-footer__cookie-btn:hover { color: var(--ac-accent-c) !important; }
+
+.newsletter-slot__legal { color: var(--ac-muted-c); font-size: .78rem; margin: .45rem 0 0 !important; }
+.newsletter-slot__legal a { color: var(--ac-muted-c) !important; text-decoration: underline; }
+
+.ac-legal .content { font-size: 1rem; }
+.ac-legal__draft { background: #fff4d6; border: 1px solid #e8c766; border-radius: .5rem; color: #5a4300; font-size: .9rem; margin: .6rem 0 1.4rem; padding: .6rem .8rem; }
+.ac-legal__todo { background: #ffe7a3; border-radius: .25rem; color: #5a4300; font-size: .85em; font-weight: 700; padding: 0 .3rem; }
+[theme=dark] .ac-legal__draft { background: #3a3220; border-color: #6b5a26; color: #f1dfa6; }
+[theme=dark] .ac-legal__todo { background: #5a4a1c; color: #f6e7b8; }
+// Static newsletter placeholder (before MailerLite loads): same look as the real form.
+.newsletter-slot__placeholder { margin: 0; }
+.newsletter-slot__row { display: grid; gap: .6rem; grid-template-columns: minmax(0, 1fr) auto; }
+.newsletter-slot__row input[type="email"] {
+  background: #fff; border: 1px solid var(--ac-line-c); border-radius: .45rem; color: #17202b;
+  font: inherit; font-size: 1rem; height: 46px; min-width: 0; padding: .6rem .8rem;
+}
+.newsletter-slot__row button {
+  background: var(--ac-btn); border: 0; border-radius: .45rem; color: var(--ac-btn-text); cursor: pointer;
+  font: inherit; font-size: .95rem; font-weight: 700; height: 46px; min-width: 7.5rem; padding: 0 1.1rem;
+}
+.newsletter-slot__consent { align-items: flex-start; color: var(--ac-ink-c); display: flex; font-size: .8rem; gap: .45rem; line-height: 1.35; margin-top: .55rem; }
+.newsletter-slot__consent input { flex: none; height: 18px; margin: 0; width: 18px; }
+.newsletter-slot .ml-embedded[hidden], .newsletter-slot__placeholder[hidden] { display: none !important; }
+@media only screen and (max-width: 480px) { .newsletter-slot__row button { min-width: 0; padding: 0 .9rem; } }
+.sr-only { border: 0; clip: rect(0 0 0 0); height: 1px; margin: -1px; overflow: hidden; padding: 0; position: absolute; white-space: nowrap; width: 1px; }

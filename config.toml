@@ -117,6 +117,20 @@ avatarURL = "/uploads/ai-caver-avatar.png"
 title     = "AI Caver"
 subtitle  = "Cuanto más nos adentramos en la IA, más oscuro se vuelve y más empinada es la pendiente."
 
+# Serve LoveIt's libraries (icons, search, gallery) from aicaver.com instead of cdn.jsdelivr.net.
+[params.cdn]
+  data = ""
+
+# MailerLite: forms load only on interaction (static/js/newsletter.js). PL/ES use the English list.
+[params.newsletter]
+  account = "1739371"
+  [params.newsletter.forms]
+    en = "w3V58o"
+    uk = "x9iEO0"
+    ru = "704xqP"
+    pl = "w3V58o"
+    es = "w3V58o"
+
 [params.search]
   enable = true
   type = "lunr"
@@ -313,3 +327,8 @@ page    = ["HTML"]
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+
+# VERCEL_ENV lets the legal-page guard tell production deploys from previews.
+[security]
+  [security.funcs]
+    getenv = ['^HUGO_', '^CI$', '^VERCEL_ENV$']

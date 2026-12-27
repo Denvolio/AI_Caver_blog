@@ -66,3 +66,31 @@ other = "Прогрес читання"
 other = "ru"
 [lunrLanguageLib]
 other = "lib/lunr/lunr.ru.js"
+
+# --- Legal & consent (draft v1) ---
+[cmpNotice]
+other = "Для роботи AI Caver потрібні необхідні технології. За вашої згоди аналітика допомагає вдосконалювати сайт."
+[cmpAllow]
+other = "Дозволити аналітику"
+[cmpReject]
+other = "Відхилити необов'язкові"
+[cmpManage]
+other = "Налаштування cookies"
+[cmpPolicy]
+other = "Політика використання cookies"
+[legalPrivacy]
+other = "Політика конфіденційності"
+[legalTerms]
+other = "Умови"
+[legalCookies]
+other = "Політика використання cookies"
+[legalDraft]
+other = "Чернетка для перевірки — ще не діє. Виділені пункти потребують підтвердження."
+[nlNotice]
+other = "Відписатися можна будь-коли."
+[nlEmailLabel]
+other = "Ваша електронна адреса"
+[nlSubmit]
+other = "Підписатися"
+[nlConsent]
+other = "Погоджуюся отримувати електронною поштою сповіщення про нові статті AI Caver."

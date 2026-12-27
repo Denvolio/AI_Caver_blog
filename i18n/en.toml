@@ -73,3 +73,31 @@ other = "Article"
 other = "Answer"
 [readingProgress]
 other = "Reading progress"
+
+# --- Legal & consent (draft v1) ---
+[cmpNotice]
+other = "We use necessary technologies to run AI Caver. With your permission, analytics helps us improve the site."
+[cmpAllow]
+other = "Allow analytics"
+[cmpReject]
+other = "Reject optional"
+[cmpManage]
+other = "Cookie settings"
+[cmpPolicy]
+other = "Cookie Policy"
+[legalPrivacy]
+other = "Privacy Policy"
+[legalTerms]
+other = "Terms"
+[legalCookies]
+other = "Cookie Policy"
+[legalDraft]
+other = "Draft for review — not yet in force. Highlighted items still need to be confirmed."
+[nlNotice]
+other = "Unsubscribe anytime."
+[nlEmailLabel]
+other = "Your email"
+[nlSubmit]
+other = "Subscribe"
+[nlConsent]
+other = "I agree to receive email notifications about new AI Caver articles."

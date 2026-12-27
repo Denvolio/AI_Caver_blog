@@ -1,0 +1,47 @@
+---
+title: "Política de privacidad"
+description: "Cómo trata AI Caver los datos personales: boletín, visitas al sitio, analítica, proveedores de servicios y tus derechos."
+slug: "privacy-policy"
+translationKey: "privacy-policy"
+layout: "legal"
+legalDraft: true
+noindex: true
+showInMenu: false
+---
+
+Última actualización: [[EFFECTIVE_DATE]]
+
+AI Caver (www.aicaver.com) es una publicación independiente de investigación sobre inteligencia artificial. Esta política explica cómo tratamos los datos personales.
+
+## Responsable del tratamiento
+El responsable es Denys Voroshylov, empresario individual registrado en Polonia (JDG), NIP 5842860119, REGON 540144991. Contacto: [author@aicaver.com](mailto:author@aicaver.com). [[PUBLIC_BUSINESS_ADDRESS_ES]]
+
+## Boletín por correo electrónico
+Si te suscribes, tratamos tu correo electrónico, el idioma de la suscripción cuando se registra, el estado, las fechas y la prueba del consentimiento o de su retirada, y la información técnica necesaria para gestionar y proteger la suscripción. La finalidad es enviar avisos sobre nuevos artículos de AI Caver y gestionar la suscripción. La base jurídica es tu consentimiento (art. 6.1.a del RGPD). Facilitar el correo es voluntario; sin él no podemos enviar el boletín. No es necesario suscribirse para leer el sitio.
+
+[[DOI_AND_EMAIL_TRACKING_ES]]
+
+No utilizamos las direcciones de este boletín para publicidad personalizada ni para promocionar cursos de pago u otros productos al amparo de este consentimiento. Si introducimos comunicaciones comerciales que requieran consentimiento separado, lo solicitaremos antes de enviarlas. Puedes darte de baja en cualquier momento mediante el enlace del correo o contactando con nosotros. La retirada no afecta a la licitud del tratamiento anterior. Podemos conservar información limitada para acreditar el cumplimiento, evitar nuevos envíos tras la baja y proteger reclamaciones, sobre la base de las obligaciones legales o los intereses legítimos correspondientes en documentar el consentimiento y respetar su retirada.
+
+## Visitas al sitio, seguridad y analítica
+Al acceder al sitio, los servicios de alojamiento y seguridad pueden tratar direcciones IP, horas y URL de las solicitudes, datos del dispositivo y navegador y registros técnicos para prestar el servicio, corregir errores y prevenir abusos. Cuando corresponda, la base jurídica es nuestro interés legítimo en ofrecer un sitio fiable y seguro (art. 6.1.f del RGPD).
+
+[[ANALYTICS_AND_CAPTCHA_ES]]
+
+Para conocer el uso de cookies y tecnologías similares, consulta nuestra [Política de cookies](/es/cookie-policy/).
+
+## Contacto con la redacción
+Si nos escribes, tratamos tus datos de contacto y el contenido del mensaje para responder, atender solicitudes o proteger intereses jurídicos. Según el caso, la base es nuestro interés legítimo en gestionar la correspondencia, la aplicación de medidas precontractuales a petición tuya o el cumplimiento de una obligación legal (art. 6.1.f, b o c del RGPD).
+
+## Destinatarios y transferencias internacionales
+Utilizamos servicios externos de alojamiento, boletín, protección de formularios y, si está permitido, medición del uso del sitio, entre ellos Vercel, MailerLite y los servicios de Google correspondientes. [[PROCESSORS_AND_TRANSFERS_ES]]
+Si los datos se transfieren fuera del Espacio Económico Europeo, las garantías aplicables y la manera de obtener una copia se describen aquí: [[TRANSFER_SAFEGUARDS_ES]].
+
+## Conservación
+Los datos de las suscripciones activas se conservan mientras dure la suscripción. Después de la baja conservamos solo lo necesario para impedir nuevos envíos, acreditar el consentimiento, cumplir obligaciones legales o defender reclamaciones. [[RETENTION_ES]].
+
+## Tus derechos
+En las condiciones previstas por el RGPD, puedes acceder a tus datos, rectificarlos, suprimirlos, limitar su tratamiento, solicitar la portabilidad, oponerte al tratamiento basado en intereses legítimos y retirar el consentimiento. Puedes oponerte al marketing directo en cualquier momento. Escribe a author@aicaver.com. También puedes presentar una reclamación ante una autoridad de control competente, incluida la autoridad polaca UODO (https://uodo.gov.pl/). [[AUTOMATED_DECISIONS_ES]]
+
+## Cambios
+Actualizamos esta política cuando cambia el tratamiento de datos. Si una nueva finalidad exige consentimiento, lo solicitaremos por separado. La fecha inicial identifica la versión vigente.

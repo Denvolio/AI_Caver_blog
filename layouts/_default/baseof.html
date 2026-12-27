@@ -39,6 +39,9 @@
           query.addEventListener('change', applyTheme);
         </script>
 
+        {{- if and .IsPage (eq .Type "posts") }}
+        <div class="ac-progress" aria-hidden="true"><span id="ac-progress-bar"></span></div>
+        {{- end }}
         <div id="mask"></div>
         <div class="wrapper">
             {{- partial "header.html" . -}}
@@ -65,5 +68,25 @@
 
         {{- partial "assets.html" . -}}
         <script src="{{ `js/newsletter.js` | relURL }}" defer></script>
+        {{- if and .IsPage (eq .Type "posts") }}
+        <script>
+          (function () {
+            var bar = document.getElementById('ac-progress-bar');
+            var article = document.querySelector('.page.single .content') || document.body;
+            if (!bar) return;
+            var ticking = false;
+            function update() {
+              var rect = article.getBoundingClientRect();
+              var total = rect.height - window.innerHeight;
+              var done = total > 0 ? Math.min(Math.max(-rect.top / total, 0), 1) : 1;
+              bar.style.transform = 'scaleX(' + done + ')';
+              ticking = false;
+            }
+            window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+            window.addEventListener('resize', update);
+            update();
+          })();
+        </script>
+        {{- end }}
     </body>
 </html>

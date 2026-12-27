@@ -1,0 +1,40 @@
+// AI Caver brand palette (brandbook v0.4, prototype "Design Lab").
+// LoveIt imports this file after its own _variables.scss, so these values
+// replace the theme defaults without touching the theme itself.
+
+// Light theme
+$global-background-color: #fff;
+$global-font-color: #17202b;
+$global-font-secondary-color: #667381;
+$global-link-color: #06234b;
+$global-link-hover-color: #2c5a94;
+$global-border-color: #e4e9ef;
+$header-background-color: #fff;
+$header-hover-color: #06234b;
+$search-background-color: #f4f6f9;
+$single-link-color: #1f4f8a;
+$single-link-hover-color: #06234b;
+$table-thead-color: #f4f6f9;
+$blockquote-color: #06234b;
+$pagination-link-color: #06234b;
+$pagination-link-hover-color: #2c5a94;
+$selection-color: rgba(6, 35, 75, .16);
+
+// Dark theme: brighter secondary text than LoveIt's default #5d5d5f.
+$global-background-color-dark: #202224;
+$global-font-color-dark: #e7ebee;
+$global-font-secondary-color-dark: #a8b1bc;
+$global-link-color-dark: #e7ebee;
+$global-link-hover-color-dark: #9dc8ff;
+$global-border-color-dark: #3a4047;
+$header-background-color-dark: #202224;
+$header-hover-color-dark: #9dc8ff;
+$search-background-color-dark: #2b3036;
+$single-link-color-dark: #9dc8ff;
+$single-link-hover-color-dark: #dbe9fc;
+$table-background-color-dark: #25282c;
+$table-thead-color-dark: #2b3036;
+$blockquote-color-dark: #9dc8ff;
+$pagination-link-color-dark: #b3b9c3;
+$pagination-link-hover-color-dark: #fff;
+$selection-color-dark: rgba(157, 200, 255, .3);

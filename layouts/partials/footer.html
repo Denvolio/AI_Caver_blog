@@ -1,0 +1,30 @@
+{{- /*
+  Compact AI Caver footer (redesign v1): logo, socials, contact, tags, copyright.
+  Keeps the "Powered by Hugo / LoveIt" credit line from the theme (MIT-licensed LoveIt).
+  A privacy-policy link is added here once a privacy page exists (footerPrivacyURL in config).
+*/ -}}
+{{- $tags := site.GetPage "/tags" -}}
+<footer class="footer ac-footer">
+    <div class="footer-container ac-footer__inner">
+        <div class="ac-footer__brand">
+            <a class="ac-footer__logo" href="{{ site.Home.RelPermalink }}" aria-label="AI Caver">
+                <img class="logo--light" src="{{ "/uploads/brand/ai-caver-logo-navy.webp" | relURL }}" width="129" height="32" alt="AI Caver" loading="lazy">
+                <img class="logo--dark" src="{{ "/uploads/brand/ai-caver-logo-white.webp" | relURL }}" width="129" height="32" alt="AI Caver" loading="lazy">
+            </a>
+            <p class="ac-footer__tagline">{{ i18n "footerTagline" }}</p>
+        </div>
+        <nav class="ac-footer__links" aria-label="Footer">
+            <a href="https://www.instagram.com/aicavercom/" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialInstagram" }}"><i class="fab fa-instagram fa-fw" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@aicaver-blog" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialYouTube" }}"><i class="fab fa-youtube fa-fw" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@aicaver" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialTikTok" }}"><i class="fab fa-tiktok fa-fw" aria-hidden="true"></i></a>
+            <span class="ac-footer__sep" aria-hidden="true"></span>
+            <a href="mailto:{{ site.Params.Author.email }}">{{ i18n "footerContact" }}</a>
+            {{- with $tags }}<a href="{{ .RelPermalink }}">{{ i18n "footerTags" }}</a>{{ end }}
+            {{- with site.Params.footerPrivacyURL }}<a href="{{ . | relLangURL }}">{{ i18n "footerPrivacy" | default "Privacy" }}</a>{{ end }}
+        </nav>
+        <p class="ac-footer__legal">
+            © {{ now.Year }} AI Caver · {{ site.Params.Author.name }}
+            <span class="ac-footer__credit">· {{ dict "Hugo" `<a href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a>` "Theme" `<a href="https://github.com/dillonzq/LoveIt" target="_blank" rel="noopener noreferrer">LoveIt</a>` | T "poweredBySome" | safeHTML }}</span>
+        </p>
+    </div>
+</footer>

@@ -1,4 +1,4 @@
 ---
 title: "AI Caver"
-outputs: ["HTML", "RSS"]
+outputs: ["HTML", "RSS", "JSON"]
 ---

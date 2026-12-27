@@ -1,56 +1,44 @@
+{{- /*
+  Home first screen, "subscription strip" layout (redesign v1, approved by Denys).
+  Desktop: title + lead, small cave illustration and social links on one row,
+  the full MailerLite form as a strip underneath. Mobile: no illustration at all
+  (the <picture> is not rendered below 801px, so the image is never downloaded there).
+*/ -}}
 {{- $profile := .Site.Params.home.profile -}}
-
-{{/* Mobile hero: dark cave cover. Hidden on desktop (>=801px) by _custom.scss. */}}
-{{- /* Hero strings live in i18n/<lang>.toml; a language without a string falls back to English. */ -}}
-{{- $heroText := i18n "heroText" -}}
-{{- $subscribeTitle := i18n "heroSubscribeTitle" -}}
-{{- $languageNote := i18n "newsletterLanguageNote" -}}
-{{- /* Languages without their own subscribe page (PL, ES) fall back to the English one. */ -}}
-{{- $subscribeURL := "/subscribe/" | relURL -}}
-{{- with site.GetPage "/subscribe" }}{{ $subscribeURL = .RelPermalink }}{{ end -}}
-<section class="home-profile--mobile aicaver-mobile-hero">
-    <h1 class="aicaver-mobile-hero__sr">{{ $profile.title | default "AI Caver" }}</h1>
-    <div class="aicaver-mobile-hero__art" aria-hidden="true">
-        <img src="{{ "/uploads/ai-caver-mobile-hero-cave-780.webp" | relURL }}"
-             srcset="{{ "/uploads/ai-caver-mobile-hero-cave-780.webp" | relURL }} 780w, {{ "/uploads/ai-caver-mobile-hero-cave.webp" | relURL }} 1033w"
-             sizes="100vw" width="780" height="730" alt="" loading="eager" decoding="async" fetchpriority="high">
-    </div>
-    <div class="aicaver-mobile-hero__body">
-        <p class="aicaver-mobile-hero__text">{{ $heroText }}</p>
-        <nav class="aicaver-mobile-hero__socials" aria-label="{{ i18n "socialNavLabel" }}">
-            <a href="https://www.instagram.com/aicavercom/" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialInstagram" }}"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-            <a href="https://www.youtube.com/@aicaver-blog" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialYouTube" }}"><i class="fab fa-youtube" aria-hidden="true"></i></a>
-            <a href="https://www.tiktok.com/@aicaver" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialTikTok" }}"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+{{- $socials := slice
+    (dict "name" "Instagram" "url" "https://www.instagram.com/aicavercom/" "icon" "fab fa-instagram" "label" (i18n "socialInstagram"))
+    (dict "name" "YouTube" "url" "https://www.youtube.com/@aicaver-blog" "icon" "fab fa-youtube" "label" (i18n "socialYouTube"))
+    (dict "name" "TikTok" "url" "https://www.tiktok.com/@aicaver" "icon" "fab fa-tiktok" "label" (i18n "socialTikTok")) -}}
+<section class="ac-home-hero" aria-labelledby="ac-home-title">
+    <div class="ac-home-hero__top">
+        <div class="ac-home-hero__copy">
+            <h1 id="ac-home-title" class="ac-home-hero__title">{{ i18n "heroTitle" }}</h1>
+            <p class="ac-home-hero__lead">{{ i18n "heroLead" }}</p>
+        </div>
+        <picture class="ac-home-hero__art" aria-hidden="true">
+            <source media="(min-width: 801px)" srcset="{{ "/uploads/brand/ai-caver-hero-rappel-120.webp" | relURL }} 1x, {{ "/uploads/brand/ai-caver-hero-rappel-240.webp" | relURL }} 2x">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="96" height="120" alt="">
+        </picture>
+        <nav class="ac-home-hero__social ac-social" aria-label="{{ i18n "socialNavLabel" }}">
+            <span class="ac-social__label">{{ i18n "followUs" }}</span>
+            {{- range $socials }}
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .label }}"><i class="{{ .icon }}" aria-hidden="true"></i><span class="ac-social__name">{{ .name }}</span></a>
+            {{- end }}
         </nav>
-        <a class="aicaver-mobile-hero__cta" href="{{ $subscribeURL }}">{{ $subscribeTitle }}</a>
-        {{- with $languageNote }}<p class="aicaver-mobile-hero__note" style="font-size:.8rem;opacity:.75;margin:.5rem 0 0;text-align:center">{{ . }}</p>{{ end }}
+    </div>
+    {{ partial "newsletter/form.html" (dict "context" . "variant" "home" "id" "subscribe") }}
+    <div class="ac-home-hero__mobile-row">
+        <span>{{ i18n "heroFineprint" }}</span>
+        <nav class="ac-icons" aria-label="{{ i18n "socialNavLabel" }}">
+            {{- range $socials }}
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .label }}"><i class="{{ .icon }} fa-fw" aria-hidden="true"></i></a>
+            {{- end }}
+        </nav>
     </div>
 </section>
-
-{{/* Desktop-only hero. */}}
-{{- $socialLabel := i18n "heroSocialLabel" -}}
-{{- $fineprint := i18n "heroFineprint" -}}
-<section class="aicaver-desktop-hero" aria-labelledby="aicaver-desktop-title">
-    <div class="aicaver-desktop-hero__copy">
-        <p id="aicaver-desktop-title" class="aicaver-desktop-hero__subtitle">{{ $heroText }}</p>
-
-        <p class="aicaver-desktop-hero__social-label">{{ $socialLabel }}</p>
-        <nav class="aicaver-desktop-hero__socials" aria-label="{{ i18n "socialNavLabel" }}">
-            <a href="https://www.instagram.com/aicavercom/" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialInstagram" }}"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-            <a href="https://www.youtube.com/@aicaver-blog" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialYouTube" }}"><i class="fab fa-youtube" aria-hidden="true"></i></a>
-            <a href="https://www.tiktok.com/@aicaver" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "socialTikTok" }}"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
-        </nav>
-
-        <div class="aicaver-desktop-hero__subscribe">
-            <p class="aicaver-desktop-hero__subscribe-title">{{ $subscribeTitle }}</p>
-            {{ partial "newsletter/form.html" (dict "context" . "variant" "desktop" "id" "aicaver-desktop-newsletter") }}
-            <p class="aicaver-desktop-hero__fineprint">{{ $fineprint }}{{ with $languageNote }} {{ . }}{{ end }}</p>
-        </div>
-    </div>
-
-    <div class="aicaver-desktop-hero__art" aria-hidden="true">
-        <div class="aicaver-desktop-hero__art-frame">
-            <img src="{{ "/uploads/ai-caver-desktop-hero-rappel.webp" | relURL }}" alt="" loading="eager" decoding="async">
-        </div>
-    </div>
-</section>
+<div class="ac-feed-head">
+    <h2 class="ac-feed-head__title">{{ i18n "latestResearch" }}</h2>
+    {{- with site.GetPage "/answers" }}
+    <a class="ac-feed-head__link" href="{{ .RelPermalink }}">{{ i18n "exploreAnswers" }} →</a>
+    {{- end }}
+</div>

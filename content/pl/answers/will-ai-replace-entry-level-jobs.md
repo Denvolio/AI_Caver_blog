@@ -53,4 +53,4 @@ Jeśli znikną pierwsze szczeble, pracodawcy mogą w końcu stanąć przed powa�
 
 ## Przeczytaj pełną analizę
 
-Szersze pytanie o to, gdzie AI naprawdę zmienia decyzje kadrowe, a gdzie firmy mogą traktować ją jako wygodne wytłumaczenie restrukturyzacji, omawiamy w tekście [Are AI Layoffs Real — Or Just a Convenient Excuse?](/posts/ai-layoffs-real-or-convenient-excuse/) (po angielsku).
+Szersze pytanie o to, gdzie AI naprawdę zmienia decyzje kadrowe, a gdzie firmy mogą traktować ją jako wygodne wytłumaczenie restrukturyzacji, omawiamy w tekście [Zwolnienia przez AI: rzeczywistość czy wygodna wymówka?](/pl/posts/ai-layoffs-real-or-convenient-excuse/).

@@ -53,4 +53,4 @@ Si desaparecen los primeros peldaños, las empresas podrían acabar enfrentándo
 
 ## Lee la investigación completa
 
-Para la pregunta más amplia de dónde la IA está cambiando de verdad las decisiones sobre plantillas y dónde las empresas pueden estar usándola como una explicación cómoda para una reestructuración, lee [Are AI Layoffs Real — Or Just a Convenient Excuse?](/posts/ai-layoffs-real-or-convenient-excuse/) (en inglés).
+Para la pregunta más amplia de dónde la IA está cambiando de verdad las decisiones sobre plantillas y dónde las empresas pueden estar usándola como una explicación cómoda para una reestructuración, lee [Despidos por IA: ¿realidad o una excusa conveniente?](/es/posts/ai-layoffs-real-or-convenient-excuse/).

@@ -305,7 +305,7 @@ Si un buen trabajo de un estudiante ya no demuestra la competencia de su autor, 
 
 ## Lecturas relacionadas
 
-El mismo límite entre usar la IA como asistente y tratarla como un oráculo también define el [trading asistido por IA](/posts/ai-trading-2026-better-assistants-not-better-oracles/) (en inglés). Y los incentivos institucionales detrás de la automatización se analizan desde otro ángulo en [Are AI Layoffs Real — Or Just a Convenient Excuse?](/posts/ai-layoffs-real-or-convenient-excuse/) (en inglés).
+El mismo límite entre usar la IA como asistente y tratarla como un oráculo también define el [trading asistido por IA](/posts/ai-trading-2026-better-assistants-not-better-oracles/) (en inglés). Y los incentivos institucionales detrás de la automatización se analizan desde otro ángulo en [Despidos por IA: ¿realidad o una excusa conveniente?](/es/posts/ai-layoffs-real-or-convenient-excuse/).
 
 ## Fuentes principales
 

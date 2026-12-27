@@ -305,7 +305,7 @@ Jeśli mocna praca studenta nie dowodzi już kompetencji jej autora, to co pośw
 
 ## Warto przeczytać
 
-Ta sama granica między używaniem AI jako asystenta a traktowaniem jej jak wyroczni kształtuje też [handel wspierany przez AI](/posts/ai-trading-2026-better-assistants-not-better-oracles/) (po angielsku). A instytucjonalne bodźce stojące za automatyzacją z innej strony analizujemy w tekście [Are AI Layoffs Real — Or Just a Convenient Excuse?](/posts/ai-layoffs-real-or-convenient-excuse/) (po angielsku).
+Ta sama granica między używaniem AI jako asystenta a traktowaniem jej jak wyroczni kształtuje też [handel wspierany przez AI](/posts/ai-trading-2026-better-assistants-not-better-oracles/) (po angielsku). A instytucjonalne bodźce stojące za automatyzacją z innej strony analizujemy w tekście [Zwolnienia przez AI: rzeczywistość czy wygodna wymówka?](/pl/posts/ai-layoffs-real-or-convenient-excuse/).
 
 ## Najważniejsze źródła
 

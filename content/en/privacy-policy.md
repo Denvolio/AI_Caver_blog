@@ -26,7 +26,7 @@ We do not use newsletter addresses for personalised advertising or for promoting
 ## Website visits, security and analytics
 When the website is accessed, hosting and security services may process IP addresses, request times and URLs, device and browser information and technical logs to deliver the site, detect errors and prevent abuse. Our legitimate interest in providing a reliable and secure service is the legal basis where applicable (Article 6(1)(f) GDPR).
 
-[[ANALYTICS_AND_CAPTCHA_EN]]
+With your consent (Article 6(1)(a) GDPR) we use Google Analytics 4 to understand which pages are read and how the site is used. It is loaded only after you click "Allow analytics", without Google signals or advertising features, and you can withdraw consent at any time in Cookie settings. When you start using the subscription form, Google reCAPTCHA checks whether the request comes from a person; it processes technical data such as your IP address and browser information, based on our legitimate interest in protecting the form against spam and abuse (Article 6(1)(f) GDPR). Details are in the Cookie Policy.
 
 For information about cookies and similar technologies, see our [Cookie Policy](/cookie-policy/).
 
@@ -41,7 +41,7 @@ If data are transferred outside the European Economic Area, the applicable trans
 Active newsletter data are retained while the subscription lasts. Data retained after withdrawal are limited to what is needed for suppression and evidence of consent, or for legal obligations and claims. [[RETENTION_EN]].
 
 ## Your rights
-Subject to applicable conditions under GDPR, you have the right to access, correct, erase and restrict processing of your data, request portability, object to processing based on legitimate interests and withdraw consent. You may object to direct marketing at any time. To exercise your rights, email author@aicaver.com. You can also complain to a competent supervisory authority, including the Polish Personal Data Protection Office (UODO), https://uodo.gov.pl/. [[AUTOMATED_DECISIONS_EN]]
+Subject to applicable conditions under GDPR, you have the right to access, correct, erase and restrict processing of your data, request portability, object to processing based on legitimate interests and withdraw consent. You may object to direct marketing at any time. To exercise your rights, email author@aicaver.com. You can also complain to a competent supervisory authority, including the Polish Personal Data Protection Office (UODO), https://uodo.gov.pl/. We do not use profiling or automated decision-making that produces legal or similarly significant effects for you.
 
 ## Updates
 We update this policy when processing changes. If a new purpose requires consent, we request it separately. The date at the top identifies the current version.

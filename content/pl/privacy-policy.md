@@ -26,7 +26,7 @@ Na podstawie tej zgody nie wykorzystujemy adresów do reklamy spersonalizowanej 
 ## Korzystanie z serwisu, bezpieczeństwo i analityka
 Podczas odwiedzin serwisu dostawcy hostingu i usług bezpieczeństwa mogą przetwarzać adres IP, czas i URL żądania, dane przeglądarki i urządzenia oraz dzienniki techniczne w celu dostarczania serwisu, usuwania usterek i zapobiegania nadużyciom. W odpowiednich przypadkach podstawą jest nasz prawnie uzasadniony interes polegający na zapewnieniu niezawodności i bezpieczeństwa (art. 6 ust. 1 lit. f RODO).
 
-[[ANALYTICS_AND_CAPTCHA_PL]]
+Za Twoją zgodą (art. 6 ust. 1 lit. a RODO) korzystamy z Google Analytics 4, aby wiedzieć, które strony są czytane i jak korzysta się z serwisu. Analityka jest ładowana dopiero po kliknięciu „Zezwól na analitykę”, bez sygnałów Google i funkcji reklamowych, a zgodę możesz w każdej chwili wycofać w ustawieniach cookies. Gdy zaczynasz korzystać z formularza zapisu, Google reCAPTCHA sprawdza, czy zgłoszenie wysyła człowiek; w tym celu przetwarzane są dane techniczne, takie jak adres IP i informacje o przeglądarce, na podstawie naszego prawnie uzasadnionego interesu w ochronie formularza przed spamem i nadużyciami (art. 6 ust. 1 lit. f RODO). Szczegóły znajdziesz w Polityce plików cookies.
 
 Informacje o plikach cookies i podobnych technologiach znajdują się w [Polityce plików cookies](/pl/cookie-policy/).
 
@@ -41,7 +41,7 @@ Jeśli dane są przekazywane poza Europejski Obszar Gospodarczy, stosowane zabez
 Dane aktywnej subskrypcji przechowujemy do czasu jej zakończenia. Po rezygnacji pozostają jedynie informacje niezbędne do zapobiegania ponownym wysyłkom, udokumentowania zgody, wypełnienia obowiązków prawnych lub ochrony roszczeń. [[RETENTION_PL]].
 
 ## Twoje prawa
-Na warunkach określonych w RODO przysługuje Ci prawo dostępu do danych, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych, sprzeciwu wobec przetwarzania opartego na uzasadnionym interesie i wycofania zgody. Możesz w każdej chwili wnieść sprzeciw wobec marketingu bezpośredniego. Napisz do nas na author@aicaver.com. Masz także prawo wnieść skargę do właściwego organu nadzorczego, w tym Prezesa Urzędu Ochrony Danych Osobowych (https://uodo.gov.pl/). [[AUTOMATED_DECISIONS_PL]]
+Na warunkach określonych w RODO przysługuje Ci prawo dostępu do danych, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych, sprzeciwu wobec przetwarzania opartego na uzasadnionym interesie i wycofania zgody. Możesz w każdej chwili wnieść sprzeciw wobec marketingu bezpośredniego. Napisz do nas na author@aicaver.com. Masz także prawo wnieść skargę do właściwego organu nadzorczego, w tym Prezesa Urzędu Ochrony Danych Osobowych (https://uodo.gov.pl/). Nie stosujemy profilowania ani zautomatyzowanego podejmowania decyzji wywołujących wobec Ciebie skutki prawne lub w podobny sposób istotnie na Ciebie wpływających.
 
 ## Zmiany polityki
 Aktualizujemy politykę w razie zmian sposobu przetwarzania. Jeżeli nowy cel wymaga zgody, poprosimy o nią osobno. Data na początku dokumentu oznacza aktualną wersję.

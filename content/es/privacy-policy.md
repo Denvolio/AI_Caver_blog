@@ -26,7 +26,7 @@ No utilizamos las direcciones de este boletín para publicidad personalizada ni 
 ## Visitas al sitio, seguridad y analítica
 Al acceder al sitio, los servicios de alojamiento y seguridad pueden tratar direcciones IP, horas y URL de las solicitudes, datos del dispositivo y navegador y registros técnicos para prestar el servicio, corregir errores y prevenir abusos. Cuando corresponda, la base jurídica es nuestro interés legítimo en ofrecer un sitio fiable y seguro (art. 6.1.f del RGPD).
 
-[[ANALYTICS_AND_CAPTCHA_ES]]
+Con tu consentimiento (art. 6.1.a del RGPD) utilizamos Google Analytics 4 para saber qué páginas se leen y cómo se usa el sitio. Se carga solo después de que hagas clic en «Permitir analítica», sin señales de Google ni funciones publicitarias, y puedes retirar el consentimiento en cualquier momento en la configuración de cookies. Cuando empiezas a usar el formulario de suscripción, Google reCAPTCHA comprueba si la solicitud la envía una persona; para ello trata datos técnicos como tu dirección IP y la información del navegador, sobre la base de nuestro interés legítimo en proteger el formulario contra el spam y los abusos (art. 6.1.f del RGPD). Encontrarás más detalles en la Política de cookies.
 
 Para conocer el uso de cookies y tecnologías similares, consulta nuestra [Política de cookies](/es/cookie-policy/).
 
@@ -41,7 +41,7 @@ Si los datos se transfieren fuera del Espacio Económico Europeo, las garantías
 Los datos de las suscripciones activas se conservan mientras dure la suscripción. Después de la baja conservamos solo lo necesario para impedir nuevos envíos, acreditar el consentimiento, cumplir obligaciones legales o defender reclamaciones. [[RETENTION_ES]].
 
 ## Tus derechos
-En las condiciones previstas por el RGPD, puedes acceder a tus datos, rectificarlos, suprimirlos, limitar su tratamiento, solicitar la portabilidad, oponerte al tratamiento basado en intereses legítimos y retirar el consentimiento. Puedes oponerte al marketing directo en cualquier momento. Escribe a author@aicaver.com. También puedes presentar una reclamación ante una autoridad de control competente, incluida la autoridad polaca UODO (https://uodo.gov.pl/). [[AUTOMATED_DECISIONS_ES]]
+En las condiciones previstas por el RGPD, puedes acceder a tus datos, rectificarlos, suprimirlos, limitar su tratamiento, solicitar la portabilidad, oponerte al tratamiento basado en intereses legítimos y retirar el consentimiento. Puedes oponerte al marketing directo en cualquier momento. Escribe a author@aicaver.com. También puedes presentar una reclamación ante una autoridad de control competente, incluida la autoridad polaca UODO (https://uodo.gov.pl/). No utilizamos la elaboración de perfiles ni decisiones automatizadas que produzcan efectos jurídicos para ti o te afecten significativamente de modo similar.
 
 ## Cambios
 Actualizamos esta política cuando cambia el tratamiento de datos. Si una nueva finalidad exige consentimiento, lo solicitaremos por separado. La fecha inicial identifica la versión vigente.

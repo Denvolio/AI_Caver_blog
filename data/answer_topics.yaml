@@ -31,6 +31,13 @@ topics:
       ru: "Бизнес и автоматизация"
       pl: "Biznes i automatyzacja"
       es: "Negocios y automatización"
+  - id: privacy
+    label:
+      en: "Privacy & security"
+      uk: "Приватність і безпека"
+      ru: "Приватность и безопасность"
+      pl: "Prywatność i bezpieczeństwo"
+      es: "Privacidad y seguridad"
   - id: finance
     label:
       en: "Finance & investing"

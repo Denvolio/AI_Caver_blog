@@ -1,27 +1,21 @@
 {{- /*
-  Home first screen (redesign v1.1).
-  Desktop: left column = title, lead and a compact subscription block; right column = the
-  brand-package cave illustration (hero/ai-caver-desktop-hero-rappel.webp, resized) with the
-  social icons under it. Target height of the block: about 230 px, so the first article cover
-  is already on the first screen.
-  Mobile (<=800px): no illustration at all — the <picture> has no source below 801px, so the
-  image is never downloaded; title and form use the full width, icons sit under the form.
+  Home first screen (redesign v1.2, approved concept 28.12.2026).
+  Desktop: two equal columns — slogan, lead and a row of social icons on the left;
+  the compact MailerLite form on a contrast card on the right. No illustration.
+  Mobile (<=800px): the columns stack, icons stay in one row.
+  Called from layouts/index.html with dict "page" and "first": on /page/2/ and later only
+  the feed heading is shown (the H1 stays for screen readers so the page outline is unchanged).
 */ -}}
+{{- $page := .page -}}
 {{- $socials := slice
     (dict "name" "Instagram" "url" "https://www.instagram.com/aicavercom/" "icon" "fab fa-instagram" "label" (i18n "socialInstagram"))
     (dict "name" "YouTube" "url" "https://www.youtube.com/@aicaver-blog" "icon" "fab fa-youtube" "label" (i18n "socialYouTube"))
     (dict "name" "TikTok" "url" "https://www.tiktok.com/@aicaver" "icon" "fab fa-tiktok" "label" (i18n "socialTikTok")) -}}
+{{- if .first }}
 <section class="ac-home-hero" aria-labelledby="ac-home-title">
-    <div class="ac-home-hero__main">
+    <div class="ac-home-hero__copy">
         <h1 id="ac-home-title" class="ac-home-hero__title">{{ i18n "heroTitle" }}</h1>
         <p class="ac-home-hero__lead">{{ i18n "heroLead" }}</p>
-        {{ partial "newsletter/form.html" (dict "context" . "variant" "home" "id" "subscribe") }}
-    </div>
-    <div class="ac-home-hero__side">
-        <picture class="ac-home-hero__art" aria-hidden="true">
-            <source media="(min-width: 801px)" srcset="{{ "/uploads/brand/ai-caver-hero-rappel-160.webp" | relURL }} 1x, {{ "/uploads/brand/ai-caver-hero-rappel-320.webp" | relURL }} 2x">
-            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="160" height="200" alt="">
-        </picture>
         <nav class="ac-icons" aria-label="{{ i18n "socialNavLabel" }}">
             <span class="ac-icons__label">{{ i18n "followUs" }}</span>
             {{- range $socials }}
@@ -29,8 +23,14 @@
             {{- end }}
         </nav>
     </div>
+    <div class="ac-home-hero__form">
+        {{ partial "newsletter/form.html" (dict "context" $page "variant" "home" "id" "subscribe") }}
+    </div>
 </section>
-<div class="ac-feed-head">
+{{- else }}
+<h1 class="sr-only">{{ i18n "heroTitle" }}</h1>
+{{- end }}
+<div class="ac-feed-head{{ if not .first }} ac-feed-head--paged{{ end }}">
     <h2 class="ac-feed-head__title">{{ i18n "latestResearch" }}</h2>
     {{- with site.GetPage "/answers" }}
     <a class="ac-feed-head__link" href="{{ .RelPermalink }}">{{ i18n "exploreAnswers" }} →</a>

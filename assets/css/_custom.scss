@@ -391,31 +391,30 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
 .ac-progress { height: 3px; left: 0; pointer-events: none; position: fixed; right: 0; top: 0; z-index: 200; }
 .ac-progress span { background: var(--ac-accent-c); display: block; height: 100%; transform: scaleX(0); transform-origin: 0 50%; width: 100%; }
 
-// --- Home: first screen (v1.1) ---------------------------------------------
-.ac-home-hero { align-items: center; display: grid; gap: 1.6rem; grid-template-columns: minmax(0, 1fr) 160px; margin: 1.4rem 0 1.2rem; }
-.ac-home-hero__main { min-width: 0; }
-.ac-home-hero__title { color: var(--ac-ink-c); font-size: 2rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: 0 0 .3rem; }
-.ac-home-hero__lead { color: var(--ac-muted-c); font-size: 1rem; line-height: 1.45; margin: 0 0 .75rem; text-wrap: balance; }
-.ac-home-hero__side { align-items: center; display: flex; flex-direction: column; gap: .3rem; }
-.ac-home-hero__art img { display: block; height: 200px; width: 160px; }
-.ac-icons { align-items: center; display: flex; gap: .1rem; }
-.ac-icons__label { color: var(--ac-muted-c); display: none; font-size: .8rem; margin-right: .3rem; }
-.ac-icons a { align-items: center; border-radius: .4rem; color: var(--ac-ink-c) !important; display: inline-flex; font-size: 1.15rem; height: 36px; justify-content: center; width: 36px; }
+// --- Home: first screen (v1.2, approved concept) ---------------------------
+// Two equal columns: copy + social icons | compact form card. No illustration.
+.ac-home-hero { align-items: center; display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin: 1.3rem 0 1.1rem; }
+.ac-home-hero__copy, .ac-home-hero__form { min-width: 0; }
+.ac-home-hero__title { color: var(--ac-ink-c); font-size: 2rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: 0 0 .35rem; text-wrap: balance; }
+.ac-home-hero__lead { color: var(--ac-muted-c); font-size: 1rem; line-height: 1.45; margin: 0 0 .6rem; text-wrap: pretty; }
+.ac-icons { align-items: center; display: flex; flex-wrap: nowrap; gap: .15rem; }
+.ac-icons__label { color: var(--ac-muted-c); font-size: .85rem; margin-right: .35rem; white-space: nowrap; }
+.ac-icons a { align-items: center; border-radius: .4rem; color: var(--ac-ink-c) !important; display: inline-flex; font-size: 1.2rem; height: 36px; justify-content: center; width: 36px; }
 .ac-icons a:hover { background: var(--ac-soft-bg); color: var(--ac-accent-c) !important; }
+.ac-home-hero .newsletter-slot--home { margin: 0; }
 
 .ac-feed-head { align-items: baseline; border-top: 1px solid var(--ac-line-c); display: flex; justify-content: space-between; margin: 0 0 1rem; padding-top: 1.1rem; }
+.ac-feed-head--paged { border-top: 0; margin-top: 1.2rem; padding-top: 0; }
 .ac-feed-head__title { font-size: 1.35rem; font-weight: 800; margin: 0; }
 .ac-feed-head__link { color: var(--ac-accent-c) !important; font-size: .9rem; font-weight: 700; white-space: nowrap; }
 
 @media only screen and (max-width: 800px) {
-  .ac-home-hero { display: block; margin: .9rem 0 1rem; }
-  .ac-home-hero__art { display: none !important; }
-  .ac-home-hero__title { font-size: 1.65rem; }
-  .ac-home-hero__lead { margin-bottom: .7rem; }
-  .ac-home-hero__side { align-items: stretch; margin-top: .35rem; }
-  .ac-icons { justify-content: flex-end; }
-  .ac-icons__label { display: inline; margin-right: auto; }
-  .ac-icons a { height: 44px; width: 44px; }
+  .ac-home-hero { display: block; margin: .8rem 0 .9rem; }
+  .ac-home-hero__title { font-size: 1.6rem; margin-bottom: .25rem; }
+  .ac-home-hero__lead { margin-bottom: .35rem; }
+  .ac-home-hero__copy { margin-bottom: .6rem; }
+  .ac-icons a { height: 44px; width: 40px; }
+  .ac-feed-head { padding-top: .9rem; }
   .ac-feed-head__title { font-size: 1.15rem; }
 }
 

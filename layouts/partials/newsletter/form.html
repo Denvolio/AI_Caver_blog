@@ -21,7 +21,7 @@
             <input id="{{ $uid }}-email" type="email" name="email" autocomplete="email" placeholder="{{ i18n "nlEmailLabel" }}">
             <button type="submit">{{ i18n "nlSubmit" }}</button>
         </div>
-        <label class="newsletter-slot__consent"><input type="checkbox" name="consent"> <span>{{ i18n "nlConsent" }}</span></label>
+        <label class="newsletter-slot__consent"><input type="checkbox" name="consent"> <span>{{ replace (i18n "nlConsent") "AI Caver" "AI Caver" }}</span></label>
     </form>
     <div class="ml-embedded" hidden></div>
     <noscript><a href="{{ $subscribePage }}">{{ i18n "newsletterSubscribe" }}</a></noscript>

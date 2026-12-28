@@ -247,3 +247,4 @@ description: "Наскільки точні ШІ-детектори? Незал�
 - [Чому детектор ШІ позначає мій текст як написаний ШІ?](/uk/answers/why-does-my-writing-get-flagged-as-ai/)
 - [Який відсоток ШІ в тексті вважається допустимим?](/uk/answers/what-percentage-of-ai-detection-is-acceptable/)
 - [Що робити, якщо вас помилково звинуватили у використанні ШІ?](/uk/answers/falsely-accused-of-using-ai/)
+- [Чи може Turnitin виявити текст, написаний ШІ?](/uk/answers/can-turnitin-detect-ai-writing/)

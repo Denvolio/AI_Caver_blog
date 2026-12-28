@@ -245,3 +245,4 @@ AI-детектор, как правило, не располагает таки
 - [Почему детектор ИИ помечает мой текст как написанный ИИ?](/ru/answers/why-does-my-writing-get-flagged-as-ai/)
 - [Какой процент AI-детекции считается допустимым?](/ru/answers/what-percentage-of-ai-detection-is-acceptable/)
 - [Что делать, если вас ошибочно обвинили в использовании ИИ?](/ru/answers/falsely-accused-of-using-ai/)
+- [Может ли Turnitin определить текст, написанный ИИ?](/ru/answers/can-turnitin-detect-ai-writing/)

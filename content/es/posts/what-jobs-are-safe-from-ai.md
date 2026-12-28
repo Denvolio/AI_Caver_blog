@@ -382,6 +382,8 @@ Para ampliar la perspectiva más allá de los ocho ejemplos analizados, comparem
 
 En el mapa conceptual siguiente compararemos dos ejes: la resistencia tecnológica del trabajo y la resiliencia económica de su mercado. La posición de una especialidad concreta no es una coordenada medida objetivamente: cambia según la especialización, la edad del trabajador, el país y el escenario económico. Aun así, la separación de los ejes ayuda a comprender por qué un técnico de manicura y un ingeniero que mantiene infraestructura pueden estar protegidos de la sustitución directa y tener perspectivas de ingresos completamente distintas.
 
+Respuestas sobre profesiones concretas: [¿La IA reemplazará a los abogados?](/es/answers/will-ai-replace-lawyers/) · [¿La IA reemplazará a los contables?](/es/answers/will-ai-replace-accountants/) · [¿La IA reemplazará a los profesores?](/es/answers/will-ai-replace-teachers/)
+
 ## Tres escenarios para el futuro del trabajo
 
 Nadie puede predecir con suficiente precisión qué capacidades técnicas estarán disponibles en 2030. Por eso propongo considerar tres posibilidades condicionales en lugar de una única previsión.

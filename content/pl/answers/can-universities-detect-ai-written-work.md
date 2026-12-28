@@ -1,71 +1,48 @@
 ---
-title: "Czy uczelnie potrafią wykryć tekst napisany przez AI?"
-seoTitle: "Czy uczelnie potrafią wykryć tekst napisany przez AI?"
-description: "Detektor AI może wskazać tekst do sprawdzenia, ale nie dowodzi, kto go napisał. Zobacz, na jakich dowodach uczelnie mogą się oprzeć."
-date: 2026-12-19T09:51:00+01:00
-lastmod: 2026-12-19T09:51:00+01:00
-slug: "can-universities-detect-ai-written-work"
-translationKey: "can-universities-detect-ai-written-work"
-author: "Denys Voroshylov"
+title: Czy uczelnie potrafią wykryć tekst napisany przez AI?
+seoTitle: Jak wykładowcy sprawdzają użycie AI w pracach studentów?
+description: 'Jak wykładowcy sprawdzają użycie ChatGPT: detektory, źródła, szkice, ustne wyjaśnienia i ograniczenia każdej z tych metod.'
+date: '2026-12-19T09:51:00+01:00'
+lastmod: 2026-12-28T10:32:07+01:00
+slug: can-universities-detect-ai-written-work
+translationKey: can-universities-detect-ai-written-work
+author: Denys Voroshylov
 draft: false
-type: "answers"
-tags: ["AI w edukacji", "uczciwość akademicka", "detektory AI", "Turnitin", "szkolnictwo wyższe", "pisanie z AI"]
-categories: ["Edukacja i AI"]
+type: answers
 answer_topic: detection
+tags:
+- detektory AI
+- wykrywanie AI
+- Turnitin
+- uczciwość akademicka
+- pisanie z AI
+categories:
+- Edukacja i AI
 ---
 
-**Nie na tyle wiarygodnie, by sam wynik wystarczył do udowodnienia naruszenia zasad uczciwości akademickiej. Uczelnia może użyć detektora AI, by wytypować pracę do dokładniejszego sprawdzenia. Detektor nie ustali jednak, kto napisał pracę ani jak student korzystał z AI. Rzetelna ocena wymaga innych dowodów: zasad obowiązujących na zajęciach, informacji o tym, jak powstawała praca, szkiców i źródeł, a czasem także rozmowy ze studentem.**
+**Wykładowcy mogą sprawdzać użycie AI, analizując wyniki detektorów, źródła, historię pracy oraz wyjaśnienia studenta. Ale ani wynik detektora, ani styl pisania same w sobie nie dowodzą, że pracę przygotował ChatGPT.** Kluczowe jest ustalenie, czy naruszono zasady konkretnego zadania, i zgromadzenie niezależnych dowodów.
 
-## Co tak naprawdę wykrywa detektor AI?
+## Co może obejmować postępowanie dotyczące uczciwości akademickiej?
 
-Detektory tekstu generowanego przez AI nie odnajdują ukrytych znaków wodnych ani nie odtwarzają historii dokumentu. Szukają w tekście wzorców statystycznych przypominających te, które występują w tekstach generowanych przez modele językowe.
-
-To może być przydatny sygnał. Ale sygnał to nie dowód autorstwa.
-
-Turnitin, najczęściej używane narzędzie w tej dziedzinie, informuje, że jego raport dotyczący tekstu generowanego przez AI może błędnie zaklasyfikować zarówno tekst napisany przez człowieka, jak i tekst wygenerowany lub sparafrazowany przez AI. Firma wyraźnie zaznacza, że sam wynik nie powinien być podstawą decyzji na niekorzyść studenta. [Zobacz wytyczne Turnitin](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report).
-
-Sposób prezentacji wyniku odzwierciedla tę niepewność: Turnitin nie podaje dokładnych wartości od 1% do 19%, bo w tym przedziale częściej zdarzają się wyniki fałszywie dodatnie.
+- **Detektor AI.** Jeśli uczelnia na to pozwala, wykładowca może zobaczyć podejrzane fragmenty. Sam [Turnitin](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report) ostrzega przed traktowaniem raportu jako jedynej podstawy sankcji.
+- **Treść.** Można zweryfikować fakty, cytowania, istnienie źródeł i związek argumentacji z materiałem zajęć. Zmyślone odniesienia mogą wskazywać na niedostateczną weryfikację, ale ludzie też popełniają błędy.
+- **Proces.** Notatki, obliczenia, szkice i historia wersji pomagają zrozumieć, jak powstawał tekst. Ich brak nie dowodzi autorstwa AI: student mógł pisać offline.
+- **Rozmowa.** Wyjaśnienie argumentu lub wykonanie podobnego zadania pozwala ocenić zrozumienie. Na wynik mogą jednak wpływać stres, trudności językowe, niepełnosprawność czy forma rozmowy. Obrona ustna nie jest testem autorstwa.
 
 Więcej o badaniach nad tymi ograniczeniami: [Jak dokładne są detektory AI?](/pl/posts/are-ai-detectors-accurate/).
 
-## Dlaczego wynik detektora to nie wyrok?
+## Dlaczego uczelnie postępują różnie?
 
-Detektor może oznaczyć tekst napisany w całości przez człowieka. Może też przeoczyć użycie AI, zwłaszcza gdy student gruntownie przeredagował tekst, użył AI tylko do zaplanowania lub zredagowania pracy albo wybrał format, z którym narzędzie słabo sobie radzi.
+Nie ma jednej procedury. Vanderbilt [wyłączył detektor AI Turnitin w 2023 r.](https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/), a Washington State University [zrezygnował z niego w lutym 2026 r.](https://provost.wsu.edu/policies/artificial_intelligence/detecting-and-reporting-misconduct/), zachowując sprawdzanie podobieństw tekstowych. Wytyczne WSU kładą nacisk na jasne zasady przedmiotu i rozmowę ze studentem.
 
-Problem nie jest wyłącznie techniczny. Badania wykazały, że kilka detektorów znacznie częściej uznawało za wygenerowane przez AI eseje egzaminacyjne TOEFL napisane przez osoby, dla których angielski nie jest językiem ojczystym. To rodzi ryzyko niesprawiedliwej oceny: przewidywalny lub formalny styl zaczyna wyglądać podejrzanie tylko dlatego, że odbiega od tego, co detektor uznaje za naturalny sposób pisania. [Przeczytaj omówienie Stanford HAI](https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers).
+Jeden dawny test nie pozwala ocenić wszystkich dzisiejszych produktów, ale [Liang i współautorzy (2023)](https://doi.org/10.1016/j.patter.2023.100779) wykazali, że część ówczesnych detektorów nieproporcjonalnie często oznaczała teksty osób, dla których angielski nie był językiem ojczystym. Formalny styl nie jest dowodem użycia AI.
 
-Wysoki wynik może uzasadniać dokładniejsze sprawdzenie pracy. Nie mówi jednak, czy student złamał zasady, korzystał z AI w dozwolony sposób, czy po prostu napisał tekst w stylu, który system błędnie zinterpretował.
+## Co może zrobić student?
 
-## Co uczelnia może faktycznie sprawdzić?
-
-Gdy uczelnia podejrzewa niedozwolone użycie AI, warto zapytać nie „Ile procent pokazał detektor?”, lecz „Co wiemy o tym, jak student pracował i na ile rozumie temat?”.
-
-Warto sprawdzić:
-
-- zasady zadania oraz to, jakie użycie AI było dozwolone;
-- szkice, notatki, cytowania i historię wersji;
-- czy źródła i twierdzenia zawarte w pracy wytrzymują weryfikację;
-- czy student potrafi wyjaśnić kluczowe decyzje, przytoczone dowody i tok rozumowania;
-- czy oddana praca jest spójna z innymi pracami tego studenta w istotnych aspektach.
-
-Krótka rozmowa lub ustna obrona pracy może pomóc ustalić, co student w danym momencie rozumie. Nie dowodzi jednak, że nigdy nie użył AI. Taką rozmowę trzeba przeprowadzić rozważnie: stres, język, niepełnosprawność lub źle zaprojektowana forma ustna mogą wpłynąć na wynik.
-
-Celem powinien być sprawiedliwy proces oceny uczciwości akademickiej, a nie technologiczne zgadywanie. Aktualne wytyczne Jisc rozróżniają te dwie rzeczy: wynik detekcji może być sygnałem do dalszego sprawdzenia, ale decyzja nie powinna opierać się wyłącznie na nim. [Zobacz aktualizację Jisc z 2025 r.](https://nationalcentreforai.jiscinvolve.org/wp/2025/06/24/ai-detection-assessment-2025/).
-
-## Co mogą zrobić studenci?
-
-Najpraktyczniejsza rada: trzymaj się zasad obowiązujących na danych zajęciach, ujawniaj użycie AI, gdy jest to wymagane, zachowuj notatki, źródła i kolejne wersje pracy oraz przygotuj się do wyjaśnienia, jak powstała.
-
-Nie chodzi tylko o zabezpieczenie się na wypadek zarzutu. Jeśli AI pomogła ci ułożyć konspekt, przekazała uwagi lub wsparła programowanie, zrozumienie własnej argumentacji nadal jest ważniejsze niż dopracowany dokument.
-
-Jeśli postawiono ci już zarzut, zobacz nasz poradnik: [Co zrobić, jeśli niesłusznie zarzucono ci użycie AI?](/pl/answers/falsely-accused-of-using-ai/).
+Sprawdź zasady konkretnego zadania: czy wolno szukać pomysłów, redagować, tłumaczyć, pisać kod lub generować tekst z AI? Ujawniaj pomoc AI, gdy jest to wymagane. Zachowuj prawdziwe szkice i źródła, rozumiej własne argumenty. W razie wątpliwości poproś o przedstawienie podstaw zarzutu i postępuj zgodnie z procedurą uczelni. Nie fabrykuj szkiców po fakcie.
 
 ## Wniosek AI Caver
 
-Uczelnie potrafią czasem wykryć podejrzane wzorce. Nie potrafią jednak wiarygodnie na tej podstawie udowodnić, że student oszukiwał.
+Zadaniem uczelni jest sprawdzenie kompetencji oraz przestrzegania jasnych zasad, a nie obliczenie podejrzanego procentu. Kilka niezależnych dowodów daje więcej niż pojedynczy wynik, ale nadal wymaga rzetelnej oceny.
 
-Głębszy problem polega na tym, że dopracowany esej, raport czy fragment kodu mówi dziś o osobie, która go oddała, mniej niż kiedyś. Trwałym rozwiązaniem nie jest coraz skuteczniejsze ściganie użycia AI. Jest nim sposób oceniania, który pozwala otwarcie pokazać, jak powstała praca, i rzetelnie oraz sprawiedliwie zweryfikować zrozumienie materiału.
-
-## Przeczytaj pełną analizę
-
-Więcej o tym, co prace studentów nadal mogą udowodnić, gdy AI pomaga je tworzyć: [Punkt zwrotny w szkolnictwie wyższym: prace studentów są coraz lepsze. Nauka niekoniecznie.](/pl/posts/higher-education-ai-breaking-point/)
+Przeczytaj także: [czy Turnitin wykrywa tekst AI](/pl/answers/can-turnitin-detect-ai-writing/), [co zrobić po niesłusznym zarzucie użycia AI](/pl/answers/falsely-accused-of-using-ai/), [naszą analizę oceniania w szkolnictwie wyższym](/pl/posts/higher-education-ai-breaking-point/).

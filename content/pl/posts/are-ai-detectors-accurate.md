@@ -247,3 +247,4 @@ Dotyczy tego, czy potrafimy ustalić, kto bierze odpowiedzialność za idee, wni
 - [Dlaczego mój tekst jest oznaczany jako AI, choć napisałem go sam?](/pl/answers/why-does-my-writing-get-flagged-as-ai/)
 - [Jaki wynik detektora AI jest akceptowalny?](/pl/answers/what-percentage-of-ai-detection-is-acceptable/)
 - [Niesłusznie oskarżono cię o użycie AI? Co zrobić](/pl/answers/falsely-accused-of-using-ai/)
+- [Czy Turnitin wykrywa tekst napisany przez AI?](/pl/answers/can-turnitin-detect-ai-writing/)

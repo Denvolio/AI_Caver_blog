@@ -382,6 +382,8 @@ To broaden the picture beyond the eight examples, let us compare twelve occupati
 
 On the conceptual map below, we compare two dimensions: technological resilience of the work and economic resilience of its market. Positioning a particular specialisation on this map is not an objectively measured coordinate. It changes with specialisation, a worker's age, country and economic scenario. Even so, separating the dimensions helps us understand why a nail technician and an infrastructure engineer may both be protected from direct substitution but face very different income prospects.
 
+Profession-specific answers: [Will AI Replace Lawyers?](/answers/will-ai-replace-lawyers/) · [Will AI Replace Accountants?](/answers/will-ai-replace-accountants/) · [Will AI Replace Teachers?](/answers/will-ai-replace-teachers/)
+
 ## Three scenarios for the future of work
 
 Nobody can predict with sufficient accuracy which technical capabilities will be available by 2030. I therefore propose considering three conditional paths rather than one forecast.

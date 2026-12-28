@@ -1,71 +1,48 @@
 ---
-title: "Can Universities Detect AI-Written Work?"
-seoTitle: "Can Universities Detect AI-Written Work?"
-description: "AI detectors can flag suspicious patterns, but they cannot prove authorship. What universities can actually use to investigate AI-written work."
-date: 2026-10-14
-lastmod: 2026-10-14
-slug: "can-universities-detect-ai-written-work"
-translationKey: "can-universities-detect-ai-written-work"
-author: "Denys Voroshylov"
+title: Can Universities Detect AI-Written Work?
+seoTitle: How Do Professors Check for AI in Student Work?
+description: 'How professors check for ChatGPT: AI detectors, sources, drafts, oral explanations, and the limitations of each method.'
+date: '2026-10-14'
+lastmod: 2026-12-28T10:32:07+01:00
+slug: can-universities-detect-ai-written-work
+translationKey: can-universities-detect-ai-written-work
+author: Denys Voroshylov
 draft: false
-type: "answers"
-tags: ["AI in education", "academic integrity", "AI detectors", "Turnitin", "higher education", "AI writing"]
-categories: ["Education & AI"]
+type: answers
 answer_topic: detection
+tags:
+- AI detectors
+- AI detection
+- Turnitin
+- academic integrity
+- AI writing
+categories:
+- Education & AI
 ---
 
-**Not reliably enough to prove academic misconduct on their own. Universities can use AI detectors to flag writing that may deserve review, but a detector cannot establish who wrote an assignment or how a student used AI. A fair decision needs other evidence: the course rules, the student’s work process, drafts and sources, and sometimes a conversation about the work itself.**
+**Professors may check for AI use by reviewing detector results, sources, the history of the work and the student’s explanation. But neither a detector score nor a writing style can prove on its own that ChatGPT produced an assignment.** The key questions are whether the rules of the particular assignment were broken and whether independent evidence supports that conclusion.
 
-## What an AI detector actually detects
+## What an academic integrity review may involve
 
-AI-writing detectors do not identify a hidden watermark or retrieve the history of a document. They look for statistical patterns in prose that resemble text produced by language models.
-
-That can be useful as a signal. But a signal is not proof of authorship.
-
-Turnitin, the most widely used tool in this area, says its AI Writing Report can misidentify human-written, AI-generated, and AI-paraphrased text. It explicitly says the score should not be the sole basis for adverse action against a student. [Read Turnitin’s guidance](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report).
-
-The tool itself reflects that uncertainty: Turnitin does not show precise AI scores between 1% and 19%, because false positives are more likely in that range.
+- **AI detector.** Where an institution permits it, an instructor may see potentially AI-generated passages. [Turnitin itself](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report) warns against relying on its report as the sole basis for adverse action.
+- **Content.** Instructors can examine factual claims, references and how the argument relates to the course. Invented references may suggest poor fact-checking, but humans also make mistakes.
+- **Process.** Notes, intermediate calculations, drafts and version history can illuminate how a text developed. Their absence does not prove AI authorship: a student may have drafted offline.
+- **Conversation.** Asking a student to explain an argument or perform a comparable task can assess understanding. Anxiety, language barriers, disability and the format of the conversation may affect performance. An oral defence is not an authorship test.
 
 For the research behind these limits, see [how accurate AI detectors actually are](/posts/are-ai-detectors-accurate/).
 
-## Why a score is not a verdict
+## Why universities take different approaches
 
-A detector may flag writing that is entirely human-written. It may also miss AI use, especially when a student has substantially rewritten a draft, used AI only for planning or editing, or worked in a format the tool does not assess well.
+There is no universal procedure. Vanderbilt [disabled Turnitin’s AI detector in 2023](https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/); Washington State University [discontinued it in February 2026](https://provost.wsu.edu/policies/artificial_intelligence/detecting-and-reporting-misconduct/) while retaining similarity checking. WSU’s guidance emphasises clear course policies and discussing concerns with the student.
 
-The problem is not just technical. Research has found that several AI detectors were much more likely to flag TOEFL essays written by non-native English speakers as AI-generated. That creates an obvious fairness risk: predictable or formal English can begin to look suspicious simply because it differs from the detector’s idea of natural writing. [Read the Stanford HAI summary](https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers).
+One old benchmark cannot establish the performance of all current products, but [Liang and colleagues (2023)](https://doi.org/10.1016/j.patter.2023.100779) found that some detectors of that period disproportionately flagged non-native English writing. Formal style is not proof of AI use.
 
-A high score may justify a closer look. It does not tell a university whether the student broke a rule, used AI in a permitted way, or simply wrote in a style the system misunderstood.
+## What students can do
 
-## What universities can actually investigate
-
-If a university suspects inappropriate AI use, the useful question is not “What percentage did the detector produce?” It is: “What evidence do we have about this student’s process and understanding?”
-
-That evidence can include:
-
-- the assignment rules and what AI use was permitted;
-- drafts, notes, citations, and version history;
-- whether the sources and claims in the work hold up;
-- whether the student can explain key choices, evidence, and reasoning;
-- whether the submitted work matches other observed work in a meaningful way.
-
-A short discussion or oral defense can help test current understanding. It does not prove that AI was never used, and it must be handled carefully: anxiety, language, disability, or a poorly designed conversation can all affect performance.
-
-The aim should be a fair academic-integrity process, not a technological guessing game. Jisc’s current guidance makes the same distinction: detection tools may inform a wider inquiry, but decisions should never rest on a detector alone. [Read Jisc’s 2025 update](https://nationalcentreforai.jiscinvolve.org/wp/2025/06/24/ai-detection-assessment-2025/).
-
-## What students should do
-
-The practical rule is simple: follow the policy for that specific course, disclose AI use when required, keep your research and drafting trail, and be able to explain the work you submit.
-
-That is not just defensive record-keeping. If AI helped with an outline, feedback, coding, or language editing, understanding the final argument still matters more than producing a polished document.
-
-If you are already facing an accusation, read our practical guide on [what to do if you are falsely accused of using AI](/answers/falsely-accused-of-using-ai/).
+Check the rules for the specific assignment: are brainstorming, editing, translation, coding or text generation permitted? Disclose AI assistance where required. Keep real drafts and sources, and understand the arguments you submit. If concerns arise, ask what evidence supports them and follow the institution’s process. Do not fabricate drafts after the fact.
 
 ## AI Caver take
 
-Universities can sometimes detect suspicious patterns. They cannot reliably turn those patterns into proof that a student cheated.
+A university’s job is to assess competence and compliance with transparent rules, not simply calculate a suspicious percentage. Several independent pieces of evidence are more useful than a single score, but they still need a fair review.
 
-The deeper problem is that a polished essay, report, or piece of code no longer proves as much as it once did about the person who submitted it. The durable answer is not better AI policing. It is assessment that combines open work with credible, fair ways to verify understanding.
-
-## Read the full research
-
-For the wider question of what student work still proves when AI can help produce it, read [The Breaking Point for Higher Education: Student Work Is Getting Better. The Learning Is Not.](/posts/higher-education-ai-breaking-point/).
+Read more: [can Turnitin detect AI writing?](/answers/can-turnitin-detect-ai-writing/), [what to do if you are falsely accused of using AI](/answers/falsely-accused-of-using-ai/), and [our analysis of assessment in higher education](/posts/higher-education-ai-breaking-point/).

@@ -247,3 +247,4 @@ It is whether we can establish who takes responsibility for the ideas, conclusio
 - [Why does my writing get flagged as AI even when I wrote it myself?](/answers/why-does-my-writing-get-flagged-as-ai/)
 - [What percentage of AI detection is acceptable?](/answers/what-percentage-of-ai-detection-is-acceptable/)
 - [Falsely accused of using AI? What to do.](/answers/falsely-accused-of-using-ai/)
+- [Can Turnitin Detect AI Writing?](/answers/can-turnitin-detect-ai-writing/)

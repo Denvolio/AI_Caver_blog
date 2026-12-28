@@ -247,3 +247,4 @@ Es si podemos determinar quién asume la responsabilidad de las ideas, las concl
 - [¿Por qué mi texto se marca como IA aunque lo haya escrito yo?](/es/answers/why-does-my-writing-get-flagged-as-ai/)
 - [¿Qué porcentaje de detección de IA es aceptable?](/es/answers/what-percentage-of-ai-detection-is-acceptable/)
 - [¿Te acusan falsamente de usar IA? Qué hacer.](/es/answers/falsely-accused-of-using-ai/)
+- [¿Puede Turnitin detectar textos escritos con IA?](/es/answers/can-turnitin-detect-ai-writing/)

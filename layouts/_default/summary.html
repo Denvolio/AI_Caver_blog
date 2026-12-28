@@ -36,10 +36,14 @@
     </div>
 
     <div class="content">
-        {{- with .Summary -}}
-            {{- dict "Content" . "Ruby" $params.ruby "Fraction" $params.fraction "Fontawesome" $params.fontawesome | partial "function/content.html" | safeHTML -}}
+        {{- /* The article's own description reads cleanly; Hugo's automatic summary glues the first
+               subheading to the first sentence ("Heading Text ..."), so it is only a fallback. */ -}}
+        {{- with .Description -}}
+            <p>{{ . }}</p>
         {{- else -}}
-            {{- .Description | safeHTML -}}
+            {{- with .Summary -}}
+                {{- dict "Content" . "Ruby" $params.ruby "Fraction" $params.fraction "Fontawesome" $params.fontawesome | partial "function/content.html" | safeHTML -}}
+            {{- end -}}
         {{- end -}}
     </div>
 

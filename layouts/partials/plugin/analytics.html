@@ -1,0 +1,8 @@
+{{- /*
+  AI Caver: Google Analytics is NOT loaded here any more.
+  static/js/consent.js loads gtag only after the reader chooses "Allow analytics"
+  (no requests, cookies or cookieless pings before that). The GA4 ID is exposed to it below.
+*/ -}}
+{{- with site.Config.Services.GoogleAnalytics.ID -}}
+<script>window.AC_GA_ID = {{ . }};</script>
+{{- end -}}

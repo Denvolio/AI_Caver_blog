@@ -1,7 +1,7 @@
 {{- /*
   Compact AI Caver footer (redesign v1): logo, socials, contact, tags, copyright.
   Keeps the "Powered by Hugo / LoveIt" credit line from the theme (MIT-licensed LoveIt).
-  A privacy-policy link is added here once a privacy page exists (footerPrivacyURL in config).
+  Legal links come from the privacy/terms/cookie pages of the current language; "Cookie settings" reopens the consent banner.
 */ -}}
 {{- $tags := site.GetPage "/tags" -}}
 <footer class="footer ac-footer">
@@ -20,7 +20,12 @@
             <span class="ac-footer__sep" aria-hidden="true"></span>
             <a href="mailto:{{ site.Params.Author.email }}">{{ i18n "footerContact" }}</a>
             {{- with $tags }}<a href="{{ .RelPermalink }}">{{ i18n "footerTags" }}</a>{{ end }}
-            {{- with site.Params.footerPrivacyURL }}<a href="{{ . | relLangURL }}">{{ i18n "footerPrivacy" | default "Privacy" }}</a>{{ end }}
+        </nav>
+        <nav class="ac-footer__legal-links" aria-label="Legal">
+            {{- with site.GetPage "/privacy-policy" }}<a href="{{ .RelPermalink }}">{{ i18n "legalPrivacy" }}</a>{{ end }}
+            {{- with site.GetPage "/terms-of-service" }}<a href="{{ .RelPermalink }}">{{ i18n "legalTerms" }}</a>{{ end }}
+            {{- with site.GetPage "/cookie-policy" }}<a href="{{ .RelPermalink }}">{{ i18n "legalCookies" }}</a>{{ end }}
+            <button type="button" class="ac-footer__cookie-btn" data-cookie-settings>{{ i18n "cmpManage" }}</button>
         </nav>
         <p class="ac-footer__legal">
             © {{ now.Year }} AI Caver · {{ site.Params.Author.name }}

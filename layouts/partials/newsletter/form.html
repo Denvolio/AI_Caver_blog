@@ -1,21 +1,38 @@
 {{- /*
-  Unified AI Caver newsletter form.
-  Every variant (home, article, standalone) embeds the approved MailerLite form directly,
-  so consent checkboxes, privacy text, reCAPTCHA and double opt-in stay exactly as configured
-  in MailerLite. The visual layout is restyled in assets/css/_custom.scss (.newsletter-slot).
-  PL and ES have no list of their own yet and use the English form.
+  Unified AI Caver newsletter form (legal/consent v1).
+  Nothing from MailerLite or Google reCAPTCHA loads on page view. The reader sees a light
+  placeholder with the same fields; the first interaction (focus, click, Enter) loads MailerLite,
+  which renders the real form with its consent checkbox, reCAPTCHA and double opt-in.
+  Form IDs per language live in config.toml ([params.newsletter.forms]).
 */ -}}
 {{- $context := .context -}}
 {{- $variant := .variant | default "article" -}}
-{{- $formID := "w3V58o" -}}
-{{- if eq $context.Lang "uk" }}{{ $formID = "x9iEO0" }}{{ end -}}
-{{- if eq $context.Lang "ru" }}{{ $formID = "704xqP" }}{{ end -}}
+{{- $forms := site.Params.newsletter.forms | default dict -}}
+{{- $formID := index $forms $context.Lang | default (index $forms "en") -}}
 {{- $subscribePage := "/subscribe/" | relURL -}}
 {{- with $context.Site.GetPage "/subscribe" }}{{ $subscribePage = .RelPermalink }}{{ end -}}
+{{- $uid := printf "nl-%s-%s" $variant $context.Lang -}}
+{{- /* Until the privacy policy is published, MailerLite's own privacy line (it links to it) is hidden. */ -}}
+{{- $hasLegal := $context.Site.GetPage "/privacy-policy" -}}
 
-<div class="newsletter-slot newsletter-slot--{{ $variant }}"{{ with .id }} id="{{ . }}"{{ end }}>
-    {{- if ne $variant "standalone" }}<p class="newsletter-slot__title">{{ i18n "heroSubscribeTitle" }}</p>{{ end -}}
-    <div class="ml-embedded" data-form="{{ $formID }}"></div>
+<div class="newsletter-slot newsletter-slot--{{ $variant }}{{ if not $hasLegal }} newsletter-slot--nolegal{{ end }}"{{ with .id }} id="{{ . }}"{{ end }} data-ml-form="{{ $formID }}" data-ml-account="{{ site.Params.newsletter.account }}">
+    {{- if ne $variant "standalone" }}<p class="newsletter-slot__title">{{ i18n "heroSubscribeTitle" }}</p>{{ end }}
+    <form class="newsletter-slot__placeholder" action="{{ $subscribePage }}" novalidate>
+        <div class="newsletter-slot__row">
+            <label class="sr-only" for="{{ $uid }}-email">{{ i18n "nlEmailLabel" }}</label>
+            <input id="{{ $uid }}-email" type="email" name="email" autocomplete="email" placeholder="{{ i18n "nlEmailLabel" }}">
+            <button type="submit">{{ i18n "nlSubmit" }}</button>
+        </div>
+        <label class="newsletter-slot__consent"><input type="checkbox" name="consent"> <span>{{ replace (i18n "nlConsent") "AI Caver" "AI Caver" }}</span></label>
+    </form>
+    <div class="ml-embedded" hidden></div>
     <noscript><a href="{{ $subscribePage }}">{{ i18n "newsletterSubscribe" }}</a></noscript>
     {{- with i18n "newsletterFormNote" }}<p class="newsletter-slot__note">{{ . }}</p>{{ end -}}
+    {{- $privacy := $context.Site.GetPage "/privacy-policy" -}}
+    {{- $terms := $context.Site.GetPage "/terms-of-service" -}}
+    {{- if or $privacy $terms }}
+    <p class="newsletter-slot__legal">{{ i18n "nlNotice" }}
+        {{- with $privacy }} <a href="{{ .RelPermalink }}">{{ i18n "legalPrivacy" }}</a>{{ end }}
+        {{- with $terms }} · <a href="{{ .RelPermalink }}">{{ i18n "legalTerms" }}</a>{{ end }}</p>
+    {{- end }}
 </div>

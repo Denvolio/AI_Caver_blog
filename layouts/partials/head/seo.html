@@ -59,6 +59,20 @@
     -}}
     {{- with .Params.images }}{{ $data = merge $data (dict "primaryImageOfPage" (index . 0 | absURL)) }}{{ end -}}
     <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- else if eq .Layout "legal" -}}
+    {{- /* Privacy, Terms and Cookie pages: plain WebPage, never BlogPosting. */ -}}
+    {{- $data := dict
+        "@context" "https://schema.org"
+        "@type" "WebPage"
+        "@id" .Permalink
+        "url" .Permalink
+        "name" .Title
+        "description" .Description
+        "inLanguage" .Language.Lang
+        "publisher" (dict "@type" "Person" "@id" "https://www.aicaver.com/about/#person" "name" "Denys Voroshylov")
+        "isPartOf" (dict "@type" "WebSite" "name" "AI Caver" "url" ("/" | absURL))
+    -}}
+    <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
 {{- else if .IsPage -}}
     {{- $authorName := .Params.author | default .Site.Params.Author.name | default "Denys Voroshylov" -}}
     {{- $author := dict "@type" "Person" "name" $authorName -}}

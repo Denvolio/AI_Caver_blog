@@ -1,0 +1,22 @@
+{{- define "content" -}}
+{{- /*
+  Legal pages (Privacy, Terms, Cookies). No newsletter, no related block, no feed listing.
+  While `legalDraft: true`, unresolved [[PLACEHOLDERS]] are shown highlighted and a draft notice is displayed;
+  a production deployment on Vercel refuses to build such a page (see the guard below).
+*/ -}}
+{{- if and .Params.legalDraft (eq (getenv "VERCEL_ENV") "production") -}}
+    {{- errorf "Legal page %q is still a draft (legalDraft: true). Approve it and remove the flag before deploying to production." .RelPermalink -}}
+{{- end -}}
+{{- $body := .Content -}}
+{{- if findRE `\[\[[A-Z_]+\]\]` $body 1 -}}
+    {{- if not .Params.legalDraft -}}{{- errorf "Legal page %q contains unresolved [[...]] placeholders." .RelPermalink -}}{{- end -}}
+    {{- $body = replaceRE `\[\[([A-Z_]+)\]\]` `<mark class="ac-legal__todo">⚠ $1</mark>` $body -}}
+{{- end -}}
+<article class="page single ac-legal">
+    <h1 class="single-title">{{ .Title }}</h1>
+    {{- if .Params.legalDraft }}
+    <p class="ac-legal__draft" role="note">{{ i18n "legalDraft" }}</p>
+    {{- end }}
+    <div class="content" id="content">{{ $body | safeHTML }}</div>
+</article>
+{{- end -}}

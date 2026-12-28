@@ -75,7 +75,7 @@ other = "Kontakt"
 [minRead]
 other = "{{ .Count }} min czytania"
 [newsletterFormNote]
-other = "Formularz zapisu jest w języku angielskim."
+other = ""
 [typeArticle]
 other = "Artykuł"
 [typeAnswer]
@@ -87,3 +87,31 @@ other = "Postęp czytania"
 other = "pl"
 [lunrLanguageLib]
 other = "lib/lunr/lunr.pl.js"
+
+# --- Legal & consent (draft v1) ---
+[cmpNotice]
+other = "AI Caver wykorzystuje niezbędne technologie. Za Twoją zgodą analityka pomaga ulepszać serwis."
+[cmpAllow]
+other = "Zezwól na analitykę"
+[cmpReject]
+other = "Odrzuć opcjonalne"
+[cmpManage]
+other = "Ustawienia cookies"
+[cmpPolicy]
+other = "Polityka plików cookies"
+[legalPrivacy]
+other = "Polityka prywatności"
+[legalTerms]
+other = "Regulamin"
+[legalCookies]
+other = "Polityka plików cookies"
+[legalDraft]
+other = "Projekt do weryfikacji — jeszcze nie obowiązuje. Wyróżnione elementy wymagają potwierdzenia."
+[nlNotice]
+other = "Zrezygnuj w dowolnym momencie."
+[nlEmailLabel]
+other = "Twój e-mail"
+[nlSubmit]
+other = "Zapisz się"
+[nlConsent]
+other = "Wyrażam zgodę na otrzymywanie e-mailem powiadomień o nowych artykułach AI Caver w języku angielskim."

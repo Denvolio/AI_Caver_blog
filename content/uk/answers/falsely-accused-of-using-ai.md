@@ -9,6 +9,7 @@ translationKey: falsely-accused-of-using-ai
 author: Denys Voroshylov
 draft: false
 type: answers
+answer_topic: detection
 tags:
 - детектори ШІ
 - академічна доброчесність

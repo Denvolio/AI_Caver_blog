@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI solopreneur", "one-person company", "AI automation", "startups", "entrepreneurship"]
 categories: ["AI and Business"]
+answer_topic: business
 ---
 
 **Yes — AI can now let one person perform work that once required several specialists. But running a one-person company is very different from eliminating the work of a company. AI reduces the cost of production much faster than it removes the need for judgment, customers, support and responsibility.**

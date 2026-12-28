@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI automation", "solopreneurs", "one-person business", "AI agents", "business workflows", "AI entrepreneurship"]
 categories: ["Business & AI"]
+answer_topic: business
 ---
 
 **Start with one frequent, low-risk workflow that has a clear definition of done and takes only a few minutes to review. The best first automation usually does not make business decisions, send money, or make promises to customers. It removes repetitive preparation work while you still approve the important outcome.**

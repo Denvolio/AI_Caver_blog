@@ -12,6 +12,7 @@ type: "answers"
 tags: ["detectores de IA", "detección de IA", "integridad académica", "escritura con IA"]
 categories: ["Educación e IA"]
 images: ["/uploads/answer-ai-detector-false-positive-rates-es.webp"]
+answer_topic: detection
 ---
 
 **Un detector de IA puede marcar tu texto original como generado por IA porque analiza patrones estadísticos del texto terminado, no observa cómo lo escribiste. El lenguaje formal, un vocabulario predecible y escribir en un segundo idioma pueden influir en el resultado. Esto se llama falso positivo. Ni siquiera una puntuación alta de detección de IA demuestra por sí sola que una IA escribió tu texto.**

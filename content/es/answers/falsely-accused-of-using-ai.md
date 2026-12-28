@@ -12,6 +12,7 @@ type: "answers"
 tags: ["detectores de IA", "detección de IA", "integridad académica", "escritura con IA", "Turnitin"]
 categories: ["Educación e IA"]
 images: ["/uploads/answer-ai-false-accusation-checklist-es.webp"]
+answer_topic: detection
 ---
 
 **Si te acusan falsamente de usar IA, conserva el documento original, los borradores, el historial de versiones y los materiales de investigación. Pide ver el informe del detector de IA y averigua qué normas concretas se supone que incumpliste. El resultado de un detector puede justificar una revisión más detallada, pero por sí solo no es una prueba fiable de que la IA escribió el texto.**

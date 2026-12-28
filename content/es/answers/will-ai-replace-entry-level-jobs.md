@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["IA y trabajo", "primer empleo", "despidos", "contratación", "futuro del trabajo", "mercado laboral"]
 categories: ["IA y trabajo"]
+answer_topic: work
 ---
 
 **No en todos los casos ni de golpe. Pero la IA puede hacer que los empleos de nivel inicial sean más difíciles de conseguir antes de reducir de forma visible el número de personas que ya tienen trabajo. La señal temprana más clara no son los despidos masivos por la IA. Es la menor contratación de trabajadores jóvenes en algunas ocupaciones con muchas tareas digitales repetitivas.**

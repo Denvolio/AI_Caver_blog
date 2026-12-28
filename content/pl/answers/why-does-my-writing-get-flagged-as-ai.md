@@ -12,6 +12,7 @@ type: "answers"
 tags: ["detektory AI", "wykrywanie AI", "uczciwość akademicka", "pisanie z AI"]
 categories: ["Edukacja i AI"]
 images: ["/uploads/answer-ai-detector-false-positive-rates-pl.webp"]
+answer_topic: detection
 ---
 
 **Detektor AI może oznaczyć twój oryginalny tekst jako wygenerowany przez AI, bo analizuje wzorce statystyczne w gotowym tekście, a nie obserwuje, jak pisałeś. Na wynik mogą wpływać formalny język, przewidywalne słownictwo i pisanie w drugim języku. Nazywa się to wynikiem fałszywie dodatnim. Nawet wysoki wynik detektora AI sam w sobie nie dowodzi, że tekst napisała AI.**

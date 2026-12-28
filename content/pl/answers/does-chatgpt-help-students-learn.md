@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI w edukacji", "ChatGPT", "szkolnictwo wyższe", "uczenie się", "tutorzy AI"]
 categories: ["Edukacja i AI"]
+answer_topic: education
 ---
 
 **Może — ale lepsza praca nie oznacza automatycznie lepszej nauki. Badania coraz częściej wskazują, że ChatGPT pomaga najbardziej wtedy, gdy studenci używają go do zadawania pytań, ćwiczenia i otrzymywania informacji zwrotnej, a mniej wtedy, gdy po prostu wykonuje za nich pracę.**

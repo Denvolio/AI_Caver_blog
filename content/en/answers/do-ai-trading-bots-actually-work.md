@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI trading", "AI agents", "algorithmic trading", "investing"]
 categories: ["AI and Finance"]
+answer_topic: finance
 ---
 
 **Yes — if “work” means analyzing markets, generating signals, and executing trades automatically. But there is still no convincing evidence that today’s AI trading bots can consistently beat the market after fees, slippage, and risk.**

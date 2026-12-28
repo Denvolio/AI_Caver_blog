@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["IA en la educación", "integridad académica", "detectores de IA", "Turnitin", "educación superior", "escritura con IA"]
 categories: ["Educación e IA"]
+answer_topic: detection
 ---
 
 **No con la fiabilidad necesaria para demostrar por sí solos una infracción académica. Las universidades pueden usar detectores de IA para señalar trabajos que merecen una revisión más detallada, pero un detector no puede determinar quién escribió un trabajo ni cómo utilizó la IA el estudiante. Una decisión justa requiere otras pruebas: las normas del curso, el proceso de trabajo del estudiante, sus borradores y fuentes y, a veces, una conversación sobre el propio trabajo.**

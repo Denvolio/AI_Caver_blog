@@ -12,6 +12,7 @@ type: "answers"
 tags: ["detectores de IA", "detección de IA", "integridad académica", "escritura con IA", "Turnitin"]
 categories: ["Educación e IA"]
 images: ["/uploads/answer-ai-detection-score-meaning-es.webp", "/uploads/answer-ai-detection-false-positive-example-es.webp"]
+answer_topic: detection
 ---
 
 **No existe un porcentaje de detección de IA aceptable en términos universales. Lo que significa la cifra depende de la herramienta: un detector estima qué parte del texto pudo generarse con IA, mientras que otro indica su confianza al clasificar el documento completo. Que el uso de la IA esté permitido depende de las normas de la universidad, la empresa o la editorial, no de la puntuación del detector.**

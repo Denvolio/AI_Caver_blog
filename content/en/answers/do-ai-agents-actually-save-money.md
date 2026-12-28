@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI agents", "agentic AI", "AI ROI", "AI costs", "automation", "future of work"]
 categories: ["AI & Work"]
+answer_topic: business
 ---
 
 **Sometimes. AI agents can lower costs in high-volume, repeatable workflows when they resolve routine cases reliably and hand exceptions to people. But faster output, cheaper tokens, or fewer human minutes do not automatically become net savings. The real test is whether an agent reduces the full cost of a successfully completed task without creating expensive errors or supervision work.**

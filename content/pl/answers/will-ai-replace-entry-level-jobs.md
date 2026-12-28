@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI i praca", "praca na start", "zwolnienia", "rekrutacja", "przyszłość pracy", "rynek pracy"]
 categories: ["AI i praca"]
+answer_topic: work
 ---
 
 **Nie wszędzie i nie od razu. Ale AI może sprawić, że o pracę na start będzie trudniej, zanim w widoczny sposób zmniejszy liczbę osób, które już mają zatrudnienie. Najmocniejszym wczesnym sygnałem nie są masowe zwolnienia z powodu AI. Jest nim słabsze zatrudnianie młodych pracowników w niektórych zawodach z dużą liczbą powtarzalnych zadań cyfrowych.**

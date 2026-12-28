@@ -12,6 +12,7 @@ type: "answers"
 tags: ["detektory AI", "wykrywanie AI", "uczciwość akademicka", "pisanie z AI", "Turnitin"]
 categories: ["Edukacja i AI"]
 images: ["/uploads/answer-ai-detection-score-meaning-pl.webp", "/uploads/answer-ai-detection-false-positive-example-pl.webp"]
+answer_topic: detection
 ---
 
 **Nie istnieje uniwersalnie akceptowalny procent wykrycia AI. Znaczenie liczby zależy od narzędzia: jeden detektor szacuje, jaka część tekstu mogła zostać wygenerowana przez AI, a inny podaje, na ile jest pewny klasyfikacji całego dokumentu. To, czy korzystanie z AI jest dozwolone, zależy od zasad uczelni, pracodawcy lub wydawcy, a nie od wyniku detektora.**

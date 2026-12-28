@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI trading", "AI trading bots", "algorithmic trading", "LLMs", "investing", "market risk"]
 categories: ["AI and Finance"]
+answer_topic: finance
 ---
 
 **Sometimes, in a particular market and over a particular period. But there is still no strong public evidence that AI trading bots can deliver durable profits after fees, slippage, and risk are accounted for. A bot can analyze a market well, or even predict price direction often, and still lose money.**

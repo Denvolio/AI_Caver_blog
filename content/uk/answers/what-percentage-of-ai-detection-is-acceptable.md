@@ -9,6 +9,7 @@ translationKey: what-percentage-of-ai-detection-is-acceptable
 author: Denys Voroshylov
 draft: false
 type: answers
+answer_topic: detection
 tags:
 - детектори ШІ
 - академічна доброчесність

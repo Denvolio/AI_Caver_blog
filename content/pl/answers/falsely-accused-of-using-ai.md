@@ -12,6 +12,7 @@ type: "answers"
 tags: ["detektory AI", "wykrywanie AI", "uczciwość akademicka", "pisanie z AI", "Turnitin"]
 categories: ["Edukacja i AI"]
 images: ["/uploads/answer-ai-false-accusation-checklist-pl.webp"]
+answer_topic: detection
 ---
 
 **Jeśli niesłusznie zarzucono ci użycie AI, zachowaj oryginalny dokument, szkice, historię zmian i materiały, z których korzystałeś. Poproś o wgląd w raport detektora AI i dowiedz się, jakie konkretnie zasady miałeś naruszyć. Wynik detektora może być powodem do dalszego sprawdzenia, ale sam w sobie nie jest wiarygodnym dowodem, że tekst napisała AI.**

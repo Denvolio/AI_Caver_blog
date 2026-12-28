@@ -987,6 +987,8 @@ accounting.
 
 ------------------------------------------------------------------------
 
+Related answers: [AI Agents: Real-World Examples](/answers/ai-agent-examples/) · [Generative AI vs Agentic AI: What''s the Difference?](/answers/generative-ai-vs-agentic-ai/)
+
 ## Sources and Research
 
 Below are the main primary studies, corporate materials, and

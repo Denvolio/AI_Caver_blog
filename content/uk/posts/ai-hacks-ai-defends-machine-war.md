@@ -148,6 +148,8 @@ Google створила систему Big Sleep, спільний проєкт 
 
 ---
 
+Пов’язані відповіді: [Що таке ШІ-шахрайство і як його розпізнати?](/uk/answers/ai-scams/)
+
 ## Джерела
 
 - [Amazon Threat Intelligence: один російськомовний оператор за допомогою ШІ скомпрометував понад 600 FortiGate у 55 країнах](https://aws.amazon.com/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale/)

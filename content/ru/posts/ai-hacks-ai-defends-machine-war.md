@@ -148,6 +148,8 @@ Google построила систему Big Sleep, совместный про�
 
 ---
 
+Связанные ответы: [Что такое ИИ-мошенничество и как его распознать?](/ru/answers/ai-scams/)
+
 ## Источники
 
 - [Amazon Threat Intelligence: один русскоязычный оператор с помощью ИИ скомпрометировал более 600 FortiGate в 55 странах](https://aws.amazon.com/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale/)

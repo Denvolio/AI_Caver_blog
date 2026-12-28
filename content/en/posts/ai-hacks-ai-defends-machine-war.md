@@ -152,6 +152,8 @@ That is when the machine war will really begin. For now, humans on both sides ar
 
 ---
 
+Related answers: [What Are AI Scams and How Can You Recognize Them?](/answers/ai-scams/)
+
 ## Sources
 
 - [Amazon Threat Intelligence: one Russian-speaking operator used AI to compromise more than 600 FortiGate devices across 55 countries](https://aws.amazon.com/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale/)

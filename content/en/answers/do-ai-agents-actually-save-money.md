@@ -38,6 +38,8 @@ The best early agent projects are not “replace a department” projects. They 
 
 If a vendor can show only conversations handled, tokens used, or hours supposedly saved, the most important number is still missing: what remained after every extra cost was paid?
 
+Related answers: [AI Agents: Real-World Examples](/answers/ai-agent-examples/)
+
 ## Read the full research
 
 For the wider question of who captures the value of digital labor, and why activity metrics so often hide the path to profit, read [The Digital Employee Is Already at Work. Now We’re Trying to Figure Out Who Pays for It — and Who Makes Money From It](/posts/ai-agents-workforce-economics/).

@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI w edukacji", "uczciwość akademicka", "detektory AI", "Turnitin", "szkolnictwo wyższe", "pisanie z AI"]
 categories: ["Edukacja i AI"]
+answer_topic: detection
 ---
 
 **Nie na tyle wiarygodnie, by sam wynik wystarczył do udowodnienia naruszenia zasad uczciwości akademickiej. Uczelnia może użyć detektora AI, by wytypować pracę do dokładniejszego sprawdzenia. Detektor nie ustali jednak, kto napisał pracę ani jak student korzystał z AI. Rzetelna ocena wymaga innych dowodów: zasad obowiązujących na zajęciach, informacji o tym, jak powstawała praca, szkiców i źródeł, a czasem także rozmowy ze studentem.**

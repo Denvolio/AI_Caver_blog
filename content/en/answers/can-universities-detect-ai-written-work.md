@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI in education", "academic integrity", "AI detectors", "Turnitin", "higher education", "AI writing"]
 categories: ["Education & AI"]
+answer_topic: detection
 ---
 
 **Not reliably enough to prove academic misconduct on their own. Universities can use AI detectors to flag writing that may deserve review, but a detector cannot establish who wrote an assignment or how a student used AI. A fair decision needs other evidence: the course rules, the student’s work process, drafts and sources, and sometimes a conversation about the work itself.**

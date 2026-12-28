@@ -110,3 +110,19 @@ other = "Tu correo"
 other = "Suscribirme"
 [nlConsent]
 other = "Acepto recibir por correo electrónico avisos sobre nuevos artículos de AI Caver en inglés."
+
+# Answers topic navigation
+[answersTopics]
+other = "Temas"
+[answersAll]
+other = "Todas las preguntas"
+[answersSearch]
+other = "Buscar preguntas"
+[answersSearchPlaceholder]
+other = "Buscar una pregunta…"
+[answersReset]
+other = "Restablecer"
+[answersNoResults]
+other = "No hay resultados. Prueba otra palabra o restablece el filtro."
+[answersTopicSelect]
+other = "Tema"

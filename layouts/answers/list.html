@@ -1,18 +1,94 @@
 {{- define "title" }}{{ .Title }} | AI Caver{{ end -}}
 
 {{- define "content" -}}
-{{- /* UI strings come from i18n/<lang>.toml; missing languages fall back to English. */ -}}
-    <div class="page answers-index">
+{{- /*
+  Answers index with topic navigation.
+  - Topics come from data/answer_topics.yaml (order + labels per language); each Answer has
+    `answer_topic: <id>` in front matter. Unknown/missing ids go to the "other" group, so no
+    question ever disappears from the list.
+  - Every question and link is in the server HTML; topics and search only hide/show items in
+    the browser (static/js/answers-nav.js). No query-string pages, no new taxonomy pages.
+  - Inside a group questions go from newest to oldest (by date).
+*/ -}}
+{{- $lang := .Lang -}}
+{{- $cfg := site.Data.answer_topics -}}
+{{- $pages := .RegularPages.ByDate.Reverse -}}
+{{- $known := slice -}}
+{{- range $cfg.topics }}{{ $known = $known | append .id }}{{ end -}}
+{{- /* Build the list of non-empty groups in configured order, "other" last. */ -}}
+{{- $groups := slice -}}
+{{- range $cfg.topics -}}
+    {{- $id := .id -}}
+    {{- $items := where $pages "Params.answer_topic" $id -}}
+    {{- if $items -}}
+        {{- $label := index .label $lang | default (index .label "en") -}}
+        {{- $groups = $groups | append (dict "id" $id "label" $label "items" $items) -}}
+    {{- end -}}
+{{- end -}}
+{{- $other := slice -}}
+{{- range $pages }}{{ if not (in $known (.Params.answer_topic | default "")) }}{{ $other = $other | append . }}{{ end }}{{ end -}}
+{{- if $other -}}
+    {{- $groups = $groups | append (dict "id" "other" "label" (index $cfg.other $lang | default (index $cfg.other "en")) "items" $other) -}}
+{{- end -}}
+{{- $multi := gt (len $groups) 1 -}}
+
+    <div class="page answers-index{{ if $multi }} answers-index--nav{{ end }}">
         <h1 class="single-title">{{ .Title }}</h1>
         <p class="answers-deck">{{ .Description }}</p>
-        <div class="answers-list">
-            {{- range .RegularPages.ByDate.Reverse -}}
-                <article class="answers-card">
-                    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-                    <p>{{ .Description }}</p>
-                    <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ i18n "answersUpdated" | default "Updated" }} {{ if eq $.Lang "en" }}{{ .Lastmod.Format "January 2, 2006" }}{{ else }}{{ time.Format ":date_long" .Lastmod }}{{ end }}</time>
-                </article>
-            {{- end -}}
+
+        <div class="answers-layout">
+            <div class="answers-main">
+                <div class="answers-tools" data-answers-tools hidden>
+                    <div class="answers-search">
+                        <label class="sr-only" for="answers-q">{{ i18n "answersSearch" }}</label>
+                        <i class="fas fa-search answers-search__icon" aria-hidden="true"></i>
+                        <input id="answers-q" type="search" autocomplete="off" placeholder="{{ i18n "answersSearchPlaceholder" }}" data-answers-search>
+                    </div>
+                    {{- if $multi }}
+                    <div class="answers-select">
+                        <label for="answers-topic-select">{{ i18n "answersTopics" }}</label>
+                        <select id="answers-topic-select" data-answers-select>
+                            <option value="">{{ i18n "answersAll" }} ({{ len $pages }})</option>
+                            {{- range $groups }}
+                            <option value="{{ .id }}">{{ .label }} ({{ len .items }})</option>
+                            {{- end }}
+                        </select>
+                    </div>
+                    {{- end }}
+                </div>
+
+                <div class="answers-list" data-answers-list>
+                    {{- range $groups }}
+                    <section class="answers-group" id="topic-{{ .id }}" data-topic="{{ .id }}" aria-labelledby="topic-{{ .id }}-h">
+                        {{- if $multi }}
+                        <h2 class="answers-group__title" id="topic-{{ .id }}-h"><span>{{ .label }}</span><span class="answers-group__count" data-count>{{ len .items }}</span></h2>
+                        {{- end }}
+                        {{- range .items }}
+                        <article class="answers-card" data-answer>
+                            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                            <p>{{ .Description }}</p>
+                            <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ i18n "answersUpdated" | default "Updated" }} {{ if eq $.Lang "en" }}{{ .Lastmod.Format "January 2, 2006" }}{{ else }}{{ time.Format ":date_long" .Lastmod }}{{ end }}</time>
+                        </article>
+                        {{- end }}
+                    </section>
+                    {{- end }}
+                    <p class="answers-empty" data-answers-empty hidden>{{ i18n "answersNoResults" }} <button type="button" class="answers-reset" data-answers-reset>{{ i18n "answersReset" }}</button></p>
+                </div>
+            </div>
+
+            {{- if $multi }}
+            <nav class="answers-topics" aria-label="{{ i18n "answersTopics" }}">
+                <p class="answers-topics__title" aria-hidden="true">{{ i18n "answersTopics" }}</p>
+                <ul>
+                    <li><a href="#" class="answers-topics__item is-active" data-topic-link="" aria-current="true"><span>{{ i18n "answersAll" }}</span><span class="answers-topics__count">{{ len $pages }}</span></a></li>
+                    {{- range $groups }}
+                    <li><a href="#topic-{{ .id }}" class="answers-topics__item" data-topic-link="{{ .id }}"><span>{{ .label }}</span><span class="answers-topics__count">{{ len .items }}</span></a></li>
+                    {{- end }}
+                </ul>
+            </nav>
+            {{- end }}
         </div>
     </div>
+    {{- $js := resources.Get "js/answers-nav.js" | minify | fingerprint }}
+    <script src="{{ $js.RelPermalink }}" defer></script>
 {{- end -}}

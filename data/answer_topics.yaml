@@ -1,0 +1,46 @@
+# Topics of the Answers section — the single place to add or rename a direction.
+# Order here = order on the page. Each Answer gets `answer_topic: <id>` in its front matter
+# (the same id in every language). Answers without a known id are listed under "other".
+# Labels are not a taxonomy: no topic pages are generated and nothing new is indexed.
+topics:
+  - id: detection
+    label:
+      en: "AI detection & authorship"
+      uk: "ШІ-детектори та авторство"
+      ru: "ИИ-детекторы и авторство"
+      pl: "Detektory AI i autorstwo"
+      es: "Detección de IA y autoría"
+  - id: education
+    label:
+      en: "Education & learning"
+      uk: "Освіта й навчання"
+      ru: "Образование и обучение"
+      pl: "Edukacja i nauka"
+      es: "Educación y aprendizaje"
+  - id: work
+    label:
+      en: "Work & careers"
+      uk: "Робота та кар’єра"
+      ru: "Работа и карьера"
+      pl: "Praca i kariera"
+      es: "Trabajo y carrera"
+  - id: business
+    label:
+      en: "Business & automation"
+      uk: "Бізнес і автоматизація"
+      ru: "Бизнес и автоматизация"
+      pl: "Biznes i automatyzacja"
+      es: "Negocios y automatización"
+  - id: finance
+    label:
+      en: "Finance & investing"
+      uk: "Фінанси та інвестиції"
+      ru: "Финансы и инвестиции"
+      pl: "Finanse i inwestycje"
+      es: "Finanzas e inversiones"
+other:
+  en: "Other questions"
+  uk: "Інші запитання"
+  ru: "Другие вопросы"
+  pl: "Inne pytania"
+  es: "Otras preguntas"

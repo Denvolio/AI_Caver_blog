@@ -115,3 +115,19 @@ other = "Twój e-mail"
 other = "Zapisz się"
 [nlConsent]
 other = "Wyrażam zgodę na otrzymywanie e-mailem powiadomień o nowych artykułach AI Caver w języku angielskim."
+
+# Answers topic navigation
+[answersTopics]
+other = "Tematy"
+[answersAll]
+other = "Wszystkie pytania"
+[answersSearch]
+other = "Szukaj pytań"
+[answersSearchPlaceholder]
+other = "Znajdź pytanie…"
+[answersReset]
+other = "Wyczyść"
+[answersNoResults]
+other = "Nic nie znaleziono. Spróbuj innego słowa lub wyczyść filtr."
+[answersTopicSelect]
+other = "Temat"

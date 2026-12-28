@@ -11,6 +11,7 @@ draft: false
 type: "answers"
 tags: ["AI jobs", "entry-level jobs", "AI layoffs", "hiring", "future of work", "labor market"]
 categories: ["AI & Work"]
+answer_topic: work
 ---
 
 **Not across the board, and not all at once. But AI may make entry-level work harder to get before it visibly reduces the number of people already employed. The strongest early signal is not mass AI-driven layoffs. It is weaker hiring for young workers in some occupations with many repeatable digital tasks.**

@@ -89,3 +89,19 @@ other = "Ваш email"
 other = "Подписаться"
 [nlConsent]
 other = "Даю согласие на получение по email уведомлений о новых статьях AI Caver."
+
+# Answers topic navigation
+[answersTopics]
+other = "Темы"
+[answersAll]
+other = "Все вопросы"
+[answersSearch]
+other = "Поиск вопросов"
+[answersSearchPlaceholder]
+other = "Найти вопрос…"
+[answersReset]
+other = "Сбросить"
+[answersNoResults]
+other = "Ничего не найдено. Попробуйте другое слово или сбросьте фильтр."
+[answersTopicSelect]
+other = "Тема"

@@ -9,6 +9,7 @@ translationKey: why-does-my-writing-get-flagged-as-ai
 author: Denys Voroshylov
 draft: false
 type: answers
+answer_topic: detection
 tags:
 - детекторы ИИ
 - академическая честность

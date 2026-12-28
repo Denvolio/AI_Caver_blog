@@ -101,3 +101,19 @@ other = "Your email"
 other = "Subscribe"
 [nlConsent]
 other = "I agree to receive email notifications about new AI Caver articles."
+
+# Answers topic navigation
+[answersTopics]
+other = "Topics"
+[answersAll]
+other = "All questions"
+[answersSearch]
+other = "Search questions"
+[answersSearchPlaceholder]
+other = "Find a question…"
+[answersReset]
+other = "Reset"
+[answersNoResults]
+other = "Nothing found. Try a different word or reset the filter."
+[answersTopicSelect]
+other = "Topic"

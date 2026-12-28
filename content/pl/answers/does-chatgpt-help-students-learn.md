@@ -54,6 +54,8 @@ Edukacyjna AI działa najlepiej, gdy usuwa zbędne tarcie, ale nie odbiera wysi�
 
 Prawdziwym wyzwaniem dla uczelni nie jest więc wyeliminowanie AI. Jest nim nauczenie się odróżniania **lepszej pracy studenta** od **lepszego zrozumienia przez studenta**.
 
+Powiązane odpowiedzi: [Czy ChatGPT nas ogłupia?](/pl/answers/does-chatgpt-make-you-dumber/)
+
 ## Przeczytaj pełną analizę
 
 [Punkt zwrotny w szkolnictwie wyższym: prace studentów są coraz lepsze. Nauka niekoniecznie.](/pl/posts/higher-education-ai-breaking-point/)

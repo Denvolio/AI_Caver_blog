@@ -52,6 +52,8 @@ Bezpośrednie ryzyko nie polega na tym, że AI nagle zastąpi każdego juniora. 
 
 Jeśli znikną pierwsze szczeble, pracodawcy mogą w końcu stanąć przed poważniejszym problemem: gdzie następne pokolenie doświadczonych specjalistów ma się nauczyć zawodu?
 
+Powiązane odpowiedzi: [Czy AI zastąpi specjalistów ds. cyberbezpieczeństwa?](/pl/answers/will-ai-replace-cybersecurity-jobs/) · [Czy AI zastąpi analityków danych?](/pl/answers/will-ai-replace-data-analysts/)
+
 ## Przeczytaj pełną analizę
 
 Szersze pytanie o to, gdzie AI naprawdę zmienia decyzje kadrowe, a gdzie firmy mogą traktować ją jako wygodne wytłumaczenie restrukturyzacji, omawiamy w tekście [Zwolnienia przez AI: rzeczywistość czy wygodna wymówka?](/pl/posts/ai-layoffs-real-or-convenient-excuse/).

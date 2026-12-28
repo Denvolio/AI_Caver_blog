@@ -52,6 +52,8 @@ The immediate risk is not that AI suddenly replaces every junior worker. It is t
 
 If the first rungs disappear, employers may eventually face a more serious problem: where will the next generation of experienced professionals learn the work?
 
+Related answers: [Will AI Replace Cybersecurity Jobs?](/answers/will-ai-replace-cybersecurity-jobs/) · [Will AI Replace Data Analysts?](/answers/will-ai-replace-data-analysts/)
+
 ## Read the full research
 
 For the broader question of where AI is genuinely changing workforce decisions and where companies may be using it as a convenient explanation for restructuring, read [Are AI Layoffs Real — Or Just a Convenient Excuse?](/posts/ai-layoffs-real-or-convenient-excuse/).

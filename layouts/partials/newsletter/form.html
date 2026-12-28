@@ -12,8 +12,10 @@
 {{- $subscribePage := "/subscribe/" | relURL -}}
 {{- with $context.Site.GetPage "/subscribe" }}{{ $subscribePage = .RelPermalink }}{{ end -}}
 {{- $uid := printf "nl-%s-%s" $variant $context.Lang -}}
+{{- /* Until the privacy policy is published, MailerLite's own privacy line (it links to it) is hidden. */ -}}
+{{- $hasLegal := $context.Site.GetPage "/privacy-policy" -}}
 
-<div class="newsletter-slot newsletter-slot--{{ $variant }}"{{ with .id }} id="{{ . }}"{{ end }} data-ml-form="{{ $formID }}" data-ml-account="{{ site.Params.newsletter.account }}">
+<div class="newsletter-slot newsletter-slot--{{ $variant }}{{ if not $hasLegal }} newsletter-slot--nolegal{{ end }}"{{ with .id }} id="{{ . }}"{{ end }} data-ml-form="{{ $formID }}" data-ml-account="{{ site.Params.newsletter.account }}">
     {{- if ne $variant "standalone" }}<p class="newsletter-slot__title">{{ i18n "heroSubscribeTitle" }}</p>{{ end }}
     <form class="newsletter-slot__placeholder" action="{{ $subscribePage }}" novalidate>
         <div class="newsletter-slot__row">

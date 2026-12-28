@@ -75,7 +75,7 @@ other = "Kontakt"
 [minRead]
 other = "{{ .Count }} min czytania"
 [newsletterFormNote]
-other = "Formularz zapisu jest w języku angielskim."
+other = ""
 [typeArticle]
 other = "Artykuł"
 [typeAnswer]

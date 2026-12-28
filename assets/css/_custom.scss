@@ -391,30 +391,31 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
 .ac-progress { height: 3px; left: 0; pointer-events: none; position: fixed; right: 0; top: 0; z-index: 200; }
 .ac-progress span { background: var(--ac-accent-c); display: block; height: 100%; transform: scaleX(0); transform-origin: 0 50%; width: 100%; }
 
-// --- Home: subscription strip ----------------------------------------------
-.ac-home-hero { margin: 1.6rem 0 1.4rem; }
-.ac-home-hero__top { align-items: center; display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr) auto auto; margin-bottom: 1rem; }
-.ac-home-hero__title { color: var(--ac-ink-c); font-size: 2.1rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: 0 0 .35rem; }
-.ac-home-hero__lead { color: var(--ac-muted-c); font-size: 1.02rem; line-height: 1.45; margin: 0; }
-.ac-home-hero__art img { display: block; height: 120px; width: 96px; }
-.ac-social { align-items: center; display: flex; flex-wrap: wrap; font-size: .88rem; gap: .35rem .9rem; }
-.ac-social__label { color: var(--ac-muted-c); }
-.ac-social a { color: var(--ac-ink-c) !important; font-weight: 700; }
-.ac-social a i { display: none; }
-.ac-social a:hover { color: var(--ac-accent-c) !important; }
+// --- Home: first screen (v1.1) ---------------------------------------------
+.ac-home-hero { align-items: center; display: grid; gap: 1.6rem; grid-template-columns: minmax(0, 1fr) 160px; margin: 1.4rem 0 1.2rem; }
+.ac-home-hero__main { min-width: 0; }
+.ac-home-hero__title { color: var(--ac-ink-c); font-size: 2rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: 0 0 .3rem; }
+.ac-home-hero__lead { color: var(--ac-muted-c); font-size: 1rem; line-height: 1.45; margin: 0 0 .75rem; text-wrap: balance; }
+.ac-home-hero__side { align-items: center; display: flex; flex-direction: column; gap: .3rem; }
+.ac-home-hero__art img { display: block; height: 200px; width: 160px; }
+.ac-icons { align-items: center; display: flex; gap: .1rem; }
+.ac-icons__label { color: var(--ac-muted-c); display: none; font-size: .8rem; margin-right: .3rem; }
+.ac-icons a { align-items: center; border-radius: .4rem; color: var(--ac-ink-c) !important; display: inline-flex; font-size: 1.15rem; height: 36px; justify-content: center; width: 36px; }
+.ac-icons a:hover { background: var(--ac-soft-bg); color: var(--ac-accent-c) !important; }
 
-.ac-feed-head { align-items: baseline; border-top: 1px solid var(--ac-line-c); display: flex; justify-content: space-between; margin: 0 0 1rem; padding-top: 1.2rem; }
+.ac-feed-head { align-items: baseline; border-top: 1px solid var(--ac-line-c); display: flex; justify-content: space-between; margin: 0 0 1rem; padding-top: 1.1rem; }
 .ac-feed-head__title { font-size: 1.35rem; font-weight: 800; margin: 0; }
 .ac-feed-head__link { color: var(--ac-accent-c) !important; font-size: .9rem; font-weight: 700; white-space: nowrap; }
 
 @media only screen and (max-width: 800px) {
-  .ac-home-hero { margin: .9rem 0 1rem; }
-  .ac-home-hero__top { display: block; margin-bottom: .8rem; }
+  .ac-home-hero { display: block; margin: .9rem 0 1rem; }
   .ac-home-hero__art { display: none !important; }
   .ac-home-hero__title { font-size: 1.65rem; }
-  .ac-home-hero__lead { font-size: 1rem; }
-  // On phones the social links sit under the form as icons.
-  .ac-home-hero__social { display: none; }
+  .ac-home-hero__lead { margin-bottom: .7rem; }
+  .ac-home-hero__side { align-items: stretch; margin-top: .35rem; }
+  .ac-icons { justify-content: flex-end; }
+  .ac-icons__label { display: inline; margin-right: auto; }
+  .ac-icons a { height: 44px; width: 44px; }
   .ac-feed-head__title { font-size: 1.15rem; }
 }
 
@@ -424,11 +425,11 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
   background: var(--ac-soft-bg);
   border: 1px solid var(--ac-line-c);
   border-radius: .7rem;
-  padding: .9rem 1rem;
+  padding: .7rem .85rem .65rem;
 }
 .newsletter-slot--article { margin: 2rem 0 1.5rem; }
 .newsletter-slot--standalone { margin: 1rem 0 1.5rem; }
-.newsletter-slot__title { color: var(--ac-ink-c); font-size: 1.02rem; font-weight: 800; margin: 0 0 .6rem !important; }
+.newsletter-slot__title { color: var(--ac-ink-c); font-size: .95rem; font-weight: 800; margin: 0 0 .45rem !important; }
 .newsletter-slot__note { color: var(--ac-muted-c); font-size: .8rem; margin: .5rem 0 0 !important; }
 
 .newsletter-slot--home,
@@ -451,7 +452,7 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
     border-radius: .45rem !important;
     color: #17202b !important;
     font-size: 1rem !important;
-    height: 46px !important;
+    height: 44px !important;
     padding: .6rem .8rem !important;
   }
   .ml-form-embedSubmit button.primary,
@@ -462,7 +463,7 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
     color: var(--ac-btn-text) !important;
     font-size: .95rem !important;
     font-weight: 700 !important;
-    height: 46px !important;
+    height: 44px !important;
     min-width: 7.5rem;
     padding: 0 1.1rem !important;
   }
@@ -545,23 +546,10 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
   .ac-footer__inner { grid-template-columns: 1fr; }
   .ac-footer__links { justify-content: flex-start; }
 }
-.ac-home-hero__mobile-row { display: none; }
-@media only screen and (max-width: 800px) {
-  .ac-home-hero__mobile-row { align-items: center; color: var(--ac-muted-c); display: flex; font-size: .8rem; justify-content: space-between; margin-top: .7rem; }
-  .ac-icons { display: flex; gap: .2rem; }
-  .ac-icons a { align-items: center; color: var(--ac-ink-c) !important; display: inline-flex; font-size: 1.15rem; height: 44px; justify-content: center; width: 44px; }
-}
 // Fine-tuning after first preview.
 #header-desktop .header-wrapper, #header-mobile .header-wrapper { align-items: center; }
 #header-desktop .header-title, #header-mobile .header-title { align-items: center; display: flex; height: 3.5rem; line-height: 1; }
-@media only screen and (min-width: 801px) {
-  .ac-home-hero__top { gap: 1.2rem; grid-template-columns: minmax(0, 1fr) 96px 11.5rem; }
-  .ac-home-hero__social { justify-content: flex-end; text-align: right; }
-  .ac-home-hero__social .ac-social__label { flex-basis: 100%; }
-  .ac-home-hero__title { font-size: 2rem; white-space: nowrap; }
-}
 .home .ac-feed-head + .single.summary, .home .ac-feed-head ~ .single.summary:first-of-type { margin-top: 0; padding-top: .2rem; }
-.ac-home-hero__social { row-gap: .15rem; }
 // MailerLite scopes its styles to #mlb2-<id>; the slot ids (#subscribe, #newsletter)
 // give our brand button and field the higher specificity they need.
 #subscribe, #newsletter {
@@ -577,7 +565,7 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
     border-radius: .45rem !important;
     color: #17202b !important;
     font-size: 1rem !important;
-    height: 46px !important;
+    height: 44px !important;
   }
   .ml-embedded .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary:hover { filter: brightness(1.12); }
 }
@@ -630,7 +618,7 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
 .ac-footer__cookie-btn { background: none; border: 0; cursor: pointer; font: inherit; padding: 0; text-decoration: underline; }
 .ac-footer__legal-links a:hover, .ac-footer__cookie-btn:hover { color: var(--ac-accent-c) !important; }
 
-.newsletter-slot__legal { color: var(--ac-muted-c); font-size: .78rem; margin: .45rem 0 0 !important; }
+.newsletter-slot__legal { color: var(--ac-muted-c); font-size: .78rem; margin: .3rem 0 0 !important; }
 .newsletter-slot__legal a { color: var(--ac-muted-c) !important; text-decoration: underline; }
 
 .ac-legal .content { font-size: 1rem; }
@@ -643,14 +631,38 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
 .newsletter-slot__row { display: grid; gap: .6rem; grid-template-columns: minmax(0, 1fr) auto; }
 .newsletter-slot__row input[type="email"] {
   background: #fff; border: 1px solid var(--ac-line-c); border-radius: .45rem; color: #17202b;
-  font: inherit; font-size: 1rem; height: 46px; min-width: 0; padding: .6rem .8rem;
+  font: inherit; font-size: 1rem; height: 44px; min-width: 0; padding: .6rem .8rem;
 }
 .newsletter-slot__row button {
   background: var(--ac-btn); border: 0; border-radius: .45rem; color: var(--ac-btn-text); cursor: pointer;
-  font: inherit; font-size: .95rem; font-weight: 700; height: 46px; min-width: 7.5rem; padding: 0 1.1rem;
+  font: inherit; font-size: .95rem; font-weight: 700; height: 44px; min-width: 7.5rem; padding: 0 1.1rem;
 }
-.newsletter-slot__consent { align-items: flex-start; color: var(--ac-ink-c); display: flex; font-size: .8rem; gap: .45rem; line-height: 1.35; margin-top: .55rem; }
+.newsletter-slot__consent { align-items: flex-start; color: var(--ac-ink-c); display: flex; font-size: .8rem; gap: .45rem; line-height: 1.35; margin-top: .45rem; }
+.newsletter-slot__consent span { text-wrap: pretty; }
 .newsletter-slot__consent input { flex: none; height: 18px; margin: 0; width: 18px; }
 .newsletter-slot .ml-embedded[hidden], .newsletter-slot__placeholder[hidden] { display: none !important; }
 @media only screen and (max-width: 480px) { .newsletter-slot__row button { min-width: 0; padding: 0 .9rem; } }
 .sr-only { border: 0; clip: rect(0 0 0 0); height: 1px; margin: -1px; overflow: hidden; padding: 0; position: absolute; white-space: nowrap; width: 1px; }
+
+// --- v1.1 visual fixes --------------------------------------------------------
+// Feed: summaries may start with an H2 from the article body; in the list it read as
+// "# Heading" noise, so headings are dropped from the excerpt (text stays).
+.single.summary .content > h2,
+.single.summary .content > h3,
+.single.summary .content > h4 { display: none !important; }
+// Archives: dates never break onto two lines on phones.
+.archive-item-date { flex: none; white-space: nowrap; }
+.archive-item-link { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+// Subscribe page: the form as a centred card, same look as on the home page.
+.newsletter-slot--standalone {
+  background: var(--ac-soft-bg);
+  border: 1px solid var(--ac-line-c);
+  border-radius: .7rem;
+  margin: 1rem auto 1.5rem;
+  max-width: 36rem;
+  padding: .9rem 1rem .8rem;
+}
+@media only screen and (max-width: 480px) {
+  .newsletter-slot__row button { font-size: .9rem; padding: 0 .75rem; }
+}
+.page.single.special > .single-title { text-align: center; }

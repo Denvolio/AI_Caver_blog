@@ -20,7 +20,7 @@ These terms cover free access to our editorial publications and the voluntary em
 You need an internet connection and a current web browser. For the newsletter, a working email address is also needed. Some functions may require JavaScript. We do not guarantee uninterrupted access and may make reasonable maintenance changes.
 
 ## Newsletter
-The newsletter is free. To subscribe, provide your email address and consent to receive article notifications. [[DOI_EN]]. The service starts once the subscription is active. You may end it at any time, without charge, using the unsubscribe link or by emailing author@aicaver.com. Personal data are handled as described in our [Privacy Policy](/privacy-policy/).
+The newsletter is free. To subscribe, provide your email address and consent to receive article notifications. After you submit the form, we send a confirmation email; the subscription becomes active only after you click the link in it. The service starts once the subscription is active. You may end it at any time, without charge, using the unsubscribe link or by emailing author@aicaver.com. Personal data are handled as described in our [Privacy Policy](/privacy-policy/).
 
 ## Use of materials
 Our publications are intended for information and education. They are not individual medical, legal, investment or other professional advice. Use of copyrighted material is subject to applicable law and any stated licences; lawful quotation and other statutory rights are preserved. Do not send unlawful content, spam, malicious code or material that infringes other people's rights through site functions or contact channels. Do not interfere with site operation.

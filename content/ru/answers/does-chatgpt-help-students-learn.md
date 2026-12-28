@@ -54,6 +54,8 @@ answer_topic: education
 
 Поэтому настоящий вызов для университетов не в том, чтобы избавиться от ИИ. А в том, чтобы научиться отличать **более сильную студенческую работу** от **лучшего понимания**.
 
+Связанные ответы: [Делает ли ChatGPT человека глупее?](/ru/answers/does-chatgpt-make-you-dumber/)
+
 ## Полное исследование
 
 [The Breaking Point for Higher Education: Student Work Is Getting Better. The Learning Is Not.](/posts/higher-education-ai-breaking-point/) (на английском)

@@ -54,6 +54,8 @@ La IA educativa funciona mejor cuando elimina la fricción innecesaria sin elimi
 
 Por eso, el verdadero reto para las universidades no es eliminar la IA. Es aprender a distinguir un **mejor trabajo del estudiante** de una **mejor comprensión por parte del estudiante**.
 
+Respuestas relacionadas: [¿ChatGPT nos hace más tontos?](/es/answers/does-chatgpt-make-you-dumber/)
+
 ## Lee la investigación completa
 
 [El punto de inflexión de la educación superior: los trabajos de los estudiantes mejoran, pero el aprendizaje no](/es/posts/higher-education-ai-breaking-point/)

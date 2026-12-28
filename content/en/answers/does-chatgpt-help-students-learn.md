@@ -54,6 +54,8 @@ Educational AI works best when it removes unnecessary friction without removing 
 
 The real challenge for universities is therefore not eliminating AI. It is learning how to distinguish **better student work** from **better student understanding**.
 
+Related answers: [Does ChatGPT Make You Dumber?](/answers/does-chatgpt-make-you-dumber/)
+
 ## Read the full research
 
 [The Breaking Point for Higher Education: Student Work Is Getting Better. The Learning Is Not.](/posts/higher-education-ai-breaking-point/)

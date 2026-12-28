@@ -382,7 +382,7 @@ Aby wyjść poza osiem omówionych przykładów, porównajmy dwanaście grup zaw
 
 Na poniższej mapie koncepcyjnej porównamy dwie osie: odporność technologiczną pracy i odporność ekonomiczną jej rynku. Umiejscowienie konkretnej specjalizacji nie jest obiektywnie zmierzoną współrzędną: zmienia się zależnie od specjalizacji, wieku pracownika, kraju i scenariusza rozwoju gospodarki. Samo rozdzielenie osi pomaga jednak zrozumieć, dlaczego stylista paznokci i inżynier obsługujący infrastrukturę mogą być chronieni przed bezpośrednim zastąpieniem, a mieć zupełnie różne perspektywy dochodów.
 
-Odpowiedzi o konkretnych zawodach: [Czy AI zastąpi prawników?](/pl/answers/will-ai-replace-lawyers/) · [Czy AI zastąpi księgowych?](/pl/answers/will-ai-replace-accountants/) · [Czy AI zastąpi nauczycieli?](/pl/answers/will-ai-replace-teachers/)
+Odpowiedzi o konkretnych zawodach: [Czy AI zastąpi prawników?](/pl/answers/will-ai-replace-lawyers/) · [Czy AI zastąpi księgowych?](/pl/answers/will-ai-replace-accountants/) · [Czy AI zastąpi nauczycieli?](/pl/answers/will-ai-replace-teachers/) · [Czy AI zastąpi specjalistów ds. cyberbezpieczeństwa?](/pl/answers/will-ai-replace-cybersecurity-jobs/) · [Czy AI zastąpi analityków danych?](/pl/answers/will-ai-replace-data-analysts/) · [Czy AI zastąpi kierowników projektów?](/pl/answers/will-ai-replace-project-managers/) · [Czy AI zastąpi grafików?](/pl/answers/will-ai-replace-graphic-designers/)
 
 ## Trzy scenariusze przyszłości pracy
 

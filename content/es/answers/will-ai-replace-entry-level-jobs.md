@@ -52,6 +52,8 @@ El riesgo inmediato no es que la IA reemplace de repente a todos los trabajadore
 
 Si desaparecen los primeros peldaños, las empresas podrían acabar enfrentándose a un problema más grave: ¿dónde aprenderá el oficio la próxima generación de profesionales con experiencia?
 
+Respuestas relacionadas: [¿Sustituirá la IA a los profesionales de la ciberseguridad?](/es/answers/will-ai-replace-cybersecurity-jobs/) · [¿Sustituirá la IA a los analistas de datos?](/es/answers/will-ai-replace-data-analysts/)
+
 ## Lee la investigación completa
 
 Para la pregunta más amplia de dónde la IA está cambiando de verdad las decisiones sobre plantillas y dónde las empresas pueden estar usándola como una explicación cómoda para una reestructuración, lee [Despidos por IA: ¿realidad o una excusa conveniente?](/es/posts/ai-layoffs-real-or-convenient-excuse/).

@@ -38,6 +38,8 @@ Un [caso publicado por Salesforce el 30 de abril de 2026](https://www.salesforce
 
 *Capacidades documentadas y caso del proveedor, no prueba de rendimiento. Fuentes: OpenAI Deep Research; GitHub Docs; Salesforce, LY Corporation.*
 
+Artículo relacionado: [¿Son seguros los asistentes de IA? Lo que realmente nos enseñan los incidentes de 2026](/es/posts/how-safe-are-ai-assistants/)
+
 ## ¿Cómo distinguir el valor de una demostración llamativa?
 
 Evalúa el porcentaje de tareas realizadas correctamente, el coste del resultado incluyendo la revisión humana y las consecuencias de los errores, no el número de herramientas. Los agentes necesitan permisos limitados, un criterio claro para terminar y una forma de devolver el trabajo a una persona.

@@ -34,6 +34,8 @@ El [informe anual del FBI IC3 de 2025, página 39](https://www.ic3.gov/AnnualRep
 
 *No son pérdidas mundiales, víctimas únicas ni daños atribuibles solo a la IA generativa. Fuente: informe anual FBI IC3 de 2025, p. 39.*
 
+Artículo relacionado: [¿Son seguros los asistentes de IA? Lo que realmente nos enseñan los incidentes de 2026](/es/posts/how-safe-are-ai-assistants/)
+
 ## ¿Qué debes hacer si tienes dudas?
 
 - No transfieras dinero ni compartas códigos de un solo uso ante una petición inesperada.

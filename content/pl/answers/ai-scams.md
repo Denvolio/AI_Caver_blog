@@ -34,6 +34,8 @@ W [raporcie rocznym FBI IC3 za 2025 r., s. 39](https://www.ic3.gov/AnnualReport/
 
 *Nie są to globalne straty, liczba ofiar ani straty wyłącznie od generatywnej AI. Źródło: raport roczny FBI IC3 za 2025 r., s. 39.*
 
+Powiązany artykuł: [Czy asystenci AI są bezpieczni? Co naprawdę mówią nam incydenty z 2026 roku](/pl/posts/how-safe-are-ai-assistants/)
+
 ## Co zrobić w razie wątpliwości?
 
 - Nie przelewaj pieniędzy ani nie udostępniaj jednorazowych kodów na niespodziewaną prośbę.

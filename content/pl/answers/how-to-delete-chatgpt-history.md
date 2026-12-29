@@ -36,6 +36,8 @@ Czat od razu znika z konta. Zgodnie z [zasadami przechowywania](https://help.ope
 
 *Od terminu 30 dni istnieją wyjątki. Źródło: OpenAI Help Center, retencja czatów i pamięć; 28.12.2026.*
 
+Powiązany artykuł: [Czy asystenci AI są bezpieczni? Co naprawdę mówią nam incydenty z 2026 roku](/pl/posts/how-safe-are-ai-assistants/)
+
 ## Co warto sprawdzić osobno?
 
 - Pamięć: usunięcie rozmowy nie musi usuwać zapisanego wspomnienia. Sprawdź Personalization → Memory i usuń odpowiedni wpis oraz źródłową rozmowę. Zobacz [dokumentację pamięci](https://help.openai.com/en/articles/8590148-memory-in-chatgpt).

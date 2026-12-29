@@ -38,6 +38,8 @@ A [Salesforce case study dated April 30, 2026](https://www.salesforce.com/custom
 
 *Documented capabilities and a vendor case study, not a performance benchmark. Sources: OpenAI Deep Research; GitHub Docs; Salesforce, LY Corporation.*
 
+Related article: [How Safe Are AI Assistants? What 2026 Incidents Really Tell Us](/posts/how-safe-are-ai-assistants/)
+
 ## How do you distinguish value from a polished demo?
 
 Track the share of tasks completed correctly, the cost of each outcome including human review, and the consequences of mistakes, rather than the number of tools. Agents need restricted permissions, a clear completion criterion and a way to hand work back to a person.

@@ -38,6 +38,8 @@ En las cuentas personales, los [controles de datos](https://help.openai.com/en/a
 
 *Un control no sustituye a los demás. Fuentes: OpenAI Help Center, conservación, controles de datos y enlaces; 28/12/2026.*
 
+Artículo relacionado: [¿Son seguros los asistentes de IA? Lo que realmente nos enseñan los incidentes de 2026](/es/posts/how-safe-are-ai-assistants/)
+
 ## ¿Qué conviene no compartir?
 
 Contraseñas, códigos de acceso, claves secretas, datos de clientes, documentos médicos y contratos confidenciales sin autorización y condiciones de tratamiento adecuadas. Antes de enviar información, elimina identificadores innecesarios y revisa las aplicaciones conectadas, los ajustes y la política de tu organización.

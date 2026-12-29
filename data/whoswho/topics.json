@@ -1,0 +1,262 @@
+{
+ "ai-safety": {
+  "en": "AI safety",
+  "uk": "Безпека ШІ",
+  "ru": "Безопасность ИИ"
+ },
+ "regulation": {
+  "en": "Regulation",
+  "uk": "Регулювання",
+  "ru": "Регулирование"
+ },
+ "superintelligence": {
+  "en": "Superintelligence",
+  "uk": "Надінтелект",
+  "ru": "Сверхинтеллект"
+ },
+ "labor": {
+  "en": "Work and labour",
+  "uk": "Праця",
+  "ru": "Труд"
+ },
+ "geopolitics": {
+  "en": "Geopolitics",
+  "uk": "Геополітика",
+  "ru": "Геополитика"
+ },
+ "ethics": {
+  "en": "Ethics",
+  "uk": "Етика",
+  "ru": "Этика"
+ },
+ "history": {
+  "en": "History",
+  "uk": "Історія",
+  "ru": "История"
+ },
+ "ai-for-science": {
+  "en": "AI for science",
+  "uk": "ШІ для науки",
+  "ru": "ИИ для науки"
+ },
+ "bias": {
+  "en": "Bias",
+  "uk": "Упередженість",
+  "ru": "Предвзятость"
+ },
+ "agents": {
+  "en": "AI agents",
+  "uk": "ШІ-агенти",
+  "ru": "ИИ-агенты"
+ },
+ "world-models": {
+  "en": "World models",
+  "uk": "Моделі світу",
+  "ru": "Модели мира"
+ },
+ "language-models": {
+  "en": "Language models",
+  "uk": "Мовні моделі",
+  "ru": "Языковые модели"
+ },
+ "llm": {
+  "en": "LLMs",
+  "uk": "LLM",
+  "ru": "LLM"
+ },
+ "open-source": {
+  "en": "Open source",
+  "uk": "Відкритий код",
+  "ru": "Открытый код"
+ },
+ "governance": {
+  "en": "Governance",
+  "uk": "Управління ШІ",
+  "ru": "Управление ИИ"
+ },
+ "agi": {
+  "en": "AGI",
+  "uk": "AGI",
+  "ru": "AGI"
+ },
+ "computer-vision": {
+  "en": "Computer vision",
+  "uk": "Комп’ютерний зір",
+  "ru": "Компьютерное зрение"
+ },
+ "forecast": {
+  "en": "Forecasts",
+  "uk": "Прогнози",
+  "ru": "Прогнозы"
+ },
+ "chips": {
+  "en": "Chips",
+  "uk": "Чипи",
+  "ru": "Чипы"
+ },
+ "power": {
+  "en": "Power",
+  "uk": "Влада",
+  "ru": "Власть"
+ },
+ "datasets": {
+  "en": "Datasets",
+  "uk": "Датасети",
+  "ru": "Датасеты"
+ },
+ "education": {
+  "en": "Education",
+  "uk": "Освіта",
+  "ru": "Образование"
+ },
+ "economics": {
+  "en": "Economics",
+  "uk": "Економіка",
+  "ru": "Экономика"
+ },
+ "economy": {
+  "en": "Economics",
+  "uk": "Економіка",
+  "ru": "Экономика"
+ },
+ "infrastructure": {
+  "en": "Infrastructure",
+  "uk": "Інфраструктура",
+  "ru": "Инфраструктура"
+ },
+ "strategy": {
+  "en": "Strategy",
+  "uk": "Стратегія",
+  "ru": "Стратегия"
+ },
+ "eu-policy": {
+  "en": "EU policy",
+  "uk": "Політика ЄС",
+  "ru": "Политика ЕС"
+ },
+ "us-policy": {
+  "en": "US policy",
+  "uk": "Політика США",
+  "ru": "Политика США"
+ },
+ "environment": {
+  "en": "Environment",
+  "uk": "Довкілля",
+  "ru": "Экология"
+ },
+ "privacy": {
+  "en": "Privacy",
+  "uk": "Приватність",
+  "ru": "Приватность"
+ },
+ "consciousness": {
+  "en": "Consciousness",
+  "uk": "Свідомість",
+  "ru": "Сознание"
+ },
+ "deep-learning": {
+  "en": "Deep learning",
+  "uk": "Глибоке навчання",
+  "ru": "Глубокое обучение"
+ },
+ "ai-act": {
+  "en": "AI Act",
+  "uk": "AI Act",
+  "ru": "AI Act"
+ },
+ "philosophy": {
+  "en": "Philosophy",
+  "uk": "Філософія",
+  "ru": "Философия"
+ },
+ "alphafold": {
+  "en": "AlphaFold",
+  "uk": "AlphaFold",
+  "ru": "AlphaFold"
+ },
+ "jepa": {
+  "en": "JEPA",
+  "uk": "JEPA",
+  "ru": "JEPA"
+ },
+ "cnn": {
+  "en": "Convolutional networks",
+  "uk": "Згорткові мережі",
+  "ru": "Свёрточные сети"
+ },
+ "engineering": {
+  "en": "Engineering",
+  "uk": "Інженерія",
+  "ru": "Инженерия"
+ },
+ "transparency": {
+  "en": "Transparency",
+  "uk": "Прозорість",
+  "ru": "Прозрачность"
+ },
+ "limits": {
+  "en": "Limits of AI",
+  "uk": "Межі ШІ",
+  "ru": "Пределы ИИ"
+ },
+ "facial-recognition": {
+  "en": "Facial recognition",
+  "uk": "Розпізнавання облич",
+  "ru": "Распознавание лиц"
+ },
+ "interpretability": {
+  "en": "Interpretability",
+  "uk": "Інтерпретованість",
+  "ru": "Интерпретируемость"
+ },
+ "alignment": {
+  "en": "Alignment",
+  "uk": "Узгодження",
+  "ru": "Согласование"
+ },
+ "singularity": {
+  "en": "Singularity",
+  "uk": "Сингулярність",
+  "ru": "Сингулярность"
+ },
+ "audit": {
+  "en": "Audits",
+  "uk": "Аудит",
+  "ru": "Аудит"
+ },
+ "scaling": {
+  "en": "Scaling",
+  "uk": "Масштабування",
+  "ru": "Масштабирование"
+ },
+ "surveillance": {
+  "en": "Surveillance",
+  "uk": "Стеження",
+  "ru": "Слежка"
+ },
+ "spatial-intelligence": {
+  "en": "Spatial intelligence",
+  "uk": "Просторовий інтелект",
+  "ru": "Пространственный интеллект"
+ },
+ "robotics": {
+  "en": "Robotics",
+  "uk": "Робототехніка",
+  "ru": "Робототехника"
+ },
+ "reinforcement-learning": {
+  "en": "Reinforcement learning",
+  "uk": "Навчання з підкріпленням",
+  "ru": "Обучение с подкреплением"
+ },
+ "competition": {
+  "en": "Competition",
+  "uk": "Конкуренція",
+  "ru": "Конкуренция"
+ },
+ "neuroscience": {
+  "en": "Neuroscience",
+  "uk": "Нейронаука",
+  "ru": "Нейронаука"
+ }
+}

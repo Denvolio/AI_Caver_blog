@@ -105,3 +105,156 @@ other = "Сбросить"
 other = "Ничего не найдено. Попробуйте другое слово или сбросьте фильтр."
 [answersTopicSelect]
 other = "Тема"
+
+# Who's Who in AI
+[wwSection]
+other = "Кто есть кто в ИИ"
+
+[wwGroups]
+other = "Группы"
+
+[wwWorksCount]
+other = "работ"
+
+[wwCurrent]
+other = "Текущие роли"
+
+[wwPrevious]
+other = "Прежние роли"
+
+[wwTopics]
+other = "Темы"
+
+[wwProfile]
+other = "Профиль"
+
+[wwLibrary]
+other = "Библиотека первоисточников"
+
+[wwLibraryNote]
+other = "Оригинальные работы, отобранные и аннотированные AI Caver. Названия даны на языке оригинала; каждая ссылка открывает первоисточник."
+
+[wwFilterAll]
+other = "Все"
+
+[wwFilterResearch]
+other = "Исследования"
+
+[wwFilterEssays]
+other = "Статьи и эссе"
+
+[wwFilterInterviews]
+other = "Интервью"
+
+[wwFilterTalks]
+other = "Выступления"
+
+[wwFilterLabel]
+other = "Фильтр по формату"
+
+[wwSearch]
+other = "Поиск по библиотеке"
+
+[wwSearchPlaceholder]
+other = "Название, тема, издание…"
+
+[wwSort]
+other = "Сортировка"
+
+[wwSortEditorial]
+other = "Редакционный порядок"
+
+[wwSortNew]
+other = "Сначала новые"
+
+[wwSortOld]
+other = "Сначала старые"
+
+[wwOpenOriginal]
+other = "Открыть оригинал"
+
+[wwReadAnalysis]
+other = "Читать разбор AI Caver"
+
+[wwNoResults]
+other = "По этим фильтрам ничего не найдено."
+
+[wwReset]
+other = "Сбросить"
+
+[wwUndated]
+other = "Дата не установлена"
+
+[wwAuthors]
+other = "Авторы"
+
+[wwAlsoIn]
+other = "Также в «Кто есть кто»"
+
+[wwContext]
+other = "Контекст и связанные материалы"
+
+[wwContextNote]
+other = "Институциональные документы, серии и фрагменты, связанные с этим человеком. Они не подаются как личные работы."
+
+[wwCandidate]
+other = "Кандидат · проверка не завершена"
+
+[wwChecked]
+other = "Источник проверен"
+
+[wwPreviewBanner]
+other = "Режим предпросмотра: записи-кандидаты видны и помечены. В публичном релизе будут только записи, прошедшие редакционную проверку."
+
+[wwNoTranslation]
+other = "Аннотация ещё не переведена"
+
+[wwCompiled]
+other = "Составлено редакцией AI Caver. Роли по состоянию на 29 декабря 2026 года."
+
+[wwEmptyLibrary]
+other = "Проверенная часть этой библиотеки ещё готовится."
+
+[wwPeople]
+other = "человек"
+
+[wwBack]
+other = "Все профили"
+
+# Explore
+
+[exHomeTitle]
+other = "Explore: источники, которые стоят за ИИ"
+
+[exHomeText]
+other = "Исследовательская библиотека за пределами заголовков. Начните с «Кто есть кто в ИИ»: оригинальные статьи, эссе и интервью 25 людей, которые формируют отрасль."
+
+[exHomeLink]
+other = "Открыть Explore"
+
+[exWwDesc]
+other = "Оригинальные статьи, эссе, книги, интервью и публичные выступления людей, которые формируют искусственный интеллект."
+
+[exWwLink]
+other = "Открыть «Кто есть кто в ИИ»"
+
+[exGroups]
+other = "5 групп"
+
+[exPeople]
+other = "25 человек"
+
+[exSourceLibrary]
+other = "Библиотека первоисточников"
+
+[exResearch]
+other = "Исследовательское приложение"
+
+[exCdciDesc]
+other = "Методика, баллы и таблица доказательств, на которых построено наше сравнение средств управления данными в десяти ИИ-ассистентах."
+
+[exCdciLink]
+other = "Читать методику"
+
+[exNote]
+other = "Новые исследовательские форматы будут появляться здесь по мере готовности."

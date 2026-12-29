@@ -1,0 +1,115 @@
+{{- define "title" }}{{ .Params.seoTitle | default .Title }} | AI Caver{{ end -}}
+
+{{- define "content" -}}
+{{- /*
+  Who's Who in AI person page. All structured data lives in data/whoswho/*.json|yaml:
+  people.json (roles, topics, ordered work_ids), works.json (one record per work_id, shared by
+  co-authors), types.yaml, topics.json, categories.yaml. The page body is the localized bio.
+  Public mode shows only works with release_candidate=true. Preview mode
+  (HUGO_PARAMS_WHOSWHO_SHOWCANDIDATES=true) also shows candidates, clearly marked.
+*/ -}}
+{{- $lang := .Lang -}}
+{{- $preview := site.Params.whoswho.showCandidates | default false -}}
+{{- $p := index (where site.Data.whoswho.people "id" .Params.person) 0 -}}
+{{- $works := site.Data.whoswho.works -}}
+{{- $cat := index (where site.Data.whoswho.categories "id" $p.category) 0 -}}
+{{- $roles := index $p.roles $lang | default (index $p.roles "en") -}}
+{{- $items := slice -}}
+{{- range $p.work_ids }}{{ $w := index $works . }}{{ if and $w (eq $w.lane "catalog") (or $w.release_candidate $preview) }}{{ $items = $items | append $w }}{{ end }}{{ end -}}
+{{- $counts := dict "research" 0 "essays" 0 "interviews" 0 "talks" 0 -}}
+{{- range $items }}{{ $counts = merge $counts (dict .group (add (index $counts .group) 1)) }}{{ end -}}
+<article class="page single ww-page">
+    <nav class="answers-breadcrumbs" aria-label="Breadcrumb">
+        <a href="{{ "" | relLangURL }}">{{ i18n "answersHome" | default "Home" }}</a>
+        <span aria-hidden="true">→</span>
+        <a href="{{ "whos-who/" | relLangURL }}">{{ i18n "wwSection" }}</a>
+        <span aria-hidden="true">→</span>
+        <span>{{ .Title }}</span>
+    </nav>
+    {{- if $preview }}<p class="ww-preview" role="note">{{ i18n "wwPreviewBanner" }}</p>{{ end }}
+    <div class="ww-person">
+        <aside class="ww-card" aria-labelledby="ww-name">
+            <div class="ww-card__head">
+                <span class="ww-mono" aria-hidden="true">{{ $p.monogram }}</span>
+                <div>
+                    <h1 class="ww-card__name" id="ww-name">{{ .Title }}</h1>
+                    {{- if ne $lang "en" }}<p class="ww-card__latin" lang="en">{{ $p.name }}</p>{{ end }}
+                    <p class="ww-card__role">{{ $roles.role }}</p>
+                </div>
+            </div>
+            <p class="ww-card__cat"><a href="{{ "whos-who/" | relLangURL }}#{{ $p.category }}">{{ index $cat.label $lang }}</a></p>
+            <dl class="ww-card__roles">
+                <dt>{{ i18n "wwCurrent" }}</dt><dd>{{ $roles.current | markdownify }}</dd>
+                {{- with $roles.previous }}<dt>{{ i18n "wwPrevious" }}</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+            </dl>
+            {{- with $p.topics }}
+            <p class="ww-card__label">{{ i18n "wwTopics" }}</p>
+            <ul class="ww-chips">{{ range . }}<li>{{ index (index site.Data.whoswho.topics .) $lang }}</li>{{ end }}</ul>
+            {{- end }}
+        </aside>
+
+        <div class="ww-main">
+            <section class="ww-bio" aria-labelledby="ww-bio-h">
+                <h2 id="ww-bio-h">{{ i18n "wwProfile" }}</h2>
+                <div class="content">{{ .Content }}</div>
+                <p class="ww-compiled">{{ i18n "wwCompiled" }}</p>
+            </section>
+
+            <section class="ww-library" aria-labelledby="ww-lib-h" data-ww-library>
+                <h2 id="ww-lib-h">{{ i18n "wwLibrary" }} <span class="ww-count">{{ len $items }}</span></h2>
+                <p class="ww-library__note">{{ i18n "wwLibraryNote" }}</p>
+                {{- if $items }}
+                <div class="ww-tools" data-ww-tools hidden>
+                    <div class="ww-filters" role="group" aria-label="{{ i18n "wwFilterLabel" }}">
+                        <button type="button" class="ww-filter is-active" aria-pressed="true" data-ww-filter="">{{ i18n "wwFilterAll" }} <span>{{ len $items }}</span></button>
+                        {{- range slice "research" "essays" "interviews" "talks" }}
+                        {{- $n := index $counts . }}{{ if $n }}
+                        <button type="button" class="ww-filter" aria-pressed="false" data-ww-filter="{{ . }}">{{ i18n (printf "wwFilter%s" (title .)) }} <span>{{ $n }}</span></button>
+                        {{- end }}{{ end }}
+                    </div>
+                    <div class="ww-tools__row">
+                        <div class="answers-search ww-search">
+                            <label class="sr-only" for="ww-q">{{ i18n "wwSearch" }}</label>
+                            <i class="fas fa-search answers-search__icon" aria-hidden="true"></i>
+                            <input id="ww-q" type="search" autocomplete="off" placeholder="{{ i18n "wwSearchPlaceholder" }}" data-ww-search>
+                        </div>
+                        <div class="ww-sort">
+                            <label for="ww-sort">{{ i18n "wwSort" }}</label>
+                            <select id="ww-sort" data-ww-sort>
+                                <option value="editorial">{{ i18n "wwSortEditorial" }}</option>
+                                <option value="new">{{ i18n "wwSortNew" }}</option>
+                                <option value="old">{{ i18n "wwSortOld" }}</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="ww-list" data-ww-list aria-live="polite">
+                    {{- range $i, $w := $items }}
+                    {{ partial "whoswho/work.html" (dict "w" $w "page" $ "pid" $p.id "preview" $preview "order" $i) }}
+                    {{- end }}
+                </div>
+                <p class="answers-empty" data-ww-empty hidden>{{ i18n "wwNoResults" }} <button type="button" class="answers-reset" data-ww-reset>{{ i18n "wwReset" }}</button></p>
+                {{- else }}
+                <p class="ww-library__empty">{{ i18n "wwEmptyLibrary" }}</p>
+                {{- end }}
+            </section>
+
+            {{- if and $preview $p.context_ids }}
+            <section class="ww-context" aria-labelledby="ww-ctx-h">
+                <h2 id="ww-ctx-h">{{ i18n "wwContext" }}</h2>
+                <p class="ww-library__note">{{ i18n "wwContextNote" }}</p>
+                <ul>
+                {{- range $p.context_ids }}{{ $w := index $works . }}
+                    <li><a href="{{ $w.url }}" target="_blank" rel="noopener" lang="{{ $w.language | default "en" }}">{{ $w.title }}</a> <span class="ww-work__type">· {{ index (index site.Data.whoswho.types $w.type | default dict) $lang | default $w.type }}</span></li>
+                {{- end }}
+                </ul>
+            </section>
+            {{- end }}
+
+            <p class="ww-back"><a href="{{ "whos-who/" | relLangURL }}">← {{ i18n "wwBack" }}</a></p>
+        </div>
+    </div>
+</article>
+{{- $js := resources.Get "js/whoswho.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{- end -}}

@@ -1,0 +1,49 @@
+{{- define "title" }}{{ .Params.seoTitle | default .Title }} | AI Caver{{ end -}}
+
+{{- define "content" -}}
+{{- /* Who's Who in AI index: five editorial groups, 25 profile cards. Data: data/whoswho/. */ -}}
+{{- $lang := .Lang -}}
+{{- $preview := site.Params.whoswho.showCandidates | default false -}}
+{{- $works := site.Data.whoswho.works -}}
+{{- $people := sort site.Data.whoswho.people "order" -}}
+<div class="page ww-index">
+    <h1 class="single-title">{{ .Title }}</h1>
+    <p class="answers-deck">{{ .Description }}</p>
+    {{- if $preview }}<p class="ww-preview" role="note">{{ i18n "wwPreviewBanner" }}</p>{{ end }}
+    <div class="content ww-intro">{{ .Content }}</div>
+    <nav class="ww-catnav" aria-label="{{ i18n "wwGroups" }}">
+        <ul>
+            {{- range site.Data.whoswho.categories }}
+            <li><a href="#{{ .id }}">{{ index .label $lang }}</a></li>
+            {{- end }}
+        </ul>
+    </nav>
+    {{- range site.Data.whoswho.categories }}
+    {{- $cid := .id }}
+    <section class="ww-group" id="{{ $cid }}" aria-labelledby="{{ $cid }}-h">
+        <h2 id="{{ $cid }}-h">{{ index .label $lang }}</h2>
+        <p class="ww-group__desc">{{ index .description $lang }}</p>
+        <ul class="ww-grid">
+            {{- range where $people "category" $cid }}
+            {{- $pp := site.GetPage (printf "/whos-who/%s" .slug) }}
+            {{- $n := 0 }}{{ range .work_ids }}{{ $w := index $works . }}{{ if and $w (or $w.release_candidate $preview) }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+            {{- $roles := index .roles $lang | default (index .roles "en") }}{{ $mono := .monogram }}
+            {{- with $pp }}
+            <li class="ww-tile">
+                <a href="{{ .RelPermalink }}">
+                    <span class="ww-mono" aria-hidden="true">{{ $mono }}</span>
+                    <span class="ww-tile__body">
+                        <span class="ww-tile__name">{{ .Title }}</span>
+                        <span class="ww-tile__role">{{ $roles.role }}</span>
+                        <span class="ww-tile__count">{{ $n }} {{ i18n "wwWorksCount" }}</span>
+                    </span>
+                </a>
+            </li>
+            {{- end }}
+            {{- end }}
+        </ul>
+    </section>
+    {{- end }}
+    <p class="ww-compiled">{{ i18n "wwCompiled" }}</p>
+</div>
+{{- end -}}

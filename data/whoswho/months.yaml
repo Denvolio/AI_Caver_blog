@@ -1,0 +1,4 @@
+# Nominative month names for month-precision dates ("January 2026"), where Hugo's localized formats would give the genitive form.
+en: [January, February, March, April, May, June, July, August, September, October, November, December]
+uk: [січень, лютий, березень, квітень, травень, червень, липень, серпень, вересень, жовтень, листопад, грудень]
+ru: [январь, февраль, март, апрель, май, июнь, июль, август, сентябрь, октябрь, ноябрь, декабрь]

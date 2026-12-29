@@ -1,0 +1,1282 @@
+[
+ {
+  "id": "hassabis",
+  "slug": "demis-hassabis",
+  "name": "Demis Hassabis",
+  "category": "builders",
+  "order": 1,
+  "monogram": "DH",
+  "roles": {
+   "ru": {
+    "role": "Исследователь ИИ, предприниматель",
+    "current": "Google DeepMind (председатель, сооснователь); Alphabet (главный учёный); Isomorphic Labs (основатель, CEO)",
+    "previous": "CEO Google DeepMind (объявлено о смене роли 05.08.2026)"
+   },
+   "en": {
+    "role": "AI researcher, entrepreneur",
+    "current": "Google DeepMind (chair, co-founder); Alphabet (chief scientist); Isomorphic Labs (founder, CEO)",
+    "previous": "CEO of Google DeepMind (role change announced 5 Aug 2026)"
+   },
+   "uk": {
+    "role": "Дослідник ШІ, підприємець",
+    "current": "Google DeepMind (голова, співзасновник); Alphabet (головний науковець); Isomorphic Labs (засновник, CEO)",
+    "previous": "CEO Google DeepMind (про зміну ролі оголошено 05.08.2026)"
+   }
+  },
+  "topics": [
+   "ai-for-science",
+   "alphafold",
+   "superintelligence",
+   "reinforcement-learning",
+   "neuroscience"
+  ],
+  "work_ids": [
+   "WW-HASSABIS-06",
+   "WW-HASSABIS-07",
+   "WW-HASSABIS-08",
+   "WW-HASSABIS-09",
+   "WW-HASSABIS-10",
+   "WW-HASSABIS-14",
+   "WW-HASSABIS-01",
+   "WW-HASSABIS-11",
+   "WW-HASSABIS-12",
+   "WW-HASSABIS-13"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Demis Hassabis",
+   "uk": "Деміс Хассабіс",
+   "ru": "Демис Хассабис"
+  }
+ },
+ {
+  "id": "li",
+  "slug": "fei-fei-li",
+  "name": "Fei-Fei Li",
+  "category": "builders",
+  "order": 2,
+  "monogram": "FL",
+  "roles": {
+   "ru": {
+    "role": "Исследователь компьютерного зрения, предприниматель",
+    "current": "AMD (исполнительный вице-президент, главный учёный); Stanford University (профессор, директор-основатель HAI)",
+    "previous": "SAIL, директор (2013–2018); Google Cloud, главный учёный по ИИ (2017–2018); World Labs, сооснователь и CEO (до покупки компании AMD)"
+   },
+   "en": {
+    "role": "Computer vision researcher, entrepreneur",
+    "current": "AMD (executive vice president, chief scientist); Stanford University (professor, founding director of HAI)",
+    "previous": "SAIL, director (2013–2018); Google Cloud, chief scientist of AI (2017–2018); World Labs, co-founder and CEO (until its acquisition by AMD)"
+   },
+   "uk": {
+    "role": "Дослідниця комп’ютерного зору, підприємиця",
+    "current": "AMD (виконавча віцепрезидентка, головна науковиця); Stanford University (професорка, директорка-засновниця HAI)",
+    "previous": "SAIL, директорка (2013–2018); Google Cloud, головна науковиця з ШІ (2017–2018); World Labs, співзасновниця та CEO (до купівлі компанії AMD)"
+   }
+  },
+  "topics": [
+   "computer-vision",
+   "world-models",
+   "datasets",
+   "spatial-intelligence",
+   "surveillance"
+  ],
+  "work_ids": [
+   "WW-LI-01",
+   "WW-LI-02",
+   "WW-LI-03",
+   "WW-LI-04",
+   "WW-GEBRU-05",
+   "WW-LI-11",
+   "WW-LI-15",
+   "WW-LI-08",
+   "WW-LI-12",
+   "WW-LI-13",
+   "WW-LI-14"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Fei-Fei Li",
+   "uk": "Фей-Фей Лі",
+   "ru": "Фэй-Фэй Ли"
+  }
+ },
+ {
+  "id": "lecun",
+  "slug": "yann-lecun",
+  "name": "Yann LeCun",
+  "category": "builders",
+  "order": 3,
+  "monogram": "YL",
+  "roles": {
+   "ru": {
+    "role": "Учёный в области ИИ",
+    "current": "AMI Labs (исполнительный председатель); New York University (профессор)",
+    "previous": "Bell Labs (1988–1996); AT&T Labs (1996–2002); NEC (2002–2003); Facebook AI Research, директор (2013–2017); Meta, главный учёный по ИИ (декабрь 2017 – декабрь 2025)"
+   },
+   "en": {
+    "role": "AI scientist",
+    "current": "AMI Labs (executive chairman); New York University (professor)",
+    "previous": "Bell Labs (1988–1996); AT&T Labs (1996–2002); NEC (2002–2003); Facebook AI Research, director (2013–2017); Meta, chief AI scientist (Dec 2017 – Dec 2025)"
+   },
+   "uk": {
+    "role": "Науковець у галузі ШІ",
+    "current": "AMI Labs (виконавчий голова); New York University (професор)",
+    "previous": "Bell Labs (1988–1996); AT&T Labs (1996–2002); NEC (2002–2003); Facebook AI Research, директор (2013–2017); Meta, головний науковець з ШІ (грудень 2017 – грудень 2025)"
+   }
+  },
+  "topics": [
+   "world-models",
+   "jepa",
+   "cnn",
+   "history",
+   "deep-learning"
+  ],
+  "work_ids": [
+   "WW-LECUN-01",
+   "WW-LECUN-02",
+   "WW-LECUN-03",
+   "WW-LECUN-04",
+   "WW-LECUN-05",
+   "WW-LECUN-09",
+   "WW-LECUN-10",
+   "WW-LECUN-06",
+   "WW-LECUN-08",
+   "WW-LECUN-14"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Yann LeCun",
+   "uk": "Ян Лекун",
+   "ru": "Ян ЛеКун"
+  }
+ },
+ {
+  "id": "karpathy",
+  "slug": "andrej-karpathy",
+  "name": "Andrej Karpathy",
+  "category": "builders",
+  "order": 4,
+  "monogram": "AK",
+  "roles": {
+   "ru": {
+    "role": "Инженер и исследователь ИИ, преподаватель",
+    "current": "Anthropic, команда предобучения (с мая 2026 года); Eureka Labs (основатель, статус сверить)",
+    "previous": "OpenAI (2015–2017, 2023–2024); Tesla, директор по ИИ (2017–2022)"
+   },
+   "en": {
+    "role": "AI engineer and researcher, educator",
+    "current": "Anthropic, pre-training team (since May 2026); Eureka Labs (founder; status to be confirmed)",
+    "previous": "OpenAI (2015–2017, 2023–2024); Tesla, director of AI (2017–2022)"
+   },
+   "uk": {
+    "role": "Інженер і дослідник ШІ, викладач",
+    "current": "Anthropic, команда передтренування (з травня 2026 року); Eureka Labs (засновник, статус уточнити)",
+    "previous": "OpenAI (2015–2017, 2023–2024); Tesla, директор з ШІ (2017–2022)"
+   }
+  },
+  "topics": [
+   "engineering",
+   "language-models",
+   "agents",
+   "computer-vision",
+   "education"
+  ],
+  "work_ids": [
+   "WW-LI-02",
+   "WW-LI-03",
+   "WW-KARPATHY-01",
+   "WW-KARPATHY-03",
+   "WW-KARPATHY-04",
+   "WW-KARPATHY-08",
+   "WW-KARPATHY-11",
+   "WW-KARPATHY-12",
+   "WW-KARPATHY-02",
+   "WW-KARPATHY-07",
+   "WW-KARPATHY-09",
+   "WW-KARPATHY-13"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Andrej Karpathy",
+   "uk": "Андрій Карпатий",
+   "ru": "Андрей Карпати"
+  }
+ },
+ {
+  "id": "hinton",
+  "slug": "geoffrey-hinton",
+  "name": "Geoffrey Hinton",
+  "category": "builders",
+  "order": 5,
+  "monogram": "GH",
+  "roles": {
+   "ru": {
+    "role": "Учёный в области ИИ",
+    "current": "University of Toronto (почётный профессор); Schwartz Reisman Institute (консультативный совет, 2026–2028)",
+    "previous": "Carnegie Mellon (1982–1987); Gatsby Unit, UCL (1998–2001); Google (2013–2023)"
+   },
+   "en": {
+    "role": "AI scientist",
+    "current": "University of Toronto (professor emeritus); Schwartz Reisman Institute (advisory board, 2026–2028)",
+    "previous": "Carnegie Mellon (1982–1987); Gatsby Unit, UCL (1998–2001); Google (2013–2023)"
+   },
+   "uk": {
+    "role": "Науковець у галузі ШІ",
+    "current": "University of Toronto (почесний професор); Schwartz Reisman Institute (консультативна рада, 2026–2028)",
+    "previous": "Carnegie Mellon (1982–1987); Gatsby Unit, UCL (1998–2001); Google (2013–2023)"
+   }
+  },
+  "topics": [
+   "history",
+   "deep-learning",
+   "regulation",
+   "computer-vision",
+   "cnn"
+  ],
+  "work_ids": [
+   "WW-LECUN-01",
+   "WW-HINTON-04",
+   "WW-HINTON-05",
+   "WW-HINTON-06",
+   "WW-HINTON-07",
+   "WW-HINTON-08",
+   "WW-HINTON-09",
+   "WW-RUSSELL-11",
+   "WW-HINTON-01",
+   "WW-HINTON-10",
+   "WW-HINTON-11",
+   "WW-HINTON-12"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Geoffrey Hinton",
+   "uk": "Джеффрі Гінтон",
+   "ru": "Джеффри Хинтон"
+  }
+ },
+ {
+  "id": "altman",
+  "slug": "sam-altman",
+  "name": "Sam Altman",
+  "category": "power-brokers",
+  "order": 6,
+  "monogram": "SA",
+  "roles": {
+   "ru": {
+    "role": "Предприниматель",
+    "current": "OpenAI (сооснователь, CEO, член совета директоров)",
+    "previous": "Y Combinator, президент (2014–2019); Oklo, председатель совета (по апрель 2025)"
+   },
+   "en": {
+    "role": "Entrepreneur",
+    "current": "OpenAI (co-founder, CEO, board member)",
+    "previous": "Y Combinator, president (2014–2019); Oklo, board chair (until April 2025)"
+   },
+   "uk": {
+    "role": "Підприємець",
+    "current": "OpenAI (співзасновник, CEO, член ради директорів)",
+    "previous": "Y Combinator, президент (2014–2019); Oklo, голова ради (до квітня 2025)"
+   }
+  },
+  "topics": [
+   "superintelligence",
+   "economics",
+   "labor",
+   "ai-safety",
+   "agi"
+  ],
+  "work_ids": [
+   "WW-ALTMAN-01",
+   "WW-ALTMAN-02",
+   "WW-ALTMAN-03",
+   "WW-ALTMAN-04",
+   "WW-ALTMAN-05",
+   "WW-ALTMAN-09",
+   "WW-ALTMAN-10",
+   "WW-ALTMAN-07",
+   "WW-ALTMAN-11",
+   "WW-ALTMAN-13",
+   "WW-ALTMAN-14",
+   "WW-ALTMAN-15"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Sam Altman",
+   "uk": "Сем Альтман",
+   "ru": "Сэм Альтман"
+  }
+ },
+ {
+  "id": "amodei",
+  "slug": "dario-amodei",
+  "name": "Dario Amodei",
+  "category": "power-brokers",
+  "order": 7,
+  "monogram": "DA",
+  "roles": {
+   "ru": {
+    "role": "Исследователь ИИ, руководитель компании",
+    "current": "Anthropic (CEO)",
+    "previous": "OpenAI (вице-президент по исследованиям); Google Brain (старший исследователь)"
+   },
+   "en": {
+    "role": "AI researcher, company leader",
+    "current": "Anthropic (CEO)",
+    "previous": "OpenAI (vice president of research); Google Brain (senior research scientist)"
+   },
+   "uk": {
+    "role": "Дослідник ШІ, керівник компанії",
+    "current": "Anthropic (CEO)",
+    "previous": "OpenAI (віцепрезидент з досліджень); Google Brain (старший дослідник)"
+   }
+  },
+  "topics": [
+   "ai-safety",
+   "governance",
+   "forecast",
+   "ai-for-science",
+   "interpretability"
+  ],
+  "work_ids": [
+   "WW-AMODEI-01",
+   "WW-AMODEI-02",
+   "WW-AMODEI-03",
+   "WW-AMODEI-05",
+   "WW-AMODEI-06",
+   "WW-AMODEI-07",
+   "WW-AMODEI-12",
+   "WW-AMODEI-13",
+   "WW-AMODEI-09",
+   "WW-AMODEI-14",
+   "WW-AMODEI-15",
+   "WW-AMODEI-16"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Dario Amodei",
+   "uk": "Даріо Амодеї",
+   "ru": "Дарио Амодеи"
+  }
+ },
+ {
+  "id": "huang",
+  "slug": "jensen-huang",
+  "name": "Jensen Huang",
+  "category": "power-brokers",
+  "order": 8,
+  "monogram": "JH",
+  "roles": {
+   "ru": {
+    "role": "Предприниматель",
+    "current": "NVIDIA (сооснователь, президент, CEO, директор; перерыв 11–23 ноября 2026)",
+    "previous": "AMD (1983–1985); LSI Logic (1985–1993)"
+   },
+   "en": {
+    "role": "Entrepreneur",
+    "current": "NVIDIA (co-founder, president, CEO, director; break 11–23 November 2026)",
+    "previous": "AMD (1983–1985); LSI Logic (1985–1993)"
+   },
+   "uk": {
+    "role": "Підприємець",
+    "current": "NVIDIA (співзасновник, президент, CEO, директор; перерва 11–23 листопада 2026)",
+    "previous": "AMD (1983–1985); LSI Logic (1985–1993)"
+   }
+  },
+  "topics": [
+   "chips",
+   "infrastructure",
+   "ai-safety",
+   "strategy",
+   "geopolitics"
+  ],
+  "work_ids": [
+   "WW-HUANG-06",
+   "WW-HUANG-01",
+   "WW-HUANG-02",
+   "WW-HUANG-03",
+   "WW-HUANG-04",
+   "WW-HUANG-05",
+   "WW-HUANG-07",
+   "WW-HUANG-08",
+   "WW-HUANG-09",
+   "WW-HUANG-10",
+   "WW-HUANG-11"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Jensen Huang",
+   "uk": "Дженсен Хуанг",
+   "ru": "Дженсен Хуанг"
+  }
+ },
+ {
+  "id": "nadella",
+  "slug": "satya-nadella",
+  "name": "Satya Nadella",
+  "category": "power-brokers",
+  "order": 9,
+  "monogram": "SN",
+  "roles": {
+   "ru": {
+    "role": "Руководитель компании",
+    "current": "Microsoft (CEO с 2014 года, председатель совета с 2021 года)",
+    "previous": "Microsoft: старший вице-президент Online Services (2009–2011); президент Server and Tools (2011–2013); исполнительный вице-президент Cloud and Enterprise (2013–2014)"
+   },
+   "en": {
+    "role": "Company leader",
+    "current": "Microsoft (CEO since 2014, board chair since 2021)",
+    "previous": "Microsoft: senior vice president, Online Services (2009–2011); president, Server and Tools (2011–2013); executive vice president, Cloud and Enterprise (2013–2014)"
+   },
+   "uk": {
+    "role": "Керівник компанії",
+    "current": "Microsoft (CEO з 2014 року, голова ради з 2021 року)",
+    "previous": "Microsoft: старший віцепрезидент Online Services (2009–2011); президент Server and Tools (2011–2013); виконавчий віцепрезидент Cloud and Enterprise (2013–2014)"
+   }
+  },
+  "topics": [
+   "superintelligence",
+   "strategy",
+   "ai-safety",
+   "agents",
+   "economy"
+  ],
+  "work_ids": [
+   "WW-NADELLA-01",
+   "WW-NADELLA-06",
+   "WW-NADELLA-08",
+   "WW-NADELLA-09",
+   "WW-NADELLA-10",
+   "WW-NADELLA-11",
+   "WW-NADELLA-13",
+   "WW-NADELLA-14",
+   "WW-NADELLA-17",
+   "WW-NADELLA-02",
+   "WW-NADELLA-15",
+   "WW-NADELLA-16"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Satya Nadella",
+   "uk": "Сатья Наделла",
+   "ru": "Сатья Наделла"
+  }
+ },
+ {
+  "id": "zuckerberg",
+  "slug": "mark-zuckerberg",
+  "name": "Mark Zuckerberg",
+  "category": "power-brokers",
+  "order": 10,
+  "monogram": "MZ",
+  "roles": {
+   "ru": {
+    "role": "Предприниматель",
+    "current": "Meta (основатель, председатель совета, CEO)",
+    "previous": ""
+   },
+   "en": {
+    "role": "Entrepreneur",
+    "current": "Meta (founder, board chair, CEO)",
+    "previous": ""
+   },
+   "uk": {
+    "role": "Підприємець",
+    "current": "Meta (засновник, голова ради, CEO)",
+    "previous": ""
+   }
+  },
+  "topics": [
+   "open-source",
+   "strategy",
+   "superintelligence",
+   "ai-safety",
+   "regulation"
+  ],
+  "work_ids": [
+   "WW-ZUCKERBERG-01",
+   "WW-ZUCKERBERG-02",
+   "WW-ZUCKERBERG-03",
+   "WW-ZUCKERBERG-04",
+   "WW-ZUCKERBERG-05",
+   "WW-ZUCKERBERG-06",
+   "WW-ZUCKERBERG-07",
+   "WW-ZUCKERBERG-08"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Mark Zuckerberg",
+   "uk": "Марк Цукерберг",
+   "ru": "Марк Цукерберг"
+  }
+ },
+ {
+  "id": "virkkunen",
+  "slug": "henna-virkkunen",
+  "name": "Henna Virkkunen",
+  "category": "regulators",
+  "order": 11,
+  "monogram": "HV",
+  "roles": {
+   "ru": {
+    "role": "Политик",
+    "current": "Европейская комиссия: исполнительный вице-президент по технологическому суверенитету, безопасности и демократии (мандат 2024–2029)",
+    "previous": "Министр образования Финляндии (2008–2011); министр государственного управления (2011–2014); министр транспорта (2014); депутат Европарламента (2014–2024)"
+   },
+   "en": {
+    "role": "Politician",
+    "current": "European Commission: Executive Vice-President for Tech Sovereignty, Security and Democracy (2024–2029 mandate)",
+    "previous": "Finnish Minister of Education (2008–2011); Minister of Public Administration (2011–2014); Minister of Transport (2014); Member of the European Parliament (2014–2024)"
+   },
+   "uk": {
+    "role": "Політикиня",
+    "current": "Європейська комісія: виконавча віцепрезидентка з питань технологічного суверенітету, безпеки та демократії (мандат 2024–2029)",
+    "previous": "Міністерка освіти Фінляндії (2008–2011); міністерка державного управління (2011–2014); міністерка транспорту (2014); депутатка Європарламенту (2014–2024)"
+   }
+  },
+  "topics": [
+   "geopolitics",
+   "regulation",
+   "eu-policy",
+   "infrastructure",
+   "ai-safety"
+  ],
+  "work_ids": [
+   "WW-VIRKKUNEN-02",
+   "WW-VIRKKUNEN-04",
+   "WW-VIRKKUNEN-06",
+   "WW-VIRKKUNEN-07",
+   "WW-VIRKKUNEN-08",
+   "WW-VIRKKUNEN-09",
+   "WW-VIRKKUNEN-10",
+   "WW-VIRKKUNEN-11",
+   "WW-VIRKKUNEN-12",
+   "WW-VIRKKUNEN-13"
+  ],
+  "context_ids": [
+   "WW-VIRKKUNEN-01"
+  ],
+  "names": {
+   "en": "Henna Virkkunen",
+   "uk": "Генна Вірккунен",
+   "ru": "Хенна Вирккунен"
+  }
+ },
+ {
+  "id": "sioli",
+  "slug": "lucilla-sioli",
+  "name": "Lucilla Sioli",
+  "category": "regulators",
+  "order": 12,
+  "monogram": "LS",
+  "roles": {
+   "ru": {
+    "role": "Государственный служащий",
+    "current": "Европейская комиссия, директор European AI Office",
+    "previous": "Директор по ИИ и цифровой промышленности, DG CONNECT"
+   },
+   "en": {
+    "role": "Civil servant",
+    "current": "European Commission, Director of the European AI Office",
+    "previous": "Director for Artificial Intelligence and Digital Industry, DG CONNECT"
+   },
+   "uk": {
+    "role": "Державна службовиця",
+    "current": "Європейська комісія, директорка European AI Office",
+    "previous": "Директорка з питань ШІ та цифрової промисловості, DG CONNECT"
+   }
+  },
+  "topics": [
+   "regulation",
+   "ai-act",
+   "eu-policy",
+   "ai-safety",
+   "infrastructure"
+  ],
+  "work_ids": [
+   "WW-SIOLI-01",
+   "WW-SIOLI-02",
+   "WW-SIOLI-03",
+   "WW-SIOLI-04",
+   "WW-SIOLI-05",
+   "WW-SIOLI-06"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Lucilla Sioli",
+   "uk": "Лучілла Сіолі",
+   "ru": "Лючилла Сиоли"
+  }
+ },
+ {
+  "id": "kratsios",
+  "slug": "michael-kratsios",
+  "name": "Michael Kratsios",
+  "category": "regulators",
+  "order": 13,
+  "monogram": "MK",
+  "roles": {
+   "ru": {
+    "role": "Государственный служащий, советник",
+    "current": "Управление по научно-технической политике Белого дома (директор OSTP); PCAST (сопредседатель)",
+    "previous": "Thiel Capital (2014–2017); заместитель технического директора США (2017–2019); технический директор США (2019–2021); Scale AI, управляющий директор (2021–2025)"
+   },
+   "en": {
+    "role": "Civil servant, adviser",
+    "current": "White House Office of Science and Technology Policy (OSTP director); PCAST (co-chair)",
+    "previous": "Thiel Capital (2014–2017); Deputy US Chief Technology Officer (2017–2019); US Chief Technology Officer (2019–2021); Scale AI, managing director (2021–2025)"
+   },
+   "uk": {
+    "role": "Державний службовець, радник",
+    "current": "Офіс науково-технічної політики Білого дому (директор OSTP); PCAST (співголова)",
+    "previous": "Thiel Capital (2014–2017); заступник головного технічного директора США (2017–2019); головний технічний директор США (2019–2021); Scale AI, керуючий директор (2021–2025)"
+   }
+  },
+  "topics": [
+   "regulation",
+   "us-policy",
+   "geopolitics",
+   "ai-for-science",
+   "ai-safety"
+  ],
+  "work_ids": [
+   "WW-KRATSIOS-10",
+   "WW-KRATSIOS-01",
+   "WW-KRATSIOS-02",
+   "WW-SACKS-01",
+   "WW-KRATSIOS-04",
+   "WW-KRATSIOS-05",
+   "WW-KRATSIOS-06",
+   "WW-KRATSIOS-07",
+   "WW-KRATSIOS-08",
+   "WW-KRATSIOS-09",
+   "WW-KRATSIOS-12"
+  ],
+  "context_ids": [
+   "WW-KRATSIOS-03"
+  ],
+  "names": {
+   "en": "Michael Kratsios",
+   "uk": "Майкл Краціос",
+   "ru": "Майкл Крациос"
+  }
+ },
+ {
+  "id": "sacks",
+  "slug": "david-sacks",
+  "name": "David Sacks",
+  "category": "regulators",
+  "order": 14,
+  "monogram": "DS",
+  "roles": {
+   "ru": {
+    "role": "Инвестор, советник",
+    "current": "PCAST (сопредседатель); Craft Ventures (партнёр); подкаст All-In (соведущий)",
+    "previous": "Специальный советник Белого дома по ИИ и криптовалютам (2025 – март 2026); PayPal, операционный директор; Yammer, основатель"
+   },
+   "en": {
+    "role": "Investor, adviser",
+    "current": "PCAST (co-chair); Craft Ventures (partner); All-In podcast (co-host)",
+    "previous": "White House Special Advisor for AI and Crypto (2025 – March 2026); PayPal, COO; Yammer, founder"
+   },
+   "uk": {
+    "role": "Інвестор, радник",
+    "current": "PCAST (співголова); Craft Ventures (партнер); подкаст All-In (співведучий)",
+    "previous": "Спеціальний радник Білого дому з питань ШІ та криптовалют (2025 – березень 2026); PayPal, операційний директор; Yammer, засновник"
+   }
+  },
+  "topics": [
+   "regulation",
+   "ai-safety",
+   "us-policy",
+   "environment",
+   "bias"
+  ],
+  "work_ids": [
+   "WW-SACKS-01",
+   "WW-SACKS-03",
+   "WW-SACKS-05",
+   "WW-SACKS-07",
+   "WW-SACKS-09",
+   "WW-SACKS-10",
+   "WW-SACKS-11"
+  ],
+  "context_ids": [
+   "WW-KRATSIOS-03"
+  ],
+  "names": {
+   "en": "David Sacks",
+   "uk": "Девід Сакс",
+   "ru": "Дэвид Сакс"
+  }
+ },
+ {
+  "id": "vestager",
+  "slug": "margrethe-vestager",
+  "name": "Margrethe Vestager",
+  "category": "regulators",
+  "order": 15,
+  "monogram": "MV",
+  "roles": {
+   "ru": {
+    "role": "Политик",
+    "current": "Технический университет Дании, DTU (председатель совета с 2025 года)",
+    "previous": "Министр образования Дании (1998–2001); министр экономики и внутренних дел (2011–2014); комиссар ЕС по конкуренции (2014–2024); исполнительный вице-президент Комиссии (2019–2024)"
+   },
+   "en": {
+    "role": "Politician",
+    "current": "Technical University of Denmark, DTU (board chair since 2025)",
+    "previous": "Danish Minister of Education (1998–2001); Minister for Economic Affairs and the Interior (2011–2014); EU Commissioner for Competition (2014–2024); Executive Vice-President of the Commission (2019–2024)"
+   },
+   "uk": {
+    "role": "Політикиня",
+    "current": "Технічний університет Данії, DTU (голова ради з 2025 року)",
+    "previous": "Міністерка освіти Данії (1998–2001); міністерка економіки та внутрішніх справ (2011–2014); єврокомісарка з питань конкуренції (2014–2024); виконавча віцепрезидентка Комісії (2019–2024)"
+   }
+  },
+  "topics": [
+   "geopolitics",
+   "regulation",
+   "ai-act",
+   "competition",
+   "open-source"
+  ],
+  "work_ids": [
+   "WW-VESTAGER-10",
+   "WW-VESTAGER-01",
+   "WW-VESTAGER-02",
+   "WW-VESTAGER-04",
+   "WW-VESTAGER-07",
+   "WW-VESTAGER-08",
+   "WW-VESTAGER-09",
+   "WW-VESTAGER-11",
+   "WW-VESTAGER-13",
+   "WW-VESTAGER-14"
+  ],
+  "context_ids": [
+   "WW-VESTAGER-12"
+  ],
+  "names": {
+   "en": "Margrethe Vestager",
+   "uk": "Маргрете Вестагер",
+   "ru": "Маргрете Вестагер"
+  }
+ },
+ {
+  "id": "gebru",
+  "slug": "timnit-gebru",
+  "name": "Timnit Gebru",
+  "category": "critics",
+  "order": 16,
+  "monogram": "TG",
+  "roles": {
+   "ru": {
+    "role": "Исследователь",
+    "current": "DAIR Institute (основатель, исполнительный директор)",
+    "previous": "Google, соруководитель команды Ethical AI (до декабря 2020); Microsoft Research (постдок); Apple"
+   },
+   "en": {
+    "role": "Researcher",
+    "current": "DAIR Institute (founder, executive director)",
+    "previous": "Google, co-lead of the Ethical AI team (until December 2020); Microsoft Research (postdoc); Apple"
+   },
+   "uk": {
+    "role": "Дослідниця",
+    "current": "DAIR Institute (засновниця, виконавча директорка)",
+    "previous": "Google, співкерівниця команди Ethical AI (до грудня 2020); Microsoft Research (постдок); Apple"
+   }
+  },
+  "topics": [
+   "ai-safety",
+   "transparency",
+   "ethics",
+   "labor",
+   "computer-vision"
+  ],
+  "work_ids": [
+   "WW-GEBRU-01",
+   "WW-GEBRU-02",
+   "WW-GEBRU-03",
+   "WW-GEBRU-04",
+   "WW-GEBRU-05",
+   "WW-GEBRU-06",
+   "WW-GEBRU-08",
+   "WW-GEBRU-09",
+   "WW-GEBRU-10",
+   "WW-GEBRU-07",
+   "WW-GEBRU-11",
+   "WW-GEBRU-12"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Timnit Gebru",
+   "uk": "Тімніт Гебру",
+   "ru": "Тимнит Гебру"
+  }
+ },
+ {
+  "id": "bender",
+  "slug": "emily-m-bender",
+  "name": "Emily M. Bender",
+  "category": "critics",
+  "order": 17,
+  "monogram": "EB",
+  "roles": {
+   "ru": {
+    "role": "Лингвист",
+    "current": "University of Washington (профессор лингвистики, директор программы CLMS и лаборатории компьютерной лингвистики)",
+    "previous": "Stanford (2002–2003); University of Washington, прежние должности с 2003 года"
+   },
+   "en": {
+    "role": "Linguist",
+    "current": "University of Washington (professor of linguistics, director of the CLMS programme and the Computational Linguistics Laboratory)",
+    "previous": "Stanford (2002–2003); University of Washington, earlier positions since 2003"
+   },
+   "uk": {
+    "role": "Лінгвістка",
+    "current": "University of Washington (професорка лінгвістики, директорка програми CLMS і лабораторії комп’ютерної лінгвістики)",
+    "previous": "Stanford (2002–2003); University of Washington, попередні посади з 2003 року"
+   }
+  },
+  "topics": [
+   "llm",
+   "ethics",
+   "superintelligence",
+   "datasets",
+   "transparency"
+  ],
+  "work_ids": [
+   "WW-GEBRU-04",
+   "WW-BENDER-01",
+   "WW-BENDER-02",
+   "WW-BENDER-04",
+   "WW-BENDER-05",
+   "WW-BENDER-06",
+   "WW-GEBRU-10",
+   "WW-BENDER-08",
+   "WW-BENDER-09",
+   "WW-BENDER-10"
+  ],
+  "context_ids": [
+   "WW-BENDER-07"
+  ],
+  "names": {
+   "en": "Emily M. Bender",
+   "uk": "Емілі М. Бендер",
+   "ru": "Эмили М. Бендер"
+  }
+ },
+ {
+  "id": "whittaker",
+  "slug": "meredith-whittaker",
+  "name": "Meredith Whittaker",
+  "category": "critics",
+  "order": 18,
+  "monogram": "MW",
+  "roles": {
+   "ru": {
+    "role": "Руководитель организации, исследователь",
+    "current": "Signal (президент, член совета Signal Technology Foundation); AI Now Institute (главный советник); Nokia (совет директоров с 2026 года); Hubert Burda Media (совет директоров)",
+    "previous": "Google (2006–2019); AI Now, сооснователь и директор (2017–2021); New York University (2019–2022); Федеральная торговая комиссия США, советник (2021–2022)"
+   },
+   "en": {
+    "role": "Organisation leader, researcher",
+    "current": "Signal (president, board member of the Signal Technology Foundation); AI Now Institute (chief advisor); Nokia (board of directors since 2026); Hubert Burda Media (board of directors)",
+    "previous": "Google (2006–2019); AI Now, co-founder and director (2017–2021); New York University (2019–2022); US Federal Trade Commission, adviser (2021–2022)"
+   },
+   "uk": {
+    "role": "Керівниця організації, дослідниця",
+    "current": "Signal (президентка, членкиня ради Signal Technology Foundation); AI Now Institute (головна радниця); Nokia (рада директорів з 2026 року); Hubert Burda Media (рада директорів)",
+    "previous": "Google (2006–2019); AI Now, співзасновниця та директорка (2017–2021); New York University (2019–2022); Федеральна торговельна комісія США, радниця (2021–2022)"
+   }
+  },
+  "topics": [
+   "privacy",
+   "power",
+   "agents",
+   "geopolitics",
+   "open-source"
+  ],
+  "work_ids": [
+   "WW-WHITTAKER-01",
+   "WW-WHITTAKER-03",
+   "WW-WHITTAKER-05",
+   "WW-WHITTAKER-06",
+   "WW-WHITTAKER-04",
+   "WW-WHITTAKER-07",
+   "WW-WHITTAKER-08",
+   "WW-WHITTAKER-09",
+   "WW-WHITTAKER-10"
+  ],
+  "context_ids": [
+   "WW-WHITTAKER-02"
+  ],
+  "names": {
+   "en": "Meredith Whittaker",
+   "uk": "Мередіт Віттакер",
+   "ru": "Мередит Уиттакер"
+  }
+ },
+ {
+  "id": "marcus",
+  "slug": "gary-marcus",
+  "name": "Gary Marcus",
+  "category": "critics",
+  "order": 19,
+  "monogram": "GM",
+  "roles": {
+   "ru": {
+    "role": "Когнитивный учёный, автор",
+    "current": "New York University (почётный профессор); автор рассылки Marcus on AI",
+    "previous": "Geometric Intelligence (основатель, CEO; продана Uber); Robust.AI (сооснователь)"
+   },
+   "en": {
+    "role": "Cognitive scientist, author",
+    "current": "New York University (professor emeritus); author of the Marcus on AI newsletter",
+    "previous": "Geometric Intelligence (founder, CEO; acquired by Uber); Robust.AI (co-founder)"
+   },
+   "uk": {
+    "role": "Когнітивний науковець, автор",
+    "current": "New York University (почесний професор); автор розсилки Marcus on AI",
+    "previous": "Geometric Intelligence (засновник, CEO; продана Uber); Robust.AI (співзасновник)"
+   }
+  },
+  "topics": [
+   "limits",
+   "regulation",
+   "language-models",
+   "deep-learning",
+   "scaling"
+  ],
+  "work_ids": [
+   "WW-MARCUS-01",
+   "WW-MARCUS-02",
+   "WW-MARCUS-03",
+   "WW-MARCUS-05",
+   "WW-MARCUS-06",
+   "WW-MARCUS-09",
+   "WW-MARCUS-10",
+   "WW-MARCUS-11",
+   "WW-MARCUS-12",
+   "WW-MARCUS-04",
+   "WW-MARCUS-07",
+   "WW-MARCUS-08"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Gary Marcus",
+   "uk": "Ґері Маркус",
+   "ru": "Гэри Маркус"
+  }
+ },
+ {
+  "id": "buolamwini",
+  "slug": "joy-buolamwini",
+  "name": "Joy Buolamwini",
+  "category": "critics",
+  "order": 20,
+  "monogram": "JB",
+  "roles": {
+   "ru": {
+    "role": "Исследователь, общественный деятель",
+    "current": "Algorithmic Justice League (основатель, президент); Institute for Ethics in AI, Оксфорд (старший научный сотрудник)",
+    "previous": "MIT Media Lab (докторская степень, 2022)"
+   },
+   "en": {
+    "role": "Researcher, public advocate",
+    "current": "Algorithmic Justice League (founder, president); Institute for Ethics in AI, Oxford (senior research fellow)",
+    "previous": "MIT Media Lab (PhD, 2022)"
+   },
+   "uk": {
+    "role": "Дослідниця, громадська діячка",
+    "current": "Algorithmic Justice League (засновниця, президентка); Institute for Ethics in AI, Оксфорд (старша наукова співробітниця)",
+    "previous": "MIT Media Lab (докторський ступінь, 2022)"
+   }
+  },
+  "topics": [
+   "bias",
+   "facial-recognition",
+   "audit",
+   "privacy",
+   "regulation"
+  ],
+  "work_ids": [
+   "WW-GEBRU-01",
+   "WW-BUOLAMWINI-01",
+   "WW-BUOLAMWINI-05",
+   "WW-BUOLAMWINI-07",
+   "WW-BUOLAMWINI-08",
+   "WW-BUOLAMWINI-09",
+   "WW-BUOLAMWINI-02",
+   "WW-BUOLAMWINI-03",
+   "WW-BUOLAMWINI-04",
+   "WW-BUOLAMWINI-06",
+   "WW-BUOLAMWINI-10",
+   "WW-BUOLAMWINI-11"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Joy Buolamwini",
+   "uk": "Джой Буоламвіні",
+   "ru": "Джой Буоламвини"
+  }
+ },
+ {
+  "id": "bostrom",
+  "slug": "nick-bostrom",
+  "name": "Nick Bostrom",
+  "category": "visionaries",
+  "order": 21,
+  "monogram": "NB",
+  "roles": {
+   "ru": {
+    "role": "Философ",
+    "current": "Macrostrategy Research Initiative (основатель, главный исследователь, с 2024 года)",
+    "previous": "Yale (2000–2002); Оксфорд: постдок (2003–2005), профессор (2008–2024); Future of Humanity Institute, директор-основатель (2005–2024)"
+   },
+   "en": {
+    "role": "Philosopher",
+    "current": "Macrostrategy Research Initiative (founder, principal researcher, since 2024)",
+    "previous": "Yale (2000–2002); Oxford: postdoc (2003–2005), professor (2008–2024); Future of Humanity Institute, founding director (2005–2024)"
+   },
+   "uk": {
+    "role": "Філософ",
+    "current": "Macrostrategy Research Initiative (засновник, головний дослідник, з 2024 року)",
+    "previous": "Yale (2000–2002); Оксфорд: постдок (2003–2005), професор (2008–2024); Future of Humanity Institute, директор-засновник (2005–2024)"
+   }
+  },
+  "topics": [
+   "superintelligence",
+   "ai-safety",
+   "ethics",
+   "philosophy",
+   "governance"
+  ],
+  "work_ids": [
+   "WW-BOSTROM-01",
+   "WW-BOSTROM-02",
+   "WW-BOSTROM-03",
+   "WW-BOSTROM-04",
+   "WW-BOSTROM-05",
+   "WW-BOSTROM-06",
+   "WW-BOSTROM-07",
+   "WW-BOSTROM-08",
+   "WW-BOSTROM-09",
+   "WW-BOSTROM-10",
+   "WW-BOSTROM-11",
+   "WW-BOSTROM-12"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Nick Bostrom",
+   "uk": "Нік Бостром",
+   "ru": "Ник Бостром"
+  }
+ },
+ {
+  "id": "russell",
+  "slug": "stuart-russell",
+  "name": "Stuart Russell",
+  "category": "visionaries",
+  "order": 22,
+  "monogram": "SR",
+  "roles": {
+   "ru": {
+    "role": "Учёный в области ИИ",
+    "current": "UC Berkeley (Professor Emeritus и Professor in the Graduate School с 2026 года); Center for Human-Compatible AI (директор); IASEAI (президент)",
+    "previous": "UC Berkeley: преподавал с 1986 года, профессор (1996–2026), заведующий EECS (2008–2010); UC San Francisco (2024–2026)"
+   },
+   "en": {
+    "role": "AI scientist",
+    "current": "UC Berkeley (Professor Emeritus and Professor in the Graduate School since 2026); Center for Human-Compatible AI (director); IASEAI (president)",
+    "previous": "UC Berkeley: teaching since 1986, professor (1996–2026), chair of EECS (2008–2010); UC San Francisco (2024–2026)"
+   },
+   "uk": {
+    "role": "Науковець у галузі ШІ",
+    "current": "UC Berkeley (Professor Emeritus і Professor in the Graduate School з 2026 року); Center for Human-Compatible AI (директор); IASEAI (президент)",
+    "previous": "UC Berkeley: викладає з 1986 року, професор (1996–2026), завідувач EECS (2008–2010); UC San Francisco (2024–2026)"
+   }
+  },
+  "topics": [
+   "ai-safety",
+   "regulation",
+   "alignment",
+   "superintelligence",
+   "geopolitics"
+  ],
+  "work_ids": [
+   "WW-RUSSELL-01",
+   "WW-RUSSELL-03",
+   "WW-RUSSELL-04",
+   "WW-RUSSELL-05",
+   "WW-RUSSELL-06",
+   "WW-RUSSELL-09",
+   "WW-RUSSELL-11",
+   "WW-RUSSELL-12",
+   "WW-RUSSELL-02",
+   "WW-RUSSELL-07",
+   "WW-RUSSELL-08",
+   "WW-RUSSELL-10",
+   "WW-SIOLI-04"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Stuart Russell",
+   "uk": "Стюарт Рассел",
+   "ru": "Стюарт Рассел"
+  }
+ },
+ {
+  "id": "kurzweil",
+  "slug": "ray-kurzweil",
+  "name": "Ray Kurzweil",
+  "category": "visionaries",
+  "order": 23,
+  "monogram": "RK",
+  "roles": {
+   "ru": {
+    "role": "Изобретатель, футуролог, автор",
+    "current": "Beyond Imagination (сооснователь, Chief AI Officer с 2025 года); Kurzweil Technologies (CEO с 1995 года); United Therapeutics (член совета директоров)",
+    "previous": "Google: Director of Engineering, затем Principal Researcher and AI Visionary (2013–2025)"
+   },
+   "en": {
+    "role": "Inventor, futurist, author",
+    "current": "Beyond Imagination (co-founder, Chief AI Officer since 2025); Kurzweil Technologies (CEO since 1995); United Therapeutics (board member)",
+    "previous": "Google: Director of Engineering, then Principal Researcher and AI Visionary (2013–2025)"
+   },
+   "uk": {
+    "role": "Винахідник, футуролог, автор",
+    "current": "Beyond Imagination (співзасновник, Chief AI Officer з 2025 року); Kurzweil Technologies (CEO з 1995 року); United Therapeutics (член ради директорів)",
+    "previous": "Google: Director of Engineering, потім Principal Researcher and AI Visionary (2013–2025)"
+   }
+  },
+  "topics": [
+   "forecast",
+   "superintelligence",
+   "singularity",
+   "ai-for-science",
+   "labor"
+  ],
+  "work_ids": [
+   "WW-KURZWEIL-01",
+   "WW-KURZWEIL-02",
+   "WW-KURZWEIL-05",
+   "WW-KURZWEIL-06",
+   "WW-KURZWEIL-07",
+   "WW-KURZWEIL-03",
+   "WW-KURZWEIL-04",
+   "WW-KURZWEIL-08",
+   "WW-KURZWEIL-09"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Ray Kurzweil",
+   "uk": "Рей Курцвейл",
+   "ru": "Рэй Курцвейл"
+  }
+ },
+ {
+  "id": "crawford",
+  "slug": "kate-crawford",
+  "name": "Kate Crawford",
+  "category": "visionaries",
+  "order": 24,
+  "monogram": "KC",
+  "roles": {
+   "ru": {
+    "role": "Исследователь, автор, художник",
+    "current": "USC Annenberg (профессор-исследователь); École Normale Supérieure, Париж (приглашённая кафедра ИИ и справедливости); University of Sydney (почётный профессор)",
+    "previous": "Microsoft Research (с 2012 года, об уходе известно из интервью 22.12.2026); AI Now Institute (сооснователь, 2017)"
+   },
+   "en": {
+    "role": "Researcher, author, artist",
+    "current": "USC Annenberg (research professor); École Normale Supérieure, Paris (visiting chair in AI and justice); University of Sydney (honorary professor)",
+    "previous": "Microsoft Research (from 2012; her departure is known from an interview on 22 Dec 2026); AI Now Institute (co-founder, 2017)"
+   },
+   "uk": {
+    "role": "Дослідниця, авторка, художниця",
+    "current": "USC Annenberg (професорка-дослідниця); École Normale Supérieure, Париж (запрошена кафедра ШІ та справедливості); University of Sydney (почесна професорка)",
+    "previous": "Microsoft Research (з 2012 року; про відхід відомо з інтерв’ю 22.12.2026); AI Now Institute (співзасновниця, 2017)"
+   }
+  },
+  "topics": [
+   "environment",
+   "labor",
+   "datasets",
+   "power",
+   "ethics"
+  ],
+  "work_ids": [
+   "WW-GEBRU-02",
+   "WW-CRAWFORD-01",
+   "WW-CRAWFORD-02",
+   "WW-CRAWFORD-03",
+   "WW-CRAWFORD-04",
+   "WW-CRAWFORD-05",
+   "WW-CRAWFORD-06",
+   "WW-CRAWFORD-07",
+   "WW-CRAWFORD-08",
+   "WW-CRAWFORD-11",
+   "WW-CRAWFORD-12",
+   "WW-CRAWFORD-09",
+   "WW-CRAWFORD-10"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "Kate Crawford",
+   "uk": "Кейт Кроуфорд",
+   "ru": "Кейт Кроуфорд"
+  }
+ },
+ {
+  "id": "chalmers",
+  "slug": "david-chalmers",
+  "name": "David Chalmers",
+  "category": "visionaries",
+  "order": 25,
+  "monogram": "DC",
+  "roles": {
+   "ru": {
+    "role": "Философ",
+    "current": "New York University (University Professor с 2015 года, содиректор Center for Mind, Brain, and Consciousness); Australian National University (почётный профессор); PhilPapers Foundation (содиректор)",
+    "previous": "UC Santa Cruz (1995–1998); University of Arizona (1999–2004); Australian National University (2004–2017)"
+   },
+   "en": {
+    "role": "Philosopher",
+    "current": "New York University (University Professor since 2015, co-director of the Center for Mind, Brain, and Consciousness); Australian National University (emeritus professor); PhilPapers Foundation (co-director)",
+    "previous": "UC Santa Cruz (1995–1998); University of Arizona (1999–2004); Australian National University (2004–2017)"
+   },
+   "uk": {
+    "role": "Філософ",
+    "current": "New York University (University Professor з 2015 року, співдиректор Center for Mind, Brain, and Consciousness); Australian National University (почесний професор); PhilPapers Foundation (співдиректор)",
+    "previous": "UC Santa Cruz (1995–1998); University of Arizona (1999–2004); Australian National University (2004–2017)"
+   }
+  },
+  "topics": [
+   "consciousness",
+   "llm",
+   "philosophy",
+   "ethics",
+   "interpretability"
+  ],
+  "work_ids": [
+   "WW-CHALMERS-01",
+   "WW-CHALMERS-02",
+   "WW-CHALMERS-03",
+   "WW-CHALMERS-04",
+   "WW-CHALMERS-05",
+   "WW-CHALMERS-06",
+   "WW-CHALMERS-07",
+   "WW-CHALMERS-08",
+   "WW-CHALMERS-09",
+   "WW-CHALMERS-12",
+   "WW-CHALMERS-10",
+   "WW-CHALMERS-11"
+  ],
+  "context_ids": [],
+  "names": {
+   "en": "David Chalmers",
+   "uk": "Девід Чалмерс",
+   "ru": "Дэвид Чалмерс"
+  }
+ }
+]

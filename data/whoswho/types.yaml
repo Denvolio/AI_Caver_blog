@@ -1,0 +1,22 @@
+research: {en: "Research paper", uk: "Наукова стаття", ru: "Научная статья"}
+report: {en: "Report", uk: "Доповідь", ru: "Доклад"}
+working_paper: {en: "Working paper", uk: "Робоча стаття", ru: "Рабочая статья"}
+position_paper: {en: "Position paper", uk: "Позиційна стаття", ru: "Позиционная статья"}
+research_visualization: {en: "Research visualisation", uk: "Дослідницька візуалізація", ru: "Исследовательская визуализация"}
+essay: {en: "Essay", uk: "Есе", ru: "Эссе"}
+op_ed: {en: "Op-ed", uk: "Колонка", ru: "Колонка"}
+post: {en: "Post", uk: "Допис", ru: "Пост"}
+letter: {en: "Letter", uk: "Лист", ru: "Письмо"}
+statement: {en: "Statement", uk: "Заява", ru: "Заявление"}
+book: {en: "Book", uk: "Книжка", ru: "Книга"}
+policy_document: {en: "Policy document", uk: "Політичний документ", ru: "Политический документ"}
+video_op_ed: {en: "Video op-ed", uk: "Відеоколонка", ru: "Видеоколонка"}
+interview: {en: "Interview", uk: "Інтерв’ю", ru: "Интервью"}
+podcast: {en: "Podcast", uk: "Подкаст", ru: "Подкаст"}
+talk: {en: "Talk", uk: "Виступ", ru: "Выступление"}
+lecture: {en: "Lecture", uk: "Лекція", ru: "Лекция"}
+keynote: {en: "Keynote", uk: "Основна доповідь", ru: "Основной доклад"}
+speech: {en: "Speech", uk: "Промова", ru: "Речь"}
+testimony: {en: "Testimony", uk: "Свідчення", ru: "Показания"}
+course: {en: "Course", uk: "Курс", ru: "Курс"}
+tutorial: {en: "Tutorial", uk: "Навчальне відео", ru: "Обучающее видео"}

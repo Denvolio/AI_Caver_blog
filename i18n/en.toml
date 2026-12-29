@@ -117,3 +117,118 @@ other = "Reset"
 other = "Nothing found. Try a different word or reset the filter."
 [answersTopicSelect]
 other = "Topic"
+
+# Who's Who in AI
+[wwSection]
+other = "Who’s Who in AI"
+
+[wwGroups]
+other = "Groups"
+
+[wwWorksCount]
+other = "works"
+
+[wwCurrent]
+other = "Current roles"
+
+[wwPrevious]
+other = "Previous roles"
+
+[wwTopics]
+other = "Topics"
+
+[wwProfile]
+other = "Profile"
+
+[wwLibrary]
+other = "Source library"
+
+[wwLibraryNote]
+other = "Original works selected and annotated by AI Caver. Titles stay in the original language; every link opens the original source."
+
+[wwFilterAll]
+other = "All"
+
+[wwFilterResearch]
+other = "Research"
+
+[wwFilterEssays]
+other = "Articles & Essays"
+
+[wwFilterInterviews]
+other = "Interviews"
+
+[wwFilterTalks]
+other = "Talks"
+
+[wwFilterLabel]
+other = "Filter by format"
+
+[wwSearch]
+other = "Search this library"
+
+[wwSearchPlaceholder]
+other = "Title, topic, outlet…"
+
+[wwSort]
+other = "Sort"
+
+[wwSortEditorial]
+other = "Editorial order"
+
+[wwSortNew]
+other = "Newest first"
+
+[wwSortOld]
+other = "Oldest first"
+
+[wwOpenOriginal]
+other = "Open original"
+
+[wwReadAnalysis]
+other = "Read AI Caver Analysis"
+
+[wwNoResults]
+other = "Nothing matches these filters."
+
+[wwReset]
+other = "Reset"
+
+[wwUndated]
+other = "Date not established"
+
+[wwAuthors]
+other = "Authors"
+
+[wwAlsoIn]
+other = "Also in Who’s Who"
+
+[wwContext]
+other = "Context and related resources"
+
+[wwContextNote]
+other = "Institutional documents, series and clips connected to this person. They are not presented as personal works."
+
+[wwCandidate]
+other = "Candidate · verification pending"
+
+[wwChecked]
+other = "Source checked"
+
+[wwPreviewBanner]
+other = "Preview mode: candidate entries are visible and marked. The public release shows only entries that passed editorial checks."
+
+[wwNoTranslation]
+other = "Annotation not yet translated"
+
+[wwCompiled]
+other = "Compiled by the AI Caver editorial team. Roles as of 29 December 2026."
+
+[wwEmptyLibrary]
+other = "The checked part of this library is still being prepared."
+
+[wwPeople]
+other = "people"
+
+[wwBack]
+other = "All profiles"

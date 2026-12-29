@@ -1,0 +1,15 @@
+{{- /* Formats a work date by its precision. Input: dict "date" "precision" "lang". Never invents a day or month. */ -}}
+{{- $d := .date | default "" -}}
+{{- $p := .precision | default "unknown" -}}
+{{- if or (eq $d "") (eq $p "unknown") -}}
+    {{- i18n "wwUndated" -}}
+{{- else if eq $p "year" -}}
+    {{- substr $d 0 4 -}}
+{{- else if eq $p "month" -}}
+    {{- $t := time.AsTime (printf "%s-01" (substr $d 0 7)) -}}
+    {{- $m := index (index site.Data.whoswho.months .lang | default (index site.Data.whoswho.months "en")) (sub (int $t.Month) 1) -}}
+    {{- printf "%s %d" $m $t.Year -}}
+{{- else -}}
+    {{- $t := time.AsTime $d -}}
+    {{- if eq .lang "en" }}{{ $t.Format "2 January 2006" }}{{ else }}{{ time.Format ":date_long" $t }}{{ end -}}
+{{- end -}}

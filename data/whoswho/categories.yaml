@@ -1,0 +1,31 @@
+# Who's Who in AI: editorial navigation groups. Not ranks, not exclusive.
+- id: builders
+  label: {en: "The Builders", uk: "Творці", ru: "Создатели"}
+  description:
+    en: "Researchers and engineers whose papers, models and courses shaped how today’s AI works."
+    uk: "Дослідники й інженери, чиї статті, моделі та курси визначили, як працює сучасний ШІ."
+    ru: "Исследователи и инженеры, чьи статьи, модели и курсы определили, как работает современный ИИ."
+- id: power-brokers
+  label: {en: "The Power Brokers", uk: "Власники впливу", ru: "Владельцы влияния"}
+  description:
+    en: "Heads of the companies that decide where AI money, chips and products go."
+    uk: "Керівники компаній, які вирішують, куди йдуть гроші, чипи та продукти ШІ."
+    ru: "Руководители компаний, которые решают, куда идут деньги, чипы и продукты ИИ."
+- id: regulators
+  label: {en: "The Regulators", uk: "Регулятори", ru: "Регуляторы"}
+  description:
+    en: "Current and former officials and policy advisers who write and enforce the rules for AI. Membership here is not a claim about anyone’s current office."
+    uk: "Чинні та колишні посадовці й політичні радники, які пишуть і застосовують правила для ШІ. Належність до групи не є твердженням про чинну посаду."
+    ru: "Действующие и бывшие чиновники и политические советники, которые пишут и применяют правила для ИИ. Принадлежность к группе не означает утверждения о действующей должности."
+- id: critics
+  label: {en: "The Critics", uk: "Критики", ru: "Критики"}
+  description:
+    en: "Researchers and advocates who test the industry’s claims, audit systems and document harm."
+    uk: "Дослідники й активісти, які перевіряють заяви індустрії, аудитують системи та документують шкоду."
+    ru: "Исследователи и активисты, которые проверяют заявления индустрии, проводят аудит систем и документируют вред."
+- id: visionaries
+  label: {en: "The Visionaries", uk: "Візіонери", ru: "Визионеры"}
+  description:
+    en: "Thinkers who frame the long-term questions: control, consciousness, the future of work and of power."
+    uk: "Мислителі, які ставлять довгострокові питання: контроль, свідомість, майбутнє праці та влади."
+    ru: "Мыслители, которые ставят долгосрочные вопросы: контроль, сознание, будущее труда и власти."

@@ -1,0 +1,39 @@
+{{- /* One entry of the source library. Context: dict "w" work "page" person page "pid" person id "preview" bool "order" int */ -}}
+{{- $w := .w -}}
+{{- $lang := .page.Lang -}}
+{{- $types := site.Data.whoswho.types -}}
+{{- $tlabel := index (index $types $w.type | default dict) $lang | default $w.type -}}
+{{- $ann := index $w.ann $lang | default "" -}}
+{{- $annFallback := false -}}
+{{- if and (eq $ann "") .preview -}}{{- $ann = index $w.ann "ru" | default "" -}}{{- $annFallback = true -}}{{- end -}}
+{{- $analysis := false -}}
+{{- with $w.analysis_url -}}
+    {{- $path := strings.TrimSuffix "/" (strings.TrimPrefix "/" .) -}}
+    {{- with site.GetPage $path -}}{{- $analysis = . -}}{{- end -}}
+{{- end -}}
+<article class="ww-work" data-ww-work data-group="{{ $w.group }}" data-date="{{ $w.date }}" data-order="{{ .order }}" lang="{{ $w.language | default "en" }}">
+    <div class="ww-work__meta" lang="{{ $lang }}">
+        <span class="ww-work__type">{{ $tlabel }}</span>
+        <span aria-hidden="true">·</span>
+        <time{{ with $w.date }} datetime="{{ . }}"{{ end }}>{{ partial "whoswho/date.html" (dict "date" $w.date "precision" $w.date_precision "lang" $lang) }}</time>
+        {{- with $w.outlet }}<span aria-hidden="true">·</span><span class="ww-work__outlet">{{ . | markdownify }}</span>{{ end }}
+        {{- if .preview }}
+            {{- if $w.release_candidate }}<span class="ww-badge ww-badge--ok">{{ i18n "wwChecked" }}</span>{{ else }}<span class="ww-badge ww-badge--pending">{{ i18n "wwCandidate" }}</span>{{ end }}
+        {{- end }}
+    </div>
+    <h3 class="ww-work__title"><a href="{{ $w.url }}" target="_blank" rel="noopener">{{ $w.title }}</a></h3>
+    {{- with $w.authors }}{{ if or (in . ",") (in . ";") }}<p class="ww-work__authors"><span lang="{{ $lang }}">{{ i18n "wwAuthors" }}:</span> {{ . }}</p>{{ end }}{{ end }}
+    {{- with $ann }}<p class="ww-work__note" lang="{{ if $annFallback }}ru{{ else }}{{ $lang }}{{ end }}">{{ . | markdownify }}{{ if $annFallback }} <span class="ww-badge ww-badge--pending" lang="{{ $lang }}">{{ i18n "wwNoTranslation" }}</span>{{ end }}</p>{{ end }}
+    {{- /* Co-authors who also have a profile here */ -}}
+    {{- $others := slice -}}
+    {{- range $w.person_ids }}{{ if ne . $.pid }}{{ $others = $others | append . }}{{ end }}{{ end -}}
+    {{- if $others }}
+    <p class="ww-work__also" lang="{{ $lang }}">{{ i18n "wwAlsoIn" }}:
+        {{- range $i, $o := $others }}{{ $op := index (where site.Data.whoswho.people "id" $o) 0 }}{{ with site.GetPage (printf "/explore/whos-who/%s" $op.slug) }}{{ if $i }},{{ end }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+    </p>
+    {{- end }}
+    <p class="ww-work__actions" lang="{{ $lang }}">
+        <a class="ww-btn" href="{{ $w.url }}" target="_blank" rel="noopener">{{ i18n "wwOpenOriginal" }} <span aria-hidden="true">↗</span></a>
+        {{- with $analysis }}<a class="ww-btn ww-btn--ghost" href="{{ .RelPermalink }}">{{ i18n "wwReadAnalysis" }}</a>{{ end }}
+    </p>
+</article>

@@ -7,7 +7,7 @@
     {{- $noindex = true -}}
 {{- else if .Params.noindex -}}
     {{- $noindex = true -}}
-{{- else if and (eq .Kind "section") (eq (len .RegularPages) 0) -}}
+{{- else if and (eq .Kind "section") (eq (len .RegularPagesRecursive) 0) -}}
     {{- $noindex = true -}}
 {{- end -}}
 {{- return $noindex -}}

@@ -110,3 +110,156 @@ other = "Скинути"
 other = "Нічого не знайдено. Спробуйте інше слово або скиньте фільтр."
 [answersTopicSelect]
 other = "Тема"
+
+# Who's Who in AI
+[wwSection]
+other = "Хто є хто в ШІ"
+
+[wwGroups]
+other = "Групи"
+
+[wwWorksCount]
+other = "робіт"
+
+[wwCurrent]
+other = "Поточні ролі"
+
+[wwPrevious]
+other = "Попередні ролі"
+
+[wwTopics]
+other = "Теми"
+
+[wwProfile]
+other = "Профіль"
+
+[wwLibrary]
+other = "Бібліотека першоджерел"
+
+[wwLibraryNote]
+other = "Оригінальні роботи, відібрані й анотовані AI Caver. Назви подано мовою оригіналу; кожне посилання відкриває першоджерело."
+
+[wwFilterAll]
+other = "Усе"
+
+[wwFilterResearch]
+other = "Дослідження"
+
+[wwFilterEssays]
+other = "Статті та есе"
+
+[wwFilterInterviews]
+other = "Інтерв’ю"
+
+[wwFilterTalks]
+other = "Виступи"
+
+[wwFilterLabel]
+other = "Фільтр за форматом"
+
+[wwSearch]
+other = "Пошук у бібліотеці"
+
+[wwSearchPlaceholder]
+other = "Назва, тема, видання…"
+
+[wwSort]
+other = "Сортування"
+
+[wwSortEditorial]
+other = "Редакційний порядок"
+
+[wwSortNew]
+other = "Спершу нові"
+
+[wwSortOld]
+other = "Спершу старі"
+
+[wwOpenOriginal]
+other = "Відкрити оригінал"
+
+[wwReadAnalysis]
+other = "Читати розбір AI Caver"
+
+[wwNoResults]
+other = "За цими фільтрами нічого не знайдено."
+
+[wwReset]
+other = "Скинути"
+
+[wwUndated]
+other = "Дату не встановлено"
+
+[wwAuthors]
+other = "Автори"
+
+[wwAlsoIn]
+other = "Також у «Хто є хто»"
+
+[wwContext]
+other = "Контекст і пов’язані матеріали"
+
+[wwContextNote]
+other = "Інституційні документи, серії та фрагменти, пов’язані з цією людиною. Їх не подано як особисті роботи."
+
+[wwCandidate]
+other = "Кандидат · перевірка триває"
+
+[wwChecked]
+other = "Джерело перевірено"
+
+[wwPreviewBanner]
+other = "Режим попереднього перегляду: записи-кандидати видимі й позначені. У публічному релізі будуть лише записи, що пройшли редакційну перевірку."
+
+[wwNoTranslation]
+other = "Анотацію ще не перекладено"
+
+[wwCompiled]
+other = "Укладено редакцією AI Caver. Ролі станом на 29 грудня 2026 року."
+
+[wwEmptyLibrary]
+other = "Перевірена частина цієї бібліотеки ще готується."
+
+[wwPeople]
+other = "людей"
+
+[wwBack]
+other = "Усі профілі"
+
+# Explore
+
+[exHomeTitle]
+other = "Explore: джерела, що стоять за ШІ"
+
+[exHomeText]
+other = "Дослідницька бібліотека поза заголовками. Почніть із «Хто є хто в ШІ»: оригінальні статті, есе та інтерв’ю 25 людей, які формують галузь."
+
+[exHomeLink]
+other = "Відкрити Explore"
+
+[exWwDesc]
+other = "Оригінальні статті, есе, книжки, інтерв’ю та публічні виступи людей, які формують штучний інтелект."
+
+[exWwLink]
+other = "Відкрити «Хто є хто в ШІ»"
+
+[exGroups]
+other = "5 груп"
+
+[exPeople]
+other = "25 людей"
+
+[exSourceLibrary]
+other = "Бібліотека першоджерел"
+
+[exResearch]
+other = "Дослідницький додаток"
+
+[exCdciDesc]
+other = "Методика, бали й таблиця доказів, на яких побудовано наше порівняння засобів керування даними в десяти ШІ-асистентах."
+
+[exCdciLink]
+other = "Читати методику"
+
+[exNote]
+other = "Нові дослідницькі формати з’являтимуться тут, щойно будуть готові."

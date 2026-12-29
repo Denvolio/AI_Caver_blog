@@ -36,6 +36,8 @@ A deleted chat disappears from your account immediately. Under the [retention po
 
 *Exceptions apply to the 30-day deletion window. Source: OpenAI Help Center, chat retention and memory; checked Dec 28, 2026.*
 
+Related article: [How Safe Are AI Assistants? What 2026 Incidents Really Tell Us](/posts/how-safe-are-ai-assistants/)
+
 ## What should you check separately?
 
 - Memory: deleting a chat does not necessarily remove a saved memory. Review Personalization → Memory and remove the relevant record and its original conversation. See [memory documentation](https://help.openai.com/en/articles/8590148-memory-in-chatgpt).

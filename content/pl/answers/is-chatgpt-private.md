@@ -38,6 +38,8 @@ Na kontach osobistych w [ustawieniach danych](https://help.openai.com/en/article
 
 *Jedno ustawienie nie zastępuje pozostałych. Źródła: OpenAI Help Center, retencja, dane i udostępnianie; 28.12.2026.*
 
+Powiązany artykuł: [Czy asystenci AI są bezpieczni? Co naprawdę mówią nam incydenty z 2026 roku](/pl/posts/how-safe-are-ai-assistants/)
+
 ## Czego lepiej nie przesyłać?
 
 Haseł, kodów dostępu, kluczy tajnych, danych klientów, dokumentacji medycznej i poufnych umów bez odpowiedniej zgody oraz warunków przetwarzania. Przed przesłaniem usuń zbędne identyfikatory, sprawdź połączone aplikacje, ustawienia i politykę organizacji.

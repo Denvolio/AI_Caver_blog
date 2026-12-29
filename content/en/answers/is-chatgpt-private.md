@@ -38,6 +38,8 @@ Personal accounts can turn off Improve the model for everyone in [data controls]
 
 *One control does not replace the others. Sources: OpenAI Help Center, chat retention, data controls and sharing; Dec 28, 2026.*
 
+Related article: [How Safe Are AI Assistants? What 2026 Incidents Really Tell Us](/posts/how-safe-are-ai-assistants/)
+
 ## What should you avoid sharing?
 
 Passwords, access codes, secret keys, client records, medical documents and confidential contracts without appropriate authorization and handling arrangements. Before uploading, remove unnecessary identifiers and check connected apps, settings and your organization's policy.

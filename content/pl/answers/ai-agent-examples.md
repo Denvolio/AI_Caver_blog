@@ -38,6 +38,8 @@ images:
 
 *Przykłady możliwości i studium dostawcy, nie test wydajności. Źródła: OpenAI Deep Research; GitHub Docs; Salesforce, LY Corporation.*
 
+Powiązany artykuł: [Czy asystenci AI są bezpieczni? Co naprawdę mówią nam incydenty z 2026 roku](/pl/posts/how-safe-are-ai-assistants/)
+
 ## Jak odróżnić wartość od efektownego pokazu?
 
 Zamiast liczby narzędzi oceniaj odsetek poprawnie wykonanych zadań, koszt wyniku wraz z kontrolą człowieka oraz konsekwencje pomyłek. Agent potrzebuje ograniczonych uprawnień, jasnego kryterium ukończenia zadania i możliwości przekazania go człowiekowi.

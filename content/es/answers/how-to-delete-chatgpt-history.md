@@ -36,6 +36,8 @@ El chat desaparece de tu cuenta de inmediato. Según las [reglas de conservació
 
 *Hay excepciones al plazo de 30 días. Fuente: OpenAI Help Center, conservación de chats y memoria; 28/12/2026.*
 
+Artículo relacionado: [¿Son seguros los asistentes de IA? Lo que realmente nos enseñan los incidentes de 2026](/es/posts/how-safe-are-ai-assistants/)
+
 ## ¿Qué conviene comprobar por separado?
 
 - Memoria: borrar un chat no elimina necesariamente un recuerdo guardado. Revisa Personalization → Memory, elimina el registro correspondiente y su conversación original. Consulta la [documentación sobre memoria](https://help.openai.com/en/articles/8590148-memory-in-chatgpt).

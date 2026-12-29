@@ -34,6 +34,8 @@ The [FBI IC3 2025 annual report, page 39](https://www.ic3.gov/AnnualReport/Repor
 
 *Not global losses, unique victims or harm attributable solely to generative AI. Source: FBI IC3 2025 Annual Report, p. 39.*
 
+Related article: [How Safe Are AI Assistants? What 2026 Incidents Really Tell Us](/posts/how-safe-are-ai-assistants/)
+
 ## What should you do if you are unsure?
 
 - Do not transfer money or share one-time codes in response to an unexpected request.

@@ -1,0 +1,42 @@
+{{- define "title" }}{{ .Params.seoTitle | default .Title }} | AI Caver{{ end -}}
+
+{{- define "content" -}}
+{{- /* Explore hub: one card per format that is actually published. Future formats are added
+     here as cards when they exist; no placeholders, no "coming soon". */ -}}
+{{- $ww := site.GetPage "/explore/whos-who" -}}
+{{- $cdci := site.GetPage "/research/ai-caver-cdci-2026" -}}
+{{- $works := site.Data.whoswho.works -}}
+{{- $n := 0 }}{{ range $works }}{{ if .release_candidate }}{{ $n = add $n 1 }}{{ end }}{{ end -}}
+<div class="page ex-hub">
+    <nav class="answers-breadcrumbs" aria-label="Breadcrumb">
+        <a href="{{ "" | relLangURL }}">{{ i18n "answersHome" | default "Home" }}</a>
+        <span aria-hidden="true">→</span>
+        <span>Explore</span>
+    </nav>
+    <p class="ex-eyebrow">Explore</p>
+    <h1 class="single-title">{{ .Title }}</h1>
+    <p class="ex-deck">{{ .Params.deck | default .Description }}</p>
+
+    <div class="ex-grid">
+        {{- with $ww }}
+        <a class="ex-card ex-card--main" href="{{ .RelPermalink }}">
+            <span class="ex-card__kicker">{{ i18n "exSourceLibrary" }}</span>
+            <span class="ex-card__title">{{ .Title }}</span>
+            <span class="ex-card__text">{{ i18n "exWwDesc" }}</span>
+            <span class="ex-card__meta">{{ i18n "exPeople" }} · {{ i18n "exGroups" }} · {{ $n }} {{ i18n "wwWorksCount" }}</span>
+            <span class="ex-card__groups" aria-hidden="true">{{ range site.Data.whoswho.categories }}<span>{{ index .label $.Lang }}</span>{{ end }}</span>
+            <span class="ex-card__link">{{ i18n "exWwLink" }} →</span>
+        </a>
+        {{- end }}
+        {{- with $cdci }}
+        <a class="ex-card" href="{{ .RelPermalink }}">
+            <span class="ex-card__kicker">{{ i18n "exResearch" }}</span>
+            <span class="ex-card__title">AI Caver Consumer Data Controls Index 2026</span>
+            <span class="ex-card__text">{{ i18n "exCdciDesc" }}</span>
+            <span class="ex-card__link">{{ i18n "exCdciLink" }} →</span>
+        </a>
+        {{- end }}
+    </div>
+    <p class="ex-note">{{ i18n "exNote" }}</p>
+</div>
+{{- end -}}

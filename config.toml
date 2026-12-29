@@ -173,15 +173,20 @@ subtitle  = "Cuanto más nos adentramos en la IA, más oscuro se vuelve y más e
     url = "/answers/"
     weight = 3
   [[languages.en.menu.main]]
+    identifier = "explore"
+    name = "Explore"
+    url = "/explore/"
+    weight = 4
+  [[languages.en.menu.main]]
     identifier = "about"
     name = "About"
     url = "/about/"
-    weight = 4
+    weight = 5
   [[languages.en.menu.main]]
     identifier = "subscribe"
     name = "Subscribe"
     url = "/subscribe/"
-    weight = 5
+    weight = 6
 
 [languages.uk.menu]
   [[languages.uk.menu.main]]
@@ -200,15 +205,20 @@ subtitle  = "Cuanto más nos adentramos en la IA, más oscuro se vuelve y más e
     url = "/uk/answers/"
     weight = 3
   [[languages.uk.menu.main]]
+    identifier = "explore"
+    name = "Explore"
+    url = "/uk/explore/"
+    weight = 4
+  [[languages.uk.menu.main]]
     identifier = "about"
     name = "Про автора"
     url = "/uk/about/"
-    weight = 4
+    weight = 5
   [[languages.uk.menu.main]]
     identifier = "subscribe"
     name = "Підписка"
     url = "/uk/subscribe/"
-    weight = 5
+    weight = 6
 
 [languages.ru.menu]
   [[languages.ru.menu.main]]
@@ -227,15 +237,20 @@ subtitle  = "Cuanto más nos adentramos en la IA, más oscuro se vuelve y más e
     url = "/ru/answers/"
     weight = 3
   [[languages.ru.menu.main]]
+    identifier = "explore"
+    name = "Explore"
+    url = "/ru/explore/"
+    weight = 4
+  [[languages.ru.menu.main]]
     identifier = "about"
     name = "Об авторе"
     url = "/ru/about/"
-    weight = 4
+    weight = 5
   [[languages.ru.menu.main]]
     identifier = "subscribe"
     name = "Подписка"
     url = "/ru/subscribe/"
-    weight = 5
+    weight = 6
 
 # --- Таксономии (явно) ---
 

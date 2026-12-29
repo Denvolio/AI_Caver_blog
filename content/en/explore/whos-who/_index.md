@@ -6,9 +6,7 @@ translationKey: "whos-who"
 date: 2026-12-29
 lastmod: 2026-12-29
 type: "whos-who"
-noindex: true
 cascade:
-  noindex: true
   type: "whos-who"
 ---
 

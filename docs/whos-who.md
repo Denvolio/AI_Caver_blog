@@ -1,10 +1,10 @@
 # Who's Who in AI — how the section works
 
-Status: draft / preview. Not released. Pages carry `noindex: true` (cascade from `content/*/whos-who/_index.md`) and are not in the sitemap.
+Status: released 2026-12-29 as the first subsection of Explore (EN/UK/RU). Indexable and in the language sitemaps; GSC indexing requests deliberately not sent yet.
 
 ## URLs (proposed, not yet approved)
-- Index: `/whos-who/`, `/uk/whos-who/`, `/ru/whos-who/` (anchors `#builders`, `#power-brokers`, `#regulators`, `#critics`, `#visionaries`)
-- Person: `/whos-who/<name-slug>/` (same slug in every language), translationKey `whos-who-<person_id>`
+- Index: `/explore/whos-who/`, `/uk/explore/whos-who/`, `/ru/explore/whos-who/` (anchors `#builders`, `#power-brokers`, `#regulators`, `#critics`, `#visionaries`)
+- Person: `/explore/whos-who/<name-slug>/` (same slug in every language), translationKey `whos-who-<person_id>`
 - No PL/ES pages. No per-work pages.
 
 ## Data (`data/whoswho/`)
@@ -23,3 +23,10 @@ Status: draft / preview. Not released. Pages carry `noindex: true` (cascade from
 2. Remove `noindex` from the three `_index.md` files.
 3. Sitemap: person pages enter automatically; to list the section index itself, `layouts/sitemap.xml` needs `whos-who` added to the section whitelist (separate approval).
 4. Decide on navigation menu entry (not added).
+
+## Explore hub
+
+- `/explore/` (+ `/uk/`, `/ru/`) — `content/*/explore/_index.md`, layout `layouts/explore/list.html`. Shows only formats that are published (now: Who's Who, CDCI 2026 methodology). No placeholders: a new format gets a card when its pages exist.
+- Main menu: `explore` item (weight 4) for EN/UK/RU only; active on all `/explore/...` pages.
+- Home: compact block `layouts/partials/home/explore.html`, after the 3rd post on page 1 of EN/UK/RU homes.
+- `function/noindex.html` now treats a section as empty only if it has no pages recursively (so a hub with only subsections is indexable). `sitemap.xml` whitelists the `explore` section.

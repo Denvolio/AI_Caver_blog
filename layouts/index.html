@@ -33,8 +33,9 @@
             {{- if ne $profile.enable false -}}
                 {{- partial "home/profile.html" (dict "page" $ "first" (eq $pages.PageNumber 1)) -}}
             {{- end -}}
-            {{- range $pages.Pages -}}
-                {{- .Render "summary" -}}
+            {{- range $i, $p := $pages.Pages -}}
+                {{- $p.Render "summary" -}}
+                {{- if and (eq $i 2) (eq $pages.PageNumber 1) }}{{ partial "home/explore.html" $ }}{{ end -}}
             {{- end -}}
             {{- partial "paginator.html" . -}}
         {{- end -}}

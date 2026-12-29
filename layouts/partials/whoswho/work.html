@@ -29,7 +29,7 @@
     {{- range $w.person_ids }}{{ if ne . $.pid }}{{ $others = $others | append . }}{{ end }}{{ end -}}
     {{- if $others }}
     <p class="ww-work__also" lang="{{ $lang }}">{{ i18n "wwAlsoIn" }}:
-        {{- range $i, $o := $others }}{{ $op := index (where site.Data.whoswho.people "id" $o) 0 }}{{ with site.GetPage (printf "/whos-who/%s" $op.slug) }}{{ if $i }},{{ end }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+        {{- range $i, $o := $others }}{{ $op := index (where site.Data.whoswho.people "id" $o) 0 }}{{ with site.GetPage (printf "/explore/whos-who/%s" $op.slug) }}{{ if $i }},{{ end }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
     </p>
     {{- end }}
     <p class="ww-work__actions" lang="{{ $lang }}">

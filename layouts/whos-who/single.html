@@ -22,7 +22,9 @@
     <nav class="answers-breadcrumbs" aria-label="Breadcrumb">
         <a href="{{ "" | relLangURL }}">{{ i18n "answersHome" | default "Home" }}</a>
         <span aria-hidden="true">→</span>
-        <a href="{{ "whos-who/" | relLangURL }}">{{ i18n "wwSection" }}</a>
+        <a href="{{ "explore/" | relLangURL }}">Explore</a>
+        <span aria-hidden="true">→</span>
+        <a href="{{ "explore/whos-who/" | relLangURL }}">{{ i18n "wwSection" }}</a>
         <span aria-hidden="true">→</span>
         <span>{{ .Title }}</span>
     </nav>
@@ -37,7 +39,7 @@
                     <p class="ww-card__role">{{ $roles.role }}</p>
                 </div>
             </div>
-            <p class="ww-card__cat"><a href="{{ "whos-who/" | relLangURL }}#{{ $p.category }}">{{ index $cat.label $lang }}</a></p>
+            <p class="ww-card__cat"><a href="{{ "explore/whos-who/" | relLangURL }}#{{ $p.category }}">{{ index $cat.label $lang }}</a></p>
             <dl class="ww-card__roles">
                 <dt>{{ i18n "wwCurrent" }}</dt><dd>{{ $roles.current | markdownify }}</dd>
                 {{- with $roles.previous }}<dt>{{ i18n "wwPrevious" }}</dt><dd>{{ . | markdownify }}</dd>{{ end }}
@@ -106,7 +108,7 @@
             </section>
             {{- end }}
 
-            <p class="ww-back"><a href="{{ "whos-who/" | relLangURL }}">← {{ i18n "wwBack" }}</a></p>
+            <p class="ww-back"><a href="{{ "explore/whos-who/" | relLangURL }}">← {{ i18n "wwBack" }}</a></p>
         </div>
     </div>
 </article>

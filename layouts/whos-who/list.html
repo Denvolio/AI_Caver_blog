@@ -7,6 +7,13 @@
 {{- $works := site.Data.whoswho.works -}}
 {{- $people := sort site.Data.whoswho.people "order" -}}
 <div class="page ww-index">
+    <nav class="answers-breadcrumbs" aria-label="Breadcrumb">
+        <a href="{{ "" | relLangURL }}">{{ i18n "answersHome" | default "Home" }}</a>
+        <span aria-hidden="true">→</span>
+        <a href="{{ "explore/" | relLangURL }}">Explore</a>
+        <span aria-hidden="true">→</span>
+        <span>{{ .Title }}</span>
+    </nav>
     <h1 class="single-title">{{ .Title }}</h1>
     <p class="answers-deck">{{ .Description }}</p>
     {{- if $preview }}<p class="ww-preview" role="note">{{ i18n "wwPreviewBanner" }}</p>{{ end }}
@@ -25,7 +32,7 @@
         <p class="ww-group__desc">{{ index .description $lang }}</p>
         <ul class="ww-grid">
             {{- range where $people "category" $cid }}
-            {{- $pp := site.GetPage (printf "/whos-who/%s" .slug) }}
+            {{- $pp := site.GetPage (printf "/explore/whos-who/%s" .slug) }}
             {{- $n := 0 }}{{ range .work_ids }}{{ $w := index $works . }}{{ if and $w (or $w.release_candidate $preview) }}{{ $n = add $n 1 }}{{ end }}{{ end }}
             {{- $roles := index .roles $lang | default (index .roles "en") }}{{ $mono := .monogram }}
             {{- with $pp }}

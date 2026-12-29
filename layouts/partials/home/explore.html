@@ -1,0 +1,11 @@
+{{- /* Compact home-page pointer to Explore (page 1 only, languages that have the hub). */ -}}
+{{- with site.GetPage "/explore" -}}
+<aside class="ex-home" aria-labelledby="ex-home-h">
+    <div>
+        <p class="ex-eyebrow">Explore</p>
+        <h2 id="ex-home-h" class="ex-home__title">{{ i18n "exHomeTitle" }}</h2>
+        <p class="ex-home__text">{{ i18n "exHomeText" }}</p>
+    </div>
+    <a class="ex-home__link" href="{{ .RelPermalink }}">{{ i18n "exHomeLink" }} →</a>
+</aside>
+{{- end -}}

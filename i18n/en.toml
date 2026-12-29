@@ -232,3 +232,41 @@ other = "people"
 
 [wwBack]
 other = "All profiles"
+
+# Explore
+
+[exHomeTitle]
+other = "Explore: the sources behind AI"
+
+[exHomeText]
+other = "A research library beyond the headlines. Start with Who’s Who in AI: original papers, essays and interviews of 25 people shaping the field."
+
+[exHomeLink]
+other = "Open Explore"
+
+[exWwDesc]
+other = "Explore the original papers, essays, books, interviews, and public talks of the people shaping artificial intelligence."
+
+[exWwLink]
+other = "Open Who’s Who in AI"
+
+[exGroups]
+other = "5 groups"
+
+[exPeople]
+other = "25 people"
+
+[exSourceLibrary]
+other = "Source library"
+
+[exResearch]
+other = "Research appendix"
+
+[exCdciDesc]
+other = "The method, scores and evidence table behind our comparison of user data controls in ten AI assistants."
+
+[exCdciLink]
+other = "Read the methodology"
+
+[exNote]
+other = "New research formats will appear here as they are ready."

@@ -142,7 +142,7 @@ Trzecia jest dużo ciekawsza. Czwarta — jeszcze bardziej.
 
 AI może pozwolić jednej osobie wykonać pracę pięciu specjalistów. Ale praca pięciu specjalistów niekoniecznie znika. Czasem po prostu jedna bardzo zmęczona osoba robi ją całą.
 
-Praktyczne ramy wyboru pierwszego procesu do automatyzacji znajdziesz w tekście [What Should a Solopreneur Automate First With AI?](/answers/what-should-solopreneurs-automate-first/) (po angielsku).
+Praktyczne ramy wyboru pierwszego procesu do automatyzacji znajdziesz w tekście [Co solopreneur powinien najpierw zautomatyzować z pomocą AI?](/pl/answers/what-should-solopreneurs-automate-first/).
 
 Twórca HEXSTORM dobrze opisuje tydzień premiery: ponad dziesięć poprawek w pierwszych trzech dniach, balansowanie gry na żywych użytkownikach, zwroty i negatywne recenzje, trzy godziny snu na dobę.
 
@@ -150,7 +150,7 @@ Zespołu nie ma. **Ale praca zespołu nadal jest.**
 
 ## Może zadajemy niewłaściwe pytanie
 
-Skróconą wersję znajdziesz tutaj: [Can one person run a company with AI?](/answers/can-one-person-run-a-company-with-ai/) (po angielsku)
+Skróconą wersję znajdziesz tutaj: [Czy jedna osoba może prowadzić firmę z pomocą AI?](/pl/answers/can-one-person-run-a-company-with-ai/)
 
 Większość rozmów o przedsiębiorczości z AI w końcu sprowadza się do jakiejś wersji tego pytania: **czy AI zwiększy prawdopodobieństwo sukcesu startupu?**
 

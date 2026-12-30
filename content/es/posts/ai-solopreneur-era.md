@@ -142,7 +142,7 @@ El tercero es mucho más interesante. El cuarto, todavía más.
 
 La IA puede permitir que una persona haga el trabajo de cinco especialistas. Pero el trabajo de cinco especialistas no desaparece necesariamente. A veces, simplemente, una persona muy cansada acaba haciéndolo todo.
 
-Para un marco práctico sobre cómo elegir el primer proceso que automatizar, consulta [What Should a Solopreneur Automate First With AI?](/answers/what-should-solopreneurs-automate-first/) (en inglés).
+Para un marco práctico sobre cómo elegir el primer proceso que automatizar, consulta [¿Qué debería automatizar primero con IA un solopreneur?](/es/answers/what-should-solopreneurs-automate-first/).
 
 El creador de HEXSTORM describe bien la semana de lanzamiento: más de diez parches en los tres primeros días, ajustes de equilibrio con usuarios reales, reembolsos y reseñas negativas, tres horas de sueño por noche.
 
@@ -150,7 +150,7 @@ No hay equipo. **Pero el trabajo del equipo sigue ahí.**
 
 ## Quizá estamos haciendo la pregunta equivocada
 
-Para la versión breve, consulta: [Can one person run a company with AI?](/answers/can-one-person-run-a-company-with-ai/) (en inglés)
+Para la versión breve, consulta: [¿Puede una sola persona dirigir una empresa con IA?](/es/answers/can-one-person-run-a-company-with-ai/)
 
 La mayoría de las conversaciones sobre emprendimiento con IA acaban reduciéndose a alguna versión de esto: **¿aumentará la IA la probabilidad de que una startup tenga éxito?**
 

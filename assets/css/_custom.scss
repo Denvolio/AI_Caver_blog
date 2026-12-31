@@ -843,3 +843,8 @@ header .logo--dark, .ac-footer .logo--dark { display: none; }
 .ex-home__text { color: var(--ex-muted); font-size: .92rem; line-height: 1.5; margin: 0; max-width: 40rem; }
 .ex-home__link { background: var(--ex-navy); border-radius: 8px; color: #fff !important; flex: 0 0 auto; font-size: .9rem; font-weight: 600; padding: .55rem .95rem; white-space: nowrap;
   [theme=dark] & { color: #06234b !important; } }
+
+// Hero caption (featuredImageCaption) under the featured image on posts.
+figure.featured-image { margin: 0; }
+.featured-image-caption { color: #5d6475; font-size: .88rem; font-style: italic; line-height: 1.45; margin: .5rem 0 0; text-align: center;
+  [theme=dark] & { color: #a3a9b8; } }

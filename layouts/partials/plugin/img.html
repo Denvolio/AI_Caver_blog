@@ -17,14 +17,33 @@
     {{- $large = .RelPermalink -}}
 {{- end -}}
 
+{{- /* AI Caver: real pixel size for site files under static/ (e.g. /uploads/*.webp), so the browser knows the
+     intrinsic width and aspect ratio before lazy loading finishes. */ -}}
+{{- if and (not $width) (strings.HasPrefix $src "/") (not (strings.HasPrefix $src "//")) -}}
+    {{- $file := printf "static%s" (index (split $src "?") 0) -}}
+    {{- if and (fileExists $file) (in (slice ".jpg" ".jpeg" ".png" ".gif" ".webp") (lower (path.Ext $file))) -}}
+        {{- with imageConfig $file -}}{{- $width = .Width -}}{{- $height = .Height -}}{{- end -}}
+    {{- end -}}
+{{- end -}}
+{{- /* AI Caver: only emit a density srcset when real alternative files exist. With a single file the theme used to
+     list it as 1x/1.5x/2x; on 2x screens the browser then took the "2x" entry and halved the image's intrinsic width
+     (1672 px file -> 836 CSS px), so illustrations stopped short of the column. */ -}}
+{{- $srcset := "" -}}
+{{- if or (ne $small $src) (ne $large $src) -}}
+    {{- $srcset = printf "%s, %s 1.5x, %s 2x" $small $src $large -}}
+{{- end -}}
+{{- /* In-article images only (render hook passes Linked): reserve the box at the real ratio while the loading
+     placeholder is shown. Cards and heroes keep their own CSS ratios. */ -}}
+{{- $ratio := "" -}}
+{{- if and .Linked $width $height -}}{{- $ratio = printf "aspect-ratio:%v/%v" $width $height -}}{{- end -}}
 {{- $alt := .Alt | default .Title | default $src -}}
 {{- $loading := resources.Get "svg/loading.svg" | minify -}}
 {{- if .Linked -}}
     <a class="lightgallery" href="{{ $large | safeURL }}" title="{{ .Title | default $alt }}" data-thumbnail="{{ $small | safeURL }}"{{ with .Caption }} data-sub-html="<h2>{{ . }}</h2>{{ with $.Title }}<p>{{ . }}</p>{{ end }}"{{ end }}{{ with .Rel }} rel="{{ . }}"{{ end }}>
-        <img class="lazyload{{ with .Class }} {{ . }}{{ end }}" src="{{ $loading.RelPermalink }}" data-src="{{ $src | safeURL }}" data-srcset="{{ $small | safeURL }}, {{ $src | safeURL }} 1.5x, {{ $large | safeURL }} 2x" data-sizes="auto" alt="{{ $alt }}"{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }} />
+        <img class="lazyload{{ with .Class }} {{ . }}{{ end }}" src="{{ $loading.RelPermalink }}" data-src="{{ $src | safeURL }}"{{ with $srcset }} data-srcset="{{ . | safeURL }}" data-sizes="auto"{{ end }}{{ with $ratio }} style="{{ . | safeCSS }}"{{ end }} alt="{{ $alt }}"{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }} />
         <noscript><img src="{{ $src | safeURL }}" alt="{{ $alt }}"{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }} /></noscript>
     </a>
 {{- else -}}
-    <img class="lazyload{{ with .Class }} {{ . }}{{ end }}" src="{{ $loading.RelPermalink }}" data-src="{{ $src | safeURL }}" data-srcset="{{ $small | safeURL }}, {{ $src | safeURL }} 1.5x, {{ $large | safeURL }} 2x" data-sizes="auto" alt="{{ $alt }}" title="{{ .Title | default $alt }}"{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }} />
+    <img class="lazyload{{ with .Class }} {{ . }}{{ end }}" src="{{ $loading.RelPermalink }}" data-src="{{ $src | safeURL }}"{{ with $srcset }} data-srcset="{{ . | safeURL }}" data-sizes="auto"{{ end }}{{ with $ratio }} style="{{ . | safeCSS }}"{{ end }} alt="{{ $alt }}" title="{{ .Title | default $alt }}"{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }} />
     <noscript><img src="{{ $src | safeURL }}" alt="{{ $alt }}"{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }} /></noscript>
 {{- end -}}

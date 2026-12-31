@@ -42,4 +42,4 @@ Cada paso adicional exige tiempo y recursos de cálculo, y los errores pueden ac
 
 Si una tarea es previsible, un flujo fijo suele ser más fácil de verificar. Un agente tiene sentido cuando el camino no se conoce de antemano y el resultado se puede evaluar.
 
-Lee también: [Ejemplos reales de agentes de IA](/es/answers/ai-agent-examples/) · [La economía del trabajo digital (versión en inglés)](/posts/ai-agents-workforce-economics/).
+Lee también: [Ejemplos reales de agentes de IA](/es/answers/ai-agent-examples/) · [La economía del trabajo digital](/es/posts/ai-agents-workforce-economics/).

@@ -42,4 +42,4 @@ Respuestas relacionadas: [Agentes de IA: ejemplos reales de uso](/es/answers/ai-
 
 ## Lee la investigación completa
 
-Para la pregunta más amplia de quién captura el valor del trabajo digital y por qué las métricas de actividad ocultan tan a menudo el camino hacia la rentabilidad, lee [The Digital Employee Is Already at Work. Now We’re Trying to Figure Out Who Pays for It — and Who Makes Money From It](/posts/ai-agents-workforce-economics/) (en inglés).
+Para la pregunta más amplia de quién captura el valor del trabajo digital y por qué las métricas de actividad ocultan tan a menudo el camino hacia la rentabilidad, lee [El empleado digital ya está trabajando. Ahora intentamos averiguar quién paga por él y quién gana dinero con él](/es/posts/ai-agents-workforce-economics/).

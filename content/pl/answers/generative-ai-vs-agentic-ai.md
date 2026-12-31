@@ -42,4 +42,4 @@ Każdy dodatkowy krok wymaga czasu i obliczeń, a błędy mogą się kumulować.
 
 Jeśli zadanie jest przewidywalne, stały proces często łatwiej zweryfikować. Agent ma sens, gdy ścieżka nie jest z góry znana, a rezultat można ocenić.
 
-Zobacz też: [Rzeczywiste przykłady agentów AI](/pl/answers/ai-agent-examples/) · [Ekonomia pracy cyfrowej (wersja angielska)](/posts/ai-agents-workforce-economics/).
+Zobacz też: [Rzeczywiste przykłady agentów AI](/pl/answers/ai-agent-examples/) · [Ekonomia pracy cyfrowej](/pl/posts/ai-agents-workforce-economics/).

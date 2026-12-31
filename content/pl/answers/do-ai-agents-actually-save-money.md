@@ -42,4 +42,4 @@ Powiązane odpowiedzi: [Agenci AI: rzeczywiste przykłady zastosowań](/pl/answe
 
 ## Przeczytaj pełną analizę
 
-Szersze pytanie o to, kto przechwytuje wartość pracy cyfrowej i dlaczego wskaźniki aktywności tak często przesłaniają drogę do zysku, omawiamy w tekście [The Digital Employee Is Already at Work. Now We’re Trying to Figure Out Who Pays for It — and Who Makes Money From It](/posts/ai-agents-workforce-economics/) (po angielsku).
+Szersze pytanie o to, kto przechwytuje wartość pracy cyfrowej i dlaczego wskaźniki aktywności tak często przesłaniają drogę do zysku, omawiamy w tekście [Cyfrowy pracownik już jest w pracy. Teraz próbujemy ustalić, kto za niego zapłaci — i kto na nim zarobi](/pl/posts/ai-agents-workforce-economics/).

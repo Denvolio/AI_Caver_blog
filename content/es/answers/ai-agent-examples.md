@@ -44,4 +44,4 @@ Artículo relacionado: [¿Son seguros los asistentes de IA? Lo que realmente nos
 
 Evalúa el porcentaje de tareas realizadas correctamente, el coste del resultado incluyendo la revisión humana y las consecuencias de los errores, no el número de herramientas. Los agentes necesitan permisos limitados, un criterio claro para terminar y una forma de devolver el trabajo a una persona.
 
-Lee también: [IA generativa frente a IA agéntica](/es/answers/generative-ai-vs-agentic-ai/) · [La economía de los agentes de IA (versión en inglés)](/posts/ai-agents-workforce-economics/).
+Lee también: [IA generativa frente a IA agéntica](/es/answers/generative-ai-vs-agentic-ai/) · [La economía de los agentes de IA](/es/posts/ai-agents-workforce-economics/).

@@ -44,4 +44,4 @@ Powiązany artykuł: [Czy asystenci AI są bezpieczni? Co naprawdę mówią nam 
 
 Zamiast liczby narzędzi oceniaj odsetek poprawnie wykonanych zadań, koszt wyniku wraz z kontrolą człowieka oraz konsekwencje pomyłek. Agent potrzebuje ograniczonych uprawnień, jasnego kryterium ukończenia zadania i możliwości przekazania go człowiekowi.
 
-Zobacz też: [Generatywna AI a agentowa AI](/pl/answers/generative-ai-vs-agentic-ai/) · [Ekonomia agentów AI (wersja angielska)](/posts/ai-agents-workforce-economics/).
+Zobacz też: [Generatywna AI a agentowa AI](/pl/answers/generative-ai-vs-agentic-ai/) · [Ekonomia agentów AI](/pl/posts/ai-agents-workforce-economics/).

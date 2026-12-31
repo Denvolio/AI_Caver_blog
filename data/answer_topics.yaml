@@ -45,6 +45,13 @@ topics:
       ru: "Финансы и инвестиции"
       pl: "Finanse i inwestycje"
       es: "Finanzas e inversiones"
+  - id: future
+    label:
+      en: "AI capabilities & future"
+      uk: "Можливості та майбутнє ШІ"
+      ru: "Возможности и будущее ИИ"
+      pl: "Możliwości i przyszłość AI"
+      es: "Capacidades y futuro de la IA"
 other:
   en: "Other questions"
   uk: "Інші запитання"

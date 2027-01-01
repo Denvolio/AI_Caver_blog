@@ -6,7 +6,7 @@ description: "Dlaczego firmy rezygnują z generatywnej AI: etyka, obsługa przez
 slug: "businesses-that-say-no-to-ai"
 translationKey: "businesses-that-say-no-to-ai"
 date: 2026-12-19T14:59:00+01:00
-lastmod: 2026-12-19T14:59:00+01:00
+lastmod: 2027-01-01T15:36:00+01:00
 draft: false
 author: "Denys Voroshylov"
 categories: ["Biznes i AI"]
@@ -63,11 +63,11 @@ Mowa konkretnie o generatywnej AI i przede wszystkim o pochodzeniu kreatywnej za
 
 Dla Hinterland ludzkie autorstwo jest elementem tożsamości produktu.
 
-### SIM-Networks: klient potrzebuje specjalisty, nie chatbota
+### Dostawca infrastruktury: klient potrzebuje specjalisty, nie chatbota
 
-Zupełnie inne podejście prezentuje SIM-Networks, dostawca infrastruktury niemieckiej firmy Netversor GmbH.
+Zupełnie inne podejście prezentuje pewien europejski dostawca infrastruktury.
 
-Na [oficjalnej stronie](https://www.sim-networks.com/en/customer-care) firma podkreśla, że dział Customer Care jest wolnym od AI pierwszym punktem kontaktu dla klientów. Zgłoszenia przyjmują prawdziwi ludzie, bez uprzedniej rozmowy z chatbotem.
+Zgłoszenia klientów przyjmują tam prawdziwi ludzie, bez uprzedniej rozmowy z chatbotem.
 
 Nie znaczy to, że firma sprzeciwia się sztucznej inteligencji. Przeciwnie: oferuje klientom moc obliczeniową, którą można wykorzystać do trenowania modeli AI i wykonywania innych wymagających zadań.
 
@@ -81,13 +81,13 @@ Ostatnią rzeczą, na jaką ma w tym momencie ochotę, jest tłumaczenie skompli
 
 Potrzebuje specjalisty, który zrozumie kontekst, weźmie odpowiedzialność za zgłoszenie i zorganizuje rozwiązanie problemu.
 
-Dla SIM-Networks obsługa przez ludzi jest nie tyle deklaracją etyczną, ile elementem jakości usługi i wyróżnikiem konkurencyjnym.
+Dla tego dostawcy obsługa przez ludzi jest nie tyle deklaracją etyczną, ile elementem jakości usługi i wyróżnikiem konkurencyjnym.
 
-Powinienem ujawnić swój zawodowy związek z firmą: współpracuję z SIM-Networks w obszarze marketingu. To jednak właśnie znajomość jej podejścia pozwoliła mi dostrzec, jak różne mogą być przyczyny świadomego ograniczania AI w biznesie.
+Powinienem ujawnić swój zawodowy związek: współpracuję z tym dostawcą. Ze względów bezpieczeństwa nie podaję jego nazwy. To jednak właśnie znajomość jej podejścia pozwoliła mi dostrzec, jak różne mogą być przyczyny świadomego ograniczania AI w biznesie.
 
 Hinterland nie chce stosować technologii, którą uważa za nieetyczną.
 
-SIM-Networks nie chce zastępować sztuczną inteligencją interakcji, która sama w sobie ma wartość dla klienta.
+Dostawca nie chce zastępować sztuczną inteligencją interakcji, która sama w sobie ma wartość dla klienta.
 
 Jedna firma broni swoich zasad. Druga — jakości obsługi.
 
@@ -199,7 +199,7 @@ Szybkość otrzymania odpowiedzi może mieć dla nich znacznie mniejsze znaczeni
 
 Dlatego część firm usługowych zaczyna otwarcie reklamować brak chatbotów.
 
-Oprócz SIM-Networks podobne obietnice można spotkać u brytyjskich dostawców hostingu [WebPower UK](https://webpower.uk/wordpress-hosting/) i [Jolt](https://www.jolt.co.uk/) oraz w specjalizujących się w obsłudze klienta firmach [AnswerConnect](https://www.answerconnect.com/pledge-people-not-bots) i [AnswerForce](https://www.answerforce.com/pledge-people-not-bots).
+Podobne obietnice można spotkać u brytyjskich dostawców hostingu [WebPower UK](https://webpower.uk/wordpress-hosting/) i [Jolt](https://www.jolt.co.uk/) oraz w specjalizujących się w obsłudze klienta firmach [AnswerConnect](https://www.answerconnect.com/pledge-people-not-bots) i [AnswerForce](https://www.answerforce.com/pledge-people-not-bots).
 
 WebPower UK podkreśla na przykład, że wsparcia udzielają prawdziwi ludzie, bez chatbotów, AI i outsourcingu.
 
@@ -580,7 +580,7 @@ Być może dojrzałość ta polega nie tylko na umiejętności korzystania z now
 
 Hinterland nie chce używać generatywnej AI, ponieważ uważa technologię za sprzeczną z własnymi zasadami etycznymi.
 
-SIM-Networks świadomie zachowuje obsługę przez ludzi, ponieważ uważa ją za element jakości usługi.
+Dostawca infrastruktury świadomie zachowuje obsługę przez ludzi, ponieważ uważa ją za element jakości usługi.
 
 Procreate chroni proces twórczy swoich użytkowników. Dove zachowuje autentyczność ludzkiego wizerunku. Bandcamp stara się ochronić relacje między muzykami i słuchaczami. Trade Republic rewiduje automatyzację po zetknięciu z jej praktycznymi konsekwencjami.
 

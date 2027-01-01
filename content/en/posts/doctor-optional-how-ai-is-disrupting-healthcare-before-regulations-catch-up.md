@@ -13,7 +13,7 @@ Denys Voroshylov
 
 ***
 
-### ![](<media/static/uploads/ChatGPT Image 13 сент. 2025 г., 15_19_51.png>) Introduction: Three Diagnoses and One Algorithm
+### Introduction: Three Diagnoses and One Algorithm
 
 I live in Poland and, as a taxpayer, have access to the national health insurance system (NFZ). In emergency situations, it works well — if something is seriously wrong, you'll be saved, treated, hospitalized. But for "smaller" issues — recurring cystitis, ear inflammation, or a dependency on nasal sprays — things get tricky.
 

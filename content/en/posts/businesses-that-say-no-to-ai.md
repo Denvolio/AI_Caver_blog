@@ -6,7 +6,7 @@ description: "Why businesses reject generative AI: ethics, human customer suppor
 slug: "businesses-that-say-no-to-ai"
 translationKey: "businesses-that-say-no-to-ai"
 date: 2026-12-19T14:59:00+01:00
-lastmod: 2026-12-19T14:59:00+01:00
+lastmod: 2027-01-01T15:36:00+01:00
 draft: false
 author: "Denys Voroshylov"
 categories: ["Business & AI"]
@@ -63,13 +63,13 @@ This is specifically about generative AI, and above all about the origins of the
 
 For Hinterland, human authorship is part of the product's identity.
 
-### SIM-Networks: customers need a specialist, not a chatbot
+### An infrastructure provider: customers need a specialist, not a chatbot
 
-SIM-Networks, an infrastructure provider operated by the German company Netversor GmbH, takes a very different approach.
+A European infrastructure provider takes a very different approach.
 
-On its [official website](https://www.sim-networks.com/en/customer-care), the company explicitly describes its Customer Care service as an AI-free point of entry for customers. Their requests are handled by real people, without having to speak to a chatbot first.
+Customer requests there are handled by real people, without having to speak to a chatbot first.
 
-That does not mean the company opposes artificial intelligence. On the contrary, SIM-Networks offers computing infrastructure that its customers can use to train AI models and execute other resource-intensive tasks.
+That does not mean the company opposes artificial intelligence. On the contrary, the provider offers computing infrastructure that its customers can use to train AI models and execute other resource-intensive tasks.
 
 But it deliberately draws a line in customer service.
 
@@ -81,13 +81,13 @@ The last thing that specialist wants is to describe a complex technical problem 
 
 What the customer needs is a specialist who can understand the context, take ownership of the request and organise a resolution.
 
-For SIM-Networks, human support is less an ethical declaration than an element of service quality and competitive differentiation.
+For this provider, human support is less an ethical declaration than an element of service quality and competitive differentiation.
 
-I should disclose my professional connection to the company: I work with SIM-Networks in marketing. It was precisely my familiarity with its approach, however, that showed me how different the reasons for deliberately limiting AI in business can be.
+I should disclose a professional connection: I work with this provider. I am not naming it here for security reasons. It was precisely my familiarity with its approach, however, that showed me how different the reasons for deliberately limiting AI in business can be.
 
 Hinterland does not want to use a technology it considers unethical.
 
-SIM-Networks does not want AI to replace an interaction that it believes has value in its own right for the customer.
+The provider does not want AI to replace an interaction that it believes has value in its own right for the customer.
 
 One company is protecting its principles. The other is protecting the quality of its service.
 
@@ -201,7 +201,7 @@ For them, the speed of receiving an answer may be much less important than the c
 
 This is why some service businesses have begun openly advertising the absence of chatbots.
 
-Beyond SIM-Networks, similar promises can be found at British hosting providers [WebPower UK](https://webpower.uk/wordpress-hosting/) and [Jolt](https://www.jolt.co.uk/), as well as at customer-service specialists [AnswerConnect](https://www.answerconnect.com/pledge-people-not-bots) and [AnswerForce](https://www.answerforce.com/pledge-people-not-bots).
+Similar promises can be found at British hosting providers [WebPower UK](https://webpower.uk/wordpress-hosting/) and [Jolt](https://www.jolt.co.uk/), as well as at customer-service specialists [AnswerConnect](https://www.answerconnect.com/pledge-people-not-bots) and [AnswerForce](https://www.answerforce.com/pledge-people-not-bots).
 
 WebPower UK, for instance, stresses that its support is provided by real people, without chatbots, AI or outsourcing.
 
@@ -592,7 +592,7 @@ Perhaps technological maturity in business consists not only in the ability to u
 
 Hinterland rejects generative AI because it considers the technology incompatible with its ethical principles.
 
-SIM-Networks deliberately retains human support because it regards it as an element of service quality.
+The infrastructure provider deliberately retains human support because it regards it as an element of service quality.
 
 Procreate protects its users' creative process. Dove preserves the authenticity of human images. Bandcamp seeks to protect the connection between musicians and listeners. Trade Republic reassesses automation after experiencing its practical consequences.
 

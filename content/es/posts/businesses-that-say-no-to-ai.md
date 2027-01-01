@@ -6,7 +6,7 @@ description: "Por qué las empresas rechazan la IA generativa: ética, atención
 slug: "businesses-that-say-no-to-ai"
 translationKey: "businesses-that-say-no-to-ai"
 date: 2026-12-19T14:59:00+01:00
-lastmod: 2026-12-19T14:59:00+01:00
+lastmod: 2027-01-01T15:36:00+01:00
 draft: false
 author: "Denys Voroshylov"
 categories: ["Negocios e IA"]
@@ -63,13 +63,13 @@ Se trata específicamente de IA generativa y, sobre todo, del origen de los cont
 
 Para Hinterland, la autoría humana forma parte de la identidad del producto.
 
-### SIM-Networks: el cliente necesita a un especialista, no a un chatbot
+### Un proveedor de infraestructura: el cliente necesita a un especialista, no a un chatbot
 
-Un enfoque completamente distinto es el de SIM-Networks, proveedor de infraestructura de la empresa alemana Netversor GmbH.
+Un enfoque completamente distinto es el de un proveedor europeo de infraestructura.
 
-En su [sitio web oficial](https://www.sim-networks.com/en/customer-care), la empresa destaca expresamente que su servicio Customer Care es un punto de contacto con los clientes libre de IA. Las solicitudes las reciben personas reales sin necesidad de conversar antes con chatbots.
+Allí, las solicitudes de los clientes las reciben personas reales sin necesidad de conversar antes con chatbots.
 
-Eso no significa que la empresa se oponga a la inteligencia artificial. Al contrario: SIM-Networks ofrece a sus clientes recursos informáticos que pueden utilizarse para entrenar modelos de IA y realizar otras tareas intensivas.
+Eso no significa que la empresa se oponga a la inteligencia artificial. Al contrario: el proveedor ofrece a sus clientes recursos informáticos que pueden utilizarse para entrenar modelos de IA y realizar otras tareas intensivas.
 
 Pero en la atención al cliente traza conscientemente una línea.
 
@@ -81,13 +81,13 @@ Lo último que desea en ese momento es explicar un problema técnico complejo a 
 
 Necesita a un especialista capaz de entender el contexto, asumir la responsabilidad de la solicitud y organizar la resolución del problema.
 
-Para SIM-Networks, la atención humana no es tanto una declaración ética como un elemento de calidad del servicio y de diferenciación competitiva.
+Para este proveedor, la atención humana no es tanto una declaración ética como un elemento de calidad del servicio y de diferenciación competitiva.
 
-Debo revelar mi relación profesional con la empresa: colaboro con SIM-Networks en el área de marketing. Sin embargo, fue precisamente conocer su enfoque lo que me permitió comprender hasta qué punto pueden ser diferentes las razones para limitar deliberadamente la inteligencia artificial en los negocios.
+Debo revelar una relación profesional: colaboro con este proveedor. Por motivos de seguridad, no lo menciono por su nombre. Sin embargo, fue precisamente conocer su enfoque lo que me permitió comprender hasta qué punto pueden ser diferentes las razones para limitar deliberadamente la inteligencia artificial en los negocios.
 
 Hinterland no quiere utilizar una tecnología que considera poco ética.
 
-SIM-Networks no quiere sustituir por inteligencia artificial una interacción que considera valiosa en sí misma para el cliente.
+El proveedor no quiere sustituir por inteligencia artificial una interacción que considera valiosa en sí misma para el cliente.
 
 Una empresa protege sus principios. La otra protege la calidad de su servicio.
 
@@ -201,7 +201,7 @@ Para ellos, la rapidez con la que reciben una respuesta puede ser mucho menos im
 
 Por eso algunas empresas de servicios están empezando a anunciar abiertamente la ausencia de chatbots.
 
-Además de SIM-Networks, encontramos promesas similares en proveedores británicos de alojamiento como [WebPower UK](https://webpower.uk/wordpress-hosting/) y [Jolt](https://www.jolt.co.uk/), así como en las empresas especializadas en atención al cliente [AnswerConnect](https://www.answerconnect.com/pledge-people-not-bots) y [AnswerForce](https://www.answerforce.com/pledge-people-not-bots).
+Encontramos promesas similares en proveedores británicos de alojamiento como [WebPower UK](https://webpower.uk/wordpress-hosting/) y [Jolt](https://www.jolt.co.uk/), así como en las empresas especializadas en atención al cliente [AnswerConnect](https://www.answerconnect.com/pledge-people-not-bots) y [AnswerForce](https://www.answerforce.com/pledge-people-not-bots).
 
 WebPower UK, por ejemplo, destaca que su asistencia la prestan personas reales, sin chatbots, IA ni externalización.
 
@@ -590,7 +590,7 @@ Sin embargo, tal vez la madurez tecnológica de una empresa no consista únicame
 
 Hinterland no quiere utilizar IA generativa porque la considera incompatible con sus principios éticos.
 
-SIM-Networks conserva deliberadamente la atención humana porque la considera un elemento de la calidad de su servicio.
+El proveedor de infraestructura conserva deliberadamente la atención humana porque la considera un elemento de la calidad de su servicio.
 
 Procreate protege el proceso creativo de sus usuarios. Dove preserva la autenticidad de las imágenes humanas. Bandcamp intenta proteger las relaciones entre músicos y oyentes. Trade Republic reconsidera la automatización tras experimentar sus consecuencias prácticas.
 
